@@ -1,0 +1,11 @@
+# Basketball (NBA eFG) analiz modülü — bağımlılıklar
+# Python 3.12 ile test edildi.
+nba_api==1.11.4
+pandas==3.0.5
+numpy==2.5.1
+matplotlib==3.11.1
+reportlab==5.0.0
+pillow==12.3.0
+
+# (Opsiyonel) PDF'i PNG olarak önizlemek için:
+# pymupdf==1.24.0

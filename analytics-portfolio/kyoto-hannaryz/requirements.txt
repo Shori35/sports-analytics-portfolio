@@ -1,0 +1,12 @@
+# 京都ハンナリーズ (Kyoto Hannaryz) B.League analiz modülü — bağımlılıklar
+# Python 3.12 ile test edildi.
+# Analiz, tarayıcıyla çekilip data/ altında kaydedilen ham veriden çalışır
+# (ekstra bir veri-çekme paketi gerekmez).
+pandas==3.0.5
+numpy==2.5.1
+matplotlib==3.11.1
+reportlab==5.0.0
+pillow==12.3.0
+
+# (Opsiyonel) PDF'i PNG olarak önizlemek için:
+# pymupdf==1.24.0

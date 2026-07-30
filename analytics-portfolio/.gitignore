@@ -1,0 +1,15 @@
+# Python virtual environment (machine-specific, large — never commit)
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Library caches
+.pybaseball_cache/
