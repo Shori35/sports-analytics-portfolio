@@ -1,0 +1,1454 @@
+﻿match_id,stage,phase,period,team,player,minute,xg,outcome,type,body_part,goal
+3857276,Group Stage,Group,1,Canada,Mark Anthony Kaye,2,0.038882375,Blocked,Open Play,Left Foot,0
+3857276,Group Stage,Group,1,Morocco,Hakim Ziyech,3,0.024477394,Goal,Open Play,Left Foot,1
+3857276,Group Stage,Group,1,Morocco,Abdelhamid Sabiri,8,0.02207015,Blocked,Free Kick,Right Foot,0
+3857276,Group Stage,Group,1,Morocco,Sofiane Boufal,9,0.06158555,Wayward,Open Play,Left Foot,0
+3857276,Group Stage,Group,1,Canada,Tajon Buchanan,14,0.27914461,Off T,Open Play,Right Foot,0
+3857276,Group Stage,Group,1,Morocco,Hakim Ziyech,15,0.022624016,Off T,Open Play,Left Foot,0
+3857276,Group Stage,Group,1,Morocco,Youssef En-Nesyri,22,0.10405799,Goal,Open Play,Right Foot,1
+3857276,Group Stage,Group,1,Morocco,Abdelhamid Sabiri,32,0.09711841,Blocked,Open Play,Right Foot,0
+3857276,Group Stage,Group,1,Morocco,Youssef En-Nesyri,47,0.094470315,Wayward,Open Play,Right Foot,0
+3857276,Group Stage,Group,2,Canada,Alphonso Davies,57,0.051903803,Off T,Open Play,Left Foot,0
+3857276,Group Stage,Group,2,Canada,Atiba Hutchinson,70,0.086874224,Post,Open Play,Head,0
+3857276,Group Stage,Group,2,Canada,Alistair Johnston,70,0.638813,Off T,Open Play,Head,0
+3857271,Group Stage,Group,1,England,Harry Maguire,7,0.23307544,Off T,Open Play,Left Foot,0
+3857271,Group Stage,Group,1,England,Bukayo Saka,26,0.028282227,Saved,Open Play,Left Foot,0
+3857271,Group Stage,Group,1,England,Mason Mount,29,0.06697492,Off T,Open Play,Right Foot,0
+3857271,Group Stage,Group,1,England,Harry Maguire,31,0.06988547,Post,Open Play,Head,0
+3857271,Group Stage,Group,1,England,Jude Bellingham,34,0.08285139,Goal,Open Play,Head,1
+3857271,Group Stage,Group,1,England,Bukayo Saka,42,0.061030492,Goal,Open Play,Left Foot,1
+3857271,Group Stage,Group,1,England,Raheem Sterling,45,0.1885282,Goal,Open Play,Right Foot,1
+3857271,Group Stage,Group,1,Iran,Alireza Jahanbakhsh,55,0.11232807,Off T,Open Play,Right Foot,0
+3857271,Group Stage,Group,2,England,Kieran Trippier,50,0.042866398,Blocked,Free Kick,Right Foot,0
+3857271,Group Stage,Group,2,England,Luke Shaw,58,0.021548782,Blocked,Open Play,Left Foot,0
+3857271,Group Stage,Group,2,Iran,Saeid Ezatolahi Afagh,60,0.0065368367,Off T,Open Play,Right Foot,0
+3857271,Group Stage,Group,2,England,Bukayo Saka,61,0.080026746,Goal,Open Play,Left Foot,1
+3857271,Group Stage,Group,2,Iran,Mehdi Taremi,64,0.065701395,Goal,Open Play,Right Foot,1
+3857271,Group Stage,Group,2,Iran,Mehdi Torabi,69,0.045791544,Blocked,Open Play,Right Foot,0
+3857271,Group Stage,Group,2,Iran,Ahmad Nourollahi,69,0.028478073,Off T,Open Play,Left Foot,0
+3857271,Group Stage,Group,2,England,Marcus Rashford,70,0.40810898,Goal,Open Play,Left Foot,1
+3857271,Group Stage,Group,2,Iran,Mehdi Taremi,76,0.06202265,Off T,Open Play,Right Foot,0
+3857271,Group Stage,Group,2,England,Marcus Rashford,83,0.0776978,Blocked,Open Play,Left Foot,0
+3857271,Group Stage,Group,2,England,Jack Grealish,89,0.6262809,Goal,Open Play,Right Foot,1
+3857271,Group Stage,Group,2,Iran,Sardar Azmoun,97,0.35130003,Saved to Post,Open Play,Right Foot,0
+3857271,Group Stage,Group,2,Iran,Mehdi Taremi,102,0.7835,Goal,Penalty,Right Foot,1
+3857296,Group Stage,Group,1,Croatia,Ivan Perišić,0,0.03397081,Off T,Open Play,Right Foot,0
+3857296,Group Stage,Group,1,Belgium,Yannick Ferreira Carrasco,9,0.05519996,Blocked,Open Play,Right Foot,0
+3857296,Group Stage,Group,1,Belgium,Yannick Ferreira Carrasco,10,0.020840297,Blocked,Open Play,Right Foot,0
+3857296,Group Stage,Group,1,Belgium,Dries Mertens,12,0.1934709,Off T,Open Play,Right Foot,0
+3857296,Group Stage,Group,1,Belgium,Axel Witsel,24,0.025340356,Blocked,Open Play,Right Foot,0
+3857296,Group Stage,Group,1,Croatia,Marcelo Brozović,32,0.054300383,Blocked,Open Play,Left Foot,0
+3857296,Group Stage,Group,1,Croatia,Marko Livaja,32,0.104244776,Off T,Open Play,Head,0
+3857296,Group Stage,Group,1,Belgium,Dries Mertens,41,0.108029366,Wayward,Open Play,Left Foot,0
+3857296,Group Stage,Group,1,Croatia,Borna Sosa,44,0.024362085,Off T,Open Play,Left Foot,0
+3857296,Group Stage,Group,1,Croatia,Ivan Perišić,48,0.08771692,Wayward,Open Play,Head,0
+3857296,Group Stage,Group,1,Croatia,Josip Juranović,48,0.041306578,Off T,Open Play,Right Foot,0
+3857296,Group Stage,Group,2,Belgium,Yannick Ferreira Carrasco,47,0.026916144,Wayward,Open Play,Left Foot,0
+3857296,Group Stage,Group,2,Belgium,Romelu Lukaku Menama,48,0.1189759,Saved,Open Play,Head,0
+3857296,Group Stage,Group,2,Croatia,Mateo Kovačić,49,0.07960723,Saved,Open Play,Right Foot,0
+3857296,Group Stage,Group,2,Croatia,Borna Sosa,49,0.024012579,Off T,Open Play,Left Foot,0
+3857296,Group Stage,Group,2,Belgium,Kevin De Bruyne,50,0.048855886,Off T,Open Play,Left Foot,0
+3857296,Group Stage,Group,2,Croatia,Marcelo Brozović,53,0.10219261,Saved,Open Play,Left Foot,0
+3857296,Group Stage,Group,2,Croatia,Luka Modrić,53,0.071706615,Saved,Open Play,Left Foot,0
+3857296,Group Stage,Group,2,Belgium,Yannick Ferreira Carrasco,59,0.09935363,Blocked,Open Play,Right Foot,0
+3857296,Group Stage,Group,2,Belgium,Romelu Lukaku Menama,59,0.19960539,Post,Open Play,Right Foot,0
+3857296,Group Stage,Group,2,Belgium,Romelu Lukaku Menama,61,0.30245224,Off T,Open Play,Head,0
+3857296,Group Stage,Group,2,Croatia,Luka Modrić,67,0.07160131,Saved,Open Play,Right Foot,0
+3857296,Group Stage,Group,2,Belgium,Kevin De Bruyne,68,0.0061408128,Saved,Open Play,Right Foot,0
+3857296,Group Stage,Group,2,Belgium,Jan Vertonghen,77,0.07045005,Blocked,Open Play,Head,0
+3857296,Group Stage,Group,2,Belgium,Thomas Meunier,86,0.04308796,Blocked,Open Play,Right Foot,0
+3857296,Group Stage,Group,2,Belgium,Romelu Lukaku Menama,86,0.4909717,Off T,Open Play,Left Foot,0
+3857296,Group Stage,Group,2,Belgium,Romelu Lukaku Menama,89,0.5721495,Saved,Open Play,Other,0
+3857274,Group Stage,Group,1,Netherlands,Cody Mathès Gakpo,5,0.059259485,Goal,Open Play,Left Foot,1
+3857274,Group Stage,Group,1,Ecuador,Enner Remberto Valencia Lastra,10,0.062208217,Blocked,Open Play,Left Foot,0
+3857274,Group Stage,Group,1,Ecuador,Moisés Isaac Caicedo Corozo,23,0.030668529,Blocked,Open Play,Right Foot,0
+3857274,Group Stage,Group,1,Ecuador,Michael Steveen Estrada Martínez,26,0.069653474,Wayward,Open Play,Left Foot,0
+3857274,Group Stage,Group,1,Ecuador,Enner Remberto Valencia Lastra,31,0.029882463,Saved,Open Play,Right Foot,0
+3857274,Group Stage,Group,1,Ecuador,Enner Remberto Valencia Lastra,46,0.024015462,Blocked,Open Play,Head,0
+3857274,Group Stage,Group,1,Ecuador,Angelo Smit Preciado Quiñónez,47,0.022953799,Blocked,Open Play,Right Foot,0
+3857274,Group Stage,Group,1,Ecuador,Pervis Josué Estupiñán Tenorio,47,0.18923391,Wayward,Open Play,Left Foot,0
+3857274,Group Stage,Group,2,Ecuador,Pervis Josué Estupiñán Tenorio,48,0.08083876,Saved,Open Play,Left Foot,0
+3857274,Group Stage,Group,2,Ecuador,Enner Remberto Valencia Lastra,48,0.790909,Goal,Open Play,Right Foot,1
+3857274,Group Stage,Group,2,Ecuador,Enner Remberto Valencia Lastra,58,0.09564507,Blocked,Open Play,Right Foot,0
+3857274,Group Stage,Group,2,Ecuador,Gonzalo Jordy Plata Jiménez,58,0.046335444,Post,Open Play,Left Foot,0
+3857274,Group Stage,Group,2,Ecuador,Michael Steveen Estrada Martínez,63,0.13418972,Wayward,Open Play,Left Foot,0
+3857274,Group Stage,Group,2,Netherlands,Teun Koopmeiners,65,0.04520454,Off T,Open Play,Left Foot,0
+3857274,Group Stage,Group,2,Ecuador,Moisés Isaac Caicedo Corozo,72,0.03323832,Blocked,Open Play,Right Foot,0
+3857274,Group Stage,Group,2,Ecuador,Angelo Smit Preciado Quiñónez,80,0.007451811,Off T,Open Play,Right Foot,0
+3857274,Group Stage,Group,2,Ecuador,Angelo Smit Preciado Quiñónez,91,0.033830326,Saved,Open Play,Head,0
+3857255,Group Stage,Group,1,Spain,Sergio Busquets i Burgos,6,0.03268242,Off T,Open Play,Left Foot,0
+3857255,Group Stage,Group,1,Japan,Junya Ito,7,0.04214545,Off T,Open Play,Right Foot,0
+3857255,Group Stage,Group,1,Spain,Álvaro Borja Morata Martín,8,0.06376064,Saved,Open Play,Head,0
+3857255,Group Stage,Group,1,Spain,Álvaro Borja Morata Martín,11,0.33106714,Goal,Open Play,Head,1
+3857255,Group Stage,Group,1,Spain,Álvaro Borja Morata Martín,22,0.10093839,Saved,Open Play,Right Foot,0
+3857255,Group Stage,Group,1,Japan,Daichi Kamada,35,0.03356069,Blocked,Open Play,Right Foot,0
+3857255,Group Stage,Group,1,Spain,Daniel Olmo Carvajal,41,0.10385344,Blocked,Open Play,Right Foot,0
+3857255,Group Stage,Group,2,Japan,Ritsu Doan,47,0.027777622,Goal,Open Play,Left Foot,1
+3857255,Group Stage,Group,2,Japan,Ao Tanaka,50,0.87261814,Goal,Open Play,Other,1
+3857255,Group Stage,Group,2,Japan,Takuma Asano,69,0.13121767,Off T,Open Play,Right Foot,0
+3857255,Group Stage,Group,2,Spain,Marco Asensio Willemsen,73,0.016301522,Blocked,Open Play,Left Foot,0
+3857255,Group Stage,Group,2,Spain,Daniel Olmo Carvajal,79,0.01649772,Blocked,Open Play,Right Foot,0
+3857255,Group Stage,Group,2,Japan,Ko Itakura,82,0.0504811,Saved,Open Play,Head,0
+3857255,Group Stage,Group,2,Spain,Marco Asensio Willemsen,84,0.02842248,Blocked,Open Play,Left Foot,0
+3857255,Group Stage,Group,2,Spain,Jordi Alba Ramos,88,0.0241939,Blocked,Open Play,Right Foot,0
+3857255,Group Stage,Group,2,Spain,Marco Asensio Willemsen,88,0.007735879,Saved,Open Play,Left Foot,0
+3857255,Group Stage,Group,2,Spain,Daniel Olmo Carvajal,89,0.12373556,Saved,Open Play,Right Foot,0
+3857255,Group Stage,Group,2,Spain,Daniel Olmo Carvajal,95,0.008523117,Off T,Open Play,Right Foot,0
+3857272,Group Stage,Group,1,England,Harry Kane,9,0.10607713,Blocked,Open Play,Right Foot,0
+3857272,Group Stage,Group,1,England,John Stones,9,0.04222343,Wayward,Open Play,Head,0
+3857272,Group Stage,Group,1,England,Mason Mount,10,0.019677445,Off T,Open Play,Right Foot,0
+3857272,Group Stage,Group,1,United States,Haji Wright,16,0.048006557,Off T,Open Play,Head,0
+3857272,Group Stage,Group,1,United States,Weston McKennie,25,0.18268152,Off T,Open Play,Right Foot,0
+3857272,Group Stage,Group,1,United States,Yunus Dimoara Musah,28,0.016826272,Saved,Open Play,Right Foot,0
+3857272,Group Stage,Group,1,United States,Christian Pulisic,32,0.023374733,Post,Open Play,Left Foot,0
+3857272,Group Stage,Group,1,United States,Sergino Dest,40,0.056137927,Blocked,Open Play,Left Foot,0
+3857272,Group Stage,Group,1,United States,Christian Pulisic,42,0.05394238,Off T,Open Play,Head,0
+3857272,Group Stage,Group,1,England,Bukayo Saka,44,0.08680134,Off T,Open Play,Left Foot,0
+3857272,Group Stage,Group,1,England,Mason Mount,45,0.0710417,Saved,Open Play,Right Foot,0
+3857272,Group Stage,Group,2,United States,Haji Wright,48,0.0422633,Blocked,Open Play,Right Foot,0
+3857272,Group Stage,Group,2,United States,Weston McKennie,48,0.032319076,Off T,Open Play,Right Foot,0
+3857272,Group Stage,Group,2,United States,Christian Pulisic,57,0.025169194,Blocked,Open Play,Right Foot,0
+3857272,Group Stage,Group,2,United States,Christian Pulisic,61,0.033566043,Blocked,Open Play,Left Foot,0
+3857272,Group Stage,Group,2,England,Marcus Rashford,86,0.009332121,Saved,Open Play,Right Foot,0
+3857272,Group Stage,Group,2,England,Harry Maguire,90,0.05556727,Saved,Open Play,Head,0
+3857272,Group Stage,Group,2,England,Harry Kane,92,0.06991791,Off T,Open Play,Head,0
+3857278,Group Stage,Group,1,United States,Yunus Dimoara Musah,8,0.045798708,Off T,Open Play,Left Foot,0
+3857278,Group Stage,Group,1,United States,Christian Pulisic,10,0.080380306,Saved,Open Play,Head,0
+3857278,Group Stage,Group,1,United States,Joshua Sargent,27,0.040954046,Blocked,Open Play,Right Foot,0
+3857278,Group Stage,Group,1,United States,Timothy Weah,27,0.12157792,Saved,Open Play,Head,0
+3857278,Group Stage,Group,1,United States,Sergino Dest,29,0.05512647,Blocked,Open Play,Left Foot,0
+3857278,Group Stage,Group,1,United States,Timothy Weah,32,0.04585104,Off T,Open Play,Right Foot,0
+3857278,Group Stage,Group,1,United States,Sergino Dest,36,0.043695714,Blocked,Open Play,Right Foot,0
+3857278,Group Stage,Group,1,United States,Christian Pulisic,37,0.5303789,Goal,Open Play,Right Foot,1
+3857278,Group Stage,Group,1,United States,Joshua Sargent,41,0.011004616,Wayward,Open Play,Right Foot,0
+3857278,Group Stage,Group,2,United States,Joshua Sargent,46,0.05674209,Saved,Open Play,Left Foot,0
+3857278,Group Stage,Group,2,Iran,Saman Ghoddos,51,0.39133456,Off T,Open Play,Head,0
+3857278,Group Stage,Group,2,United States,Yunus Dimoara Musah,68,0.080397844,Off T,Free Kick,Right Foot,0
+3857278,Group Stage,Group,2,Iran,Saeid Ezatolahi Afagh,69,0.006830182,Off T,Open Play,Right Foot,0
+3857278,Group Stage,Group,2,Iran,Morteza Pouraliganji,92,0.21722858,Off T,Open Play,Head,0
+3857278,Group Stage,Group,2,Iran,Mehdi Taremi,97,0.30539662,Saved,Open Play,Left Foot,0
+3857278,Group Stage,Group,2,United States,Haji Wright,99,0.057746947,Saved,Open Play,Left Foot,0
+3857277,Group Stage,Group,1,Morocco,Noussair Mazraoui,6,0.026111592,Blocked,Open Play,Right Foot,0
+3857277,Group Stage,Group,1,Morocco,Hakim Ziyech,12,0.052363984,Blocked,Open Play,Left Foot,0
+3857277,Group Stage,Group,1,Croatia,Ivan Perišić,16,0.00976612,Off T,Open Play,Left Foot,0
+3857277,Group Stage,Group,1,Morocco,Sofiane Boufal,18,0.04188839,Blocked,Open Play,Left Foot,0
+3857277,Group Stage,Group,1,Morocco,Hakim Ziyech,20,0.06625415,Blocked,Free Kick,Left Foot,0
+3857277,Group Stage,Group,1,Morocco,Youssef En-Nesyri,24,0.03416934,Blocked,Open Play,Left Foot,0
+3857277,Group Stage,Group,1,Croatia,Nikola Vlašić,45,0.44776994,Saved,Open Play,Right Foot,0
+3857277,Group Stage,Group,1,Croatia,Nikola Vlašić,46,0.06879163,Blocked,Open Play,Right Foot,0
+3857277,Group Stage,Group,1,Croatia,Luka Modrić,46,0.073204115,Off T,Open Play,Left Foot,0
+3857277,Group Stage,Group,2,Morocco,Sofiane Boufal,50,0.042848527,Blocked,Open Play,Left Foot,0
+3857277,Group Stage,Group,2,Morocco,Noussair Mazraoui,50,0.07962643,Saved,Open Play,Head,0
+3857277,Group Stage,Group,2,Croatia,Dejan Lovren,51,0.2503287,Blocked,Open Play,Left Foot,0
+3857277,Group Stage,Group,2,Morocco,Achraf Hakimi Mouh,64,0.019376563,Saved,Open Play,Right Foot,0
+3857273,Group Stage,Group,1,Wales,Neco Williams,2,0.023614733,Off T,Open Play,Right Foot,0
+3857273,Group Stage,Group,1,Iran,Sardar Azmoun,6,0.035244513,Saved,Open Play,Right Foot,0
+3857273,Group Stage,Group,1,Wales,Kieffer Roberto Francisco Moore,11,0.12850787,Saved,Open Play,Right Foot,0
+3857273,Group Stage,Group,1,Iran,Ahmad Nourollahi,19,0.017788952,Blocked,Open Play,Right Foot,0
+3857273,Group Stage,Group,1,Iran,Sardar Azmoun,22,0.07202582,Off T,Open Play,Head,0
+3857273,Group Stage,Group,1,Wales,Gareth Frank Bale,28,0.02170084,Saved,Open Play,Left Foot,0
+3857273,Group Stage,Group,1,Wales,Harry Wilson,41,0.030164797,Blocked,Open Play,Left Foot,0
+3857273,Group Stage,Group,1,Iran,Mehdi Taremi,48,0.08566745,Wayward,Open Play,Left Foot,0
+3857273,Group Stage,Group,1,Iran,Ahmad Nourollahi,49,0.011584845,Saved,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Iran,Sardar Azmoun,50,0.28799564,Post,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Iran,Ali Gholizadeh,51,0.04282673,Post,Open Play,Left Foot,0
+3857273,Group Stage,Group,2,Iran,Sardar Azmoun,51,0.21401532,Saved,Open Play,Head,0
+3857273,Group Stage,Group,2,Wales,Kieffer Roberto Francisco Moore,52,0.22100283,Off T,Open Play,Head,0
+3857273,Group Stage,Group,2,Iran,Ehsan Hajsafi,55,0.068153165,Blocked,Open Play,Left Foot,0
+3857273,Group Stage,Group,2,Iran,Mehdi Taremi,63,0.075855605,Blocked,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Iran,Ahmad Nourollahi,69,0.015279148,Blocked,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Iran,Morteza Pouraliganji,71,0.05160931,Blocked,Open Play,Left Foot,0
+3857273,Group Stage,Group,2,Iran,Saeid Ezatolahi Afagh,72,0.047915842,Saved,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Iran,Ahmad Nourollahi,74,0.0072957636,Blocked,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Wales,Aaron Ramsey,82,0.025361432,Wayward,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Wales,Neco Williams,82,0.031851415,Blocked,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Wales,Ben Davies,82,0.053537875,Saved,Open Play,Left Foot,0
+3857273,Group Stage,Group,2,Iran,Karim Ansarifard,87,0.06399969,Blocked,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Iran,Mehdi Torabi,87,0.051057886,Off T,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Wales,Neco Williams,95,0.020104993,Wayward,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Wales,Brennan Johnson,95,0.059788406,Saved Off Target,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Iran,Ramin Rezaeian,95,0.031046849,Blocked,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Iran,Alireza Jahanbakhsh,96,0.031239294,Blocked,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Iran,Alireza Jahanbakhsh,97,0.011336825,Blocked,Open Play,Right Foot,0
+3857273,Group Stage,Group,2,Iran,Roozbeh Cheshmi,97,0.03268815,Goal,Open Play,Right Foot,1
+3857273,Group Stage,Group,2,Iran,Ramin Rezaeian,100,0.19933115,Goal,Open Play,Right Foot,1
+3857275,Group Stage,Group,1,France,Kingsley Coman,24,0.08786314,Off T,Open Play,Left Foot,0
+3857275,Group Stage,Group,1,Tunisia,Anis Ben Slimane,29,0.1007914,Saved,Open Play,Head,0
+3857275,Group Stage,Group,1,Tunisia,Wahbi Khazri,34,0.016592033,Saved,Open Play,Left Foot,0
+3857275,Group Stage,Group,1,France,Youssouf Fofana,46,0.041162748,Blocked,Open Play,Right Foot,0
+3857275,Group Stage,Group,1,Tunisia,Wahbi Khazri,46,0.010898009,Off T,Open Play,Right Foot,0
+3857275,Group Stage,Group,2,Tunisia,Aïssa Bilal Laïdouni,51,0.013856714,Off T,Open Play,Right Foot,0
+3857275,Group Stage,Group,2,Tunisia,Wahbi Khazri,57,0.15620883,Goal,Open Play,Left Foot,1
+3857275,Group Stage,Group,2,France,Axel Disasi,79,0.061025612,Blocked,Open Play,Head,0
+3857275,Group Stage,Group,2,France,Adrien Rabiot,81,0.080746524,Wayward,Open Play,Right Foot,0
+3857275,Group Stage,Group,2,France,Ousmane Dembélé,81,0.020325886,Saved,Open Play,Right Foot,0
+3857275,Group Stage,Group,2,France,Adrien Rabiot,84,0.06369618,Wayward,Open Play,Left Foot,0
+3857275,Group Stage,Group,2,France,Kylian Mbappé Lottin,88,0.01194291,Saved,Open Play,Right Foot,0
+3857275,Group Stage,Group,2,France,Randal Kolo Muani,89,0.041042205,Blocked,Open Play,Right Foot,0
+3857275,Group Stage,Group,2,France,Kylian Mbappé Lottin,92,0.06416701,Blocked,Free Kick,Right Foot,0
+3857275,Group Stage,Group,2,France,Kylian Mbappé Lottin,92,0.005017159,Saved,Open Play,Right Foot,0
+3857261,Group Stage,Group,1,England,Marcus Rashford,9,0.28441095,Saved,Open Play,Right Foot,0
+3857261,Group Stage,Group,1,England,Phil Foden,14,0.02354375,Off T,Open Play,Left Foot,0
+3857261,Group Stage,Group,1,England,Harry Maguire,17,0.01084097,Off T,Open Play,Head,0
+3857261,Group Stage,Group,1,England,Marcus Rashford,23,0.010357286,Blocked,Open Play,Right Foot,0
+3857261,Group Stage,Group,1,England,Phil Foden,37,0.05725451,Off T,Open Play,Left Foot,0
+3857261,Group Stage,Group,1,Wales,Joe Allen,38,0.022615774,Blocked,Open Play,Right Foot,0
+3857261,Group Stage,Group,1,England,Marcus Rashford,38,0.081256144,Off T,Open Play,Right Foot,0
+3857261,Group Stage,Group,1,England,Harry Kane,43,0.028181294,Blocked,Open Play,Left Foot,0
+3857261,Group Stage,Group,1,England,Harry Kane,47,0.030065771,Blocked,Open Play,Right Foot,0
+3857261,Group Stage,Group,1,England,John Stones,47,0.006450981,Saved,Open Play,Head,0
+3857261,Group Stage,Group,1,Wales,Joe Allen,49,0.04109325,Off T,Open Play,Left Foot,0
+3857261,Group Stage,Group,2,England,Marcus Rashford,49,0.05780817,Goal,Free Kick,Right Foot,1
+3857261,Group Stage,Group,2,England,Phil Foden,50,0.44030064,Goal,Open Play,Left Foot,1
+3857261,Group Stage,Group,2,Wales,Kieffer Roberto Francisco Moore,55,0.00753591,Saved,Open Play,Right Foot,0
+3857261,Group Stage,Group,2,England,Marcus Rashford,67,0.096602984,Goal,Open Play,Left Foot,1
+3857261,Group Stage,Group,2,England,Marcus Rashford,71,0.13184288,Saved,Open Play,Right Foot,0
+3857261,Group Stage,Group,2,Wales,Brennan Johnson,72,0.02192258,Blocked,Open Play,Right Foot,0
+3857261,Group Stage,Group,2,England,Jude Bellingham,76,0.25030845,Saved,Open Play,Right Foot,0
+3857261,Group Stage,Group,2,England,Jude Bellingham,76,0.24362406,Wayward,Open Play,Left Foot,0
+3857261,Group Stage,Group,2,England,Phil Foden,76,0.6100251,Off T,Open Play,Left Foot,0
+3857261,Group Stage,Group,2,Wales,Harry Wilson,82,0.031328887,Blocked,Free Kick,Left Foot,0
+3857261,Group Stage,Group,2,Wales,Rubin Colwill,83,0.025066664,Off T,Open Play,Right Foot,0
+3857261,Group Stage,Group,2,Wales,Kieffer Roberto Francisco Moore,86,0.058446433,Off T,Open Play,Right Foot,0
+3857261,Group Stage,Group,2,England,John Stones,90,0.45507616,Post,Open Play,Left Foot,0
+3857261,Group Stage,Group,2,England,Phil Foden,93,0.09753507,Blocked,Open Play,Left Foot,0
+3857290,Group Stage,Group,1,Cameroon,Bryan Mbeumo,9,0.016072592,Saved,Open Play,Left Foot,0
+3857290,Group Stage,Group,1,Cameroon,Karl Brillant Toko Ekambi,9,0.15900026,Off T,Open Play,Right Foot,0
+3857290,Group Stage,Group,1,Switzerland,Granit Xhaka,11,0.012105021,Off T,Open Play,Left Foot,0
+3857290,Group Stage,Group,1,Cameroon,Ngoran Suiru Fai Collins,25,0.009452554,Off T,Open Play,Right Foot,0
+3857290,Group Stage,Group,1,Cameroon,Martin Hongla Yma II,29,0.08237888,Saved,Open Play,Right Foot,0
+3857290,Group Stage,Group,1,Switzerland,Nico Elvedi,39,0.19001445,Off T,Open Play,Head,0
+3857290,Group Stage,Group,1,Cameroon,Jean-Eric Maxim Choupo-Moting,40,0.041722767,Blocked,Open Play,Right Foot,0
+3857290,Group Stage,Group,1,Switzerland,Manuel Obafemi Akanji,45,0.15555824,Off T,Open Play,Head,0
+3857290,Group Stage,Group,2,Switzerland,Breel-Donald Embolo,47,0.55189455,Goal,Open Play,Right Foot,1
+3857290,Group Stage,Group,2,Cameroon,Nicolas Alexis Julio N'Koulou Ndoubena,49,0.24569963,Saved,Open Play,Head,0
+3857290,Group Stage,Group,2,Cameroon,Jean-Eric Maxim Choupo-Moting,56,0.0123953605,Saved,Open Play,Right Foot,0
+3857290,Group Stage,Group,2,Cameroon,André-Frank Zambo Anguissa,65,0.046351306,Saved,Open Play,Head,0
+3857290,Group Stage,Group,2,Switzerland,Ruben Vargas,65,0.1977995,Saved,Open Play,Right Foot,0
+3857290,Group Stage,Group,2,Switzerland,Granit Xhaka,88,0.048882935,Saved,Open Play,Left Foot,0
+3857290,Group Stage,Group,2,Switzerland,Haris Seferović,94,0.27028984,Blocked,Open Play,Left Foot,0
+3857298,Group Stage,Group,1,Portugal,Otávio Edmilson da Silva Monteiro,4,0.02513017,Off T,Open Play,Right Foot,0
+3857298,Group Stage,Group,1,Portugal,Rúben Diogo Da Silva Neves,5,0.07171052,Blocked,Open Play,Right Foot,0
+3857298,Group Stage,Group,1,Portugal,Cristiano Ronaldo dos Santos Aveiro,9,0.4577736,Saved,Open Play,Right Foot,0
+3857298,Group Stage,Group,1,Portugal,Cristiano Ronaldo dos Santos Aveiro,12,0.2074416,Off T,Open Play,Head,0
+3857298,Group Stage,Group,1,Portugal,João Félix Sequeira,27,0.07848694,Off T,Open Play,Left Foot,0
+3857298,Group Stage,Group,1,Portugal,Otávio Edmilson da Silva Monteiro,35,0.045895047,Saved,Open Play,Right Foot,0
+3857298,Group Stage,Group,1,Portugal,Cristiano Ronaldo dos Santos Aveiro,41,0.030432492,Blocked,Open Play,Left Foot,0
+3857298,Group Stage,Group,2,Ghana,Alidu Seidu,53,0.015372672,Off T,Open Play,Left Foot,0
+3857298,Group Stage,Group,2,Ghana,Mohammed Kudus,54,0.030134441,Off T,Open Play,Left Foot,0
+3857298,Group Stage,Group,2,Portugal,Cristiano Ronaldo dos Santos Aveiro,64,0.7835,Goal,Penalty,Right Foot,1
+3857298,Group Stage,Group,2,Ghana,Iñaki Williams Arthuer,66,0.020453067,Blocked,Open Play,Right Foot,0
+3857298,Group Stage,Group,2,Ghana,Thomas Teye Partey,68,0.021057075,Off T,Open Play,Right Foot,0
+3857298,Group Stage,Group,2,Ghana,Mohammed Kudus,71,0.02159481,Saved,Open Play,Left Foot,0
+3857298,Group Stage,Group,2,Ghana,André Ayew Pelé,72,0.48524466,Goal,Open Play,Right Foot,1
+3857298,Group Stage,Group,2,Portugal,João Félix Sequeira,77,0.21504128,Goal,Open Play,Right Foot,1
+3857298,Group Stage,Group,2,Portugal,Rafael Alexandre Conceição Leão,79,0.15539157,Goal,Open Play,Right Foot,1
+3857298,Group Stage,Group,2,Ghana,Osman Bukari,88,0.15547352,Goal,Open Play,Head,1
+3857298,Group Stage,Group,2,Ghana,Mohamed Salisu,91,0.02431712,Off T,Open Play,Head,0
+3857298,Group Stage,Group,2,Portugal,Rafael Alexandre Conceição Leão,95,0.026070174,Blocked,Open Play,Right Foot,0
+3857298,Group Stage,Group,2,Ghana,Osman Bukari,97,0.0063759447,Off T,Open Play,Right Foot,0
+3857285,Group Stage,Group,1,Senegal,Boulaye Dia,0,0.034865376,Blocked,Open Play,Left Foot,0
+3857285,Group Stage,Group,1,Netherlands,Vincent Janssen,3,0.12169348,Blocked,Open Play,Left Foot,0
+3857285,Group Stage,Group,1,Senegal,Ismaïla Sarr,8,0.059537582,Off T,Open Play,Left Foot,0
+3857285,Group Stage,Group,1,Netherlands,Daley Blind,16,0.04866169,Off T,Open Play,Head,0
+3857285,Group Stage,Group,1,Netherlands,Vincent Janssen,18,0.03382374,Blocked,Open Play,Left Foot,0
+3857285,Group Stage,Group,1,Senegal,Ismaïla Sarr,24,0.034923773,Blocked,Open Play,Right Foot,0
+3857285,Group Stage,Group,1,Netherlands,Virgil van Dijk,26,0.045367446,Off T,Open Play,Head,0
+3857285,Group Stage,Group,1,Senegal,Idrissa Gana Gueye,28,0.025139945,Blocked,Open Play,Right Foot,0
+3857285,Group Stage,Group,1,Senegal,Krépin Diatta,28,0.03131155,Off T,Open Play,Left Foot,0
+3857285,Group Stage,Group,1,Senegal,Youssouf Sabaly,32,0.0068181115,Saved,Open Play,Right Foot,0
+3857285,Group Stage,Group,1,Netherlands,Steven Berghuis,39,0.030127633,Off T,Open Play,Left Foot,0
+3857285,Group Stage,Group,2,Netherlands,Virgil van Dijk,52,0.06871433,Off T,Open Play,Head,0
+3857285,Group Stage,Group,2,Senegal,Youssouf Sabaly,53,0.011074076,Blocked,Open Play,Right Foot,0
+3857285,Group Stage,Group,2,Senegal,Krépin Diatta,57,0.058196757,Wayward,Open Play,Right Foot,0
+3857285,Group Stage,Group,2,Netherlands,Steven Berghuis,59,0.038496487,Blocked,Open Play,Left Foot,0
+3857285,Group Stage,Group,2,Senegal,Boulaye Dia,64,0.04221427,Saved,Open Play,Right Foot,0
+3857285,Group Stage,Group,2,Senegal,Idrissa Gana Gueye,72,0.06520781,Saved,Open Play,Right Foot,0
+3857285,Group Stage,Group,2,Senegal,Cheikh Ahmadou Bamba Mbacke Dieng,74,0.07416881,Off T,Open Play,Left Foot,0
+3857285,Group Stage,Group,2,Senegal,Ismaïla Sarr,81,0.06430619,Off T,Open Play,Head,0
+3857285,Group Stage,Group,2,Netherlands,Cody Mathès Gakpo,83,0.28603274,Goal,Open Play,Head,1
+3857285,Group Stage,Group,2,Senegal,Pape Gueye,85,0.008650101,Saved,Open Play,Left Foot,0
+3857285,Group Stage,Group,2,Senegal,Ismail Jakobs,91,0.014392905,Off T,Open Play,Left Foot,0
+3857285,Group Stage,Group,2,Senegal,Cheikh Ahmadou Bamba Mbacke Dieng,92,0.16068545,Off T,Open Play,Head,0
+3857285,Group Stage,Group,2,Netherlands,Memphis Depay,98,0.102816984,Saved,Open Play,Left Foot,0
+3857285,Group Stage,Group,2,Netherlands,Davy Klaassen,98,0.34814927,Goal,Open Play,Left Foot,1
+3857282,Group Stage,Group,1,United States,Joshua Sargent,9,0.25332773,Post,Open Play,Head,0
+3857282,Group Stage,Group,1,Wales,Ethan Ampadu,13,0.013776194,Off T,Open Play,Right Foot,0
+3857282,Group Stage,Group,1,United States,Sergino Dest,28,0.0066337776,Off T,Open Play,Right Foot,0
+3857282,Group Stage,Group,1,United States,Timothy Weah,35,0.20100605,Goal,Open Play,Right Foot,1
+3857282,Group Stage,Group,1,Wales,Ben Davies,44,0.14399761,Off T,Open Play,Head,0
+3857282,Group Stage,Group,2,Wales,Kieffer Roberto Francisco Moore,60,0.032130886,Blocked,Open Play,Left Foot,0
+3857282,Group Stage,Group,2,Wales,Ben Davies,63,0.18666926,Saved,Open Play,Head,0
+3857282,Group Stage,Group,2,Wales,Kieffer Roberto Francisco Moore,64,0.19270518,Off T,Open Play,Head,0
+3857282,Group Stage,Group,2,United States,Haji Wright,74,0.027433796,Off T,Open Play,Head,0
+3857282,Group Stage,Group,2,United States,Brenden Aaronson,76,0.09428854,Off T,Open Play,Head,0
+3857282,Group Stage,Group,2,Wales,Gareth Frank Bale,81,0.7835,Goal,Penalty,Left Foot,1
+3857282,Group Stage,Group,2,Wales,Brennan Johnson,88,0.042556882,Saved,Open Play,Right Foot,0
+3857282,Group Stage,Group,2,United States,Tyler Adams,91,0.019808901,Blocked,Open Play,Right Foot,0
+3857297,Group Stage,Group,1,Saudi Arabia,Mohammed Al Burayk,7,0.012477021,Blocked,Open Play,Right Foot,0
+3857297,Group Stage,Group,1,Saudi Arabia,Mohammed Kanoo,12,0.03839731,Saved,Open Play,Right Foot,0
+3857297,Group Stage,Group,1,Poland,Krystian Bielik,25,0.075333446,Blocked,Open Play,Head,0
+3857297,Group Stage,Group,1,Saudi Arabia,Saleh Khalid Al Shehri,32,0.044610713,Wayward,Open Play,Head,0
+3857297,Group Stage,Group,1,Poland,Piotr Zieliński,38,0.23496674,Goal,Open Play,Right Foot,1
+3857297,Group Stage,Group,1,Poland,Robert Lewandowski,40,0.009729679,Wayward,Open Play,Right Foot,0
+3857297,Group Stage,Group,1,Saudi Arabia,Salem Mohammed Al Dawsari,45,0.7835,Saved,Penalty,Right Foot,0
+3857297,Group Stage,Group,1,Saudi Arabia,Mohammed Al Burayk,45,0.35719204,Saved,Open Play,Right Foot,0
+3857297,Group Stage,Group,2,Saudi Arabia,Saud Abdullah Abdul Hamid,50,0.005913877,Blocked,Open Play,Right Foot,0
+3857297,Group Stage,Group,2,Saudi Arabia,Mohammed Kanoo,50,0.03705331,Off T,Open Play,Right Foot,0
+3857297,Group Stage,Group,2,Saudi Arabia,Salem Mohammed Al Dawsari,53,0.010959039,Off T,Open Play,Right Foot,0
+3857297,Group Stage,Group,2,Saudi Arabia,Salem Mohammed Al Dawsari,54,0.16438472,Saved,Open Play,Left Foot,0
+3857297,Group Stage,Group,2,Saudi Arabia,Abdulelah Saad Hameed Al-Malki,54,0.0391187,Off T,Open Play,Right Foot,0
+3857297,Group Stage,Group,2,Saudi Arabia,Firas Tariq Nasser Al Albirakan,59,0.11089649,Off T,Open Play,Left Foot,0
+3857297,Group Stage,Group,2,Saudi Arabia,Mohammed Kanoo,60,0.07597345,Off T,Open Play,Right Foot,0
+3857297,Group Stage,Group,2,Poland,Arkadiusz Milik,62,0.13519733,Post,Open Play,Head,0
+3857297,Group Stage,Group,2,Poland,Robert Lewandowski,65,0.25903136,Post,Open Play,Other,0
+3857297,Group Stage,Group,2,Saudi Arabia,Nawaf Shaker Al Abid,67,0.0660456,Blocked,Free Kick,Left Foot,0
+3857297,Group Stage,Group,2,Saudi Arabia,Salem Mohammed Al Dawsari,68,0.03677261,Saved,Open Play,Right Foot,0
+3857297,Group Stage,Group,2,Poland,Robert Lewandowski,72,0.09536816,Blocked,Open Play,Right Foot,0
+3857297,Group Stage,Group,2,Saudi Arabia,Abdulelah Saad Hameed Al-Malki,77,0.10027991,Off T,Open Play,Left Foot,0
+3857297,Group Stage,Group,2,Poland,Krzysztof Piątek,80,0.02819521,Off T,Open Play,Head,0
+3857297,Group Stage,Group,2,Poland,Robert Lewandowski,81,0.47824246,Goal,Open Play,Left Foot,1
+3857297,Group Stage,Group,2,Saudi Arabia,Abdulrahman Al-Obood,86,0.041744728,Off T,Open Play,Head,0
+3857297,Group Stage,Group,2,Poland,Robert Lewandowski,89,0.4181081,Saved,Open Play,Right Foot,0
+3857297,Group Stage,Group,2,Saudi Arabia,Mohammed Kanoo,95,0.046656966,Off T,Open Play,Right Foot,0
+3857294,Group Stage,Group,1,Netherlands,Memphis Depay,0,0.04113277,Off T,Open Play,Right Foot,0
+3857294,Group Stage,Group,1,Qatar,Hassan Khalid Al Heidos,2,0.015712837,Saved,Open Play,Right Foot,0
+3857294,Group Stage,Group,1,Netherlands,Daley Blind,3,0.10723932,Saved,Open Play,Right Foot,0
+3857294,Group Stage,Group,1,Netherlands,Daley Blind,3,0.042171385,Off T,Open Play,Right Foot,0
+3857294,Group Stage,Group,1,Netherlands,Cody Mathès Gakpo,6,0.023612352,Blocked,Open Play,Right Foot,0
+3857294,Group Stage,Group,1,Netherlands,Frenkie de Jong,13,0.032602046,Blocked,Open Play,Right Foot,0
+3857294,Group Stage,Group,1,Netherlands,Memphis Depay,13,0.14338174,Off T,Open Play,Right Foot,0
+3857294,Group Stage,Group,1,Netherlands,Davy Klaassen,18,0.08364612,Off T,Open Play,Head,0
+3857294,Group Stage,Group,1,Qatar,Abdelkarim Hassan Al Haj Fadlalla,24,0.067132466,Off T,Open Play,Right Foot,0
+3857294,Group Stage,Group,1,Netherlands,Memphis Depay,25,0.0753362,Blocked,Open Play,Right Foot,0
+3857294,Group Stage,Group,1,Netherlands,Cody Mathès Gakpo,25,0.14035599,Goal,Open Play,Right Foot,1
+3857294,Group Stage,Group,1,Qatar,Ismaeel Mohammad Mohammad,28,0.03016361,Saved,Open Play,Right Foot,0
+3857294,Group Stage,Group,1,Netherlands,Memphis Depay,47,0.029451067,Off T,Open Play,Right Foot,0
+3857294,Group Stage,Group,2,Netherlands,Memphis Depay,48,0.2959347,Saved,Open Play,Right Foot,0
+3857294,Group Stage,Group,2,Netherlands,Frenkie de Jong,48,0.6883914,Goal,Open Play,Right Foot,1
+3857294,Group Stage,Group,2,Qatar,Abdulaziz Hatem Mohammed Abdullah,76,0.024495702,Saved,Open Play,Right Foot,0
+3857294,Group Stage,Group,2,Qatar,Pedro Miguel Correia,87,0.00621196,Off T,Open Play,Right Foot,0
+3857294,Group Stage,Group,2,Netherlands,Steven Berghuis,91,0.010698183,Post,Open Play,Left Foot,0
+3857266,Group Stage,Group,1,France,Ousmane Dembélé,5,0.04759094,Blocked,Open Play,Right Foot,0
+3857266,Group Stage,Group,1,France,Adrien Rabiot,9,0.10936305,Blocked,Open Play,Head,0
+3857266,Group Stage,Group,1,France,Raphaël Varane,12,0.0425816,Wayward,Open Play,Head,0
+3857266,Group Stage,Group,1,France,Olivier Giroud,14,0.11903284,Wayward,Open Play,Head,0
+3857266,Group Stage,Group,1,France,Adrien Rabiot,20,0.04225832,Saved,Open Play,Head,0
+3857266,Group Stage,Group,1,France,Jules Koundé,29,0.02881258,Blocked,Open Play,Right Foot,0
+3857266,Group Stage,Group,1,France,Antoine Griezmann,32,0.010852635,Saved,Open Play,Left Foot,0
+3857266,Group Stage,Group,1,France,Aurélien Djani Tchouaméni,32,0.054124165,Blocked,Open Play,Right Foot,0
+3857266,Group Stage,Group,1,France,Ousmane Dembélé,32,0.046849832,Blocked,Open Play,Left Foot,0
+3857266,Group Stage,Group,1,France,Adrien Rabiot,33,0.02230111,Blocked,Open Play,Left Foot,0
+3857266,Group Stage,Group,1,Denmark,Andreas Evald Cornelius,35,0.048269883,Off T,Open Play,Right Foot,0
+3857266,Group Stage,Group,1,France,Olivier Giroud,36,0.045027424,Off T,Open Play,Head,0
+3857266,Group Stage,Group,1,France,Kylian Mbappé Lottin,39,0.18605462,Off T,Open Play,Right Foot,0
+3857266,Group Stage,Group,1,Denmark,Christian Dannemann Eriksen,44,0.006951803,Off T,Open Play,Right Foot,0
+3857266,Group Stage,Group,1,France,Kylian Mbappé Lottin,47,0.011081066,Blocked,Open Play,Right Foot,0
+3857266,Group Stage,Group,2,France,Kylian Mbappé Lottin,55,0.03630777,Saved,Open Play,Left Foot,0
+3857266,Group Stage,Group,2,France,Antoine Griezmann,59,0.21733604,Off T,Open Play,Left Foot,0
+3857266,Group Stage,Group,2,France,Kylian Mbappé Lottin,60,0.08505598,Goal,Open Play,Right Foot,1
+3857266,Group Stage,Group,2,Denmark,Joachim Andersen,67,0.082872435,Wayward,Open Play,Head,0
+3857266,Group Stage,Group,2,Denmark,Andreas Christensen,67,0.25384808,Goal,Open Play,Head,1
+3857266,Group Stage,Group,2,Denmark,Jesper Lindstrøm,72,0.18929456,Saved,Open Play,Right Foot,0
+3857266,Group Stage,Group,2,Denmark,Christian Dannemann Eriksen,73,0.0264413,Blocked,Open Play,Left Foot,0
+3857266,Group Stage,Group,2,France,Aurélien Djani Tchouaméni,77,0.22405402,Blocked,Open Play,Head,0
+3857266,Group Stage,Group,2,France,Jules Koundé,78,0.106879756,Off T,Open Play,Head,0
+3857266,Group Stage,Group,2,France,Adrien Rabiot,79,0.080693014,Off T,Open Play,Left Foot,0
+3857266,Group Stage,Group,2,Denmark,Martin Braithwaite Christensen,80,0.23786028,Post,Open Play,Right Foot,0
+3857266,Group Stage,Group,2,Denmark,Pierre-Emile Højbjerg,83,0.015153575,Off T,Open Play,Right Foot,0
+3857266,Group Stage,Group,2,France,Kylian Mbappé Lottin,85,0.38353118,Goal,Open Play,Other,1
+3857266,Group Stage,Group,2,Denmark,Joachim Andersen,88,0.014218964,Blocked,Open Play,Left Foot,0
+3857266,Group Stage,Group,2,France,Kylian Mbappé Lottin,90,0.033781487,Saved,Open Play,Right Foot,0
+3857266,Group Stage,Group,2,Denmark,Joakim Mæhle,96,0.013632962,Off T,Open Play,Right Foot,0
+3857284,Group Stage,Group,1,Germany,Joshua Kimmich,13,0.022911863,Blocked,Open Play,Right Foot,0
+3857284,Group Stage,Group,1,Germany,Antonio Rüdiger,15,0.026021937,Off T,Open Play,Head,0
+3857284,Group Stage,Group,1,Germany,Joshua Kimmich,19,0.05193508,Saved,Open Play,Right Foot,0
+3857284,Group Stage,Group,1,Germany,İlkay Gündoğan,25,0.042519,Blocked,Open Play,Right Foot,0
+3857284,Group Stage,Group,1,Germany,İlkay Gündoğan,27,0.041637745,Saved,Open Play,Right Foot,0
+3857284,Group Stage,Group,1,Germany,İlkay Gündoğan,28,0.12241382,Blocked,Open Play,Right Foot,0
+3857284,Group Stage,Group,1,Germany,İlkay Gündoğan,32,0.7835,Goal,Penalty,Right Foot,1
+3857284,Group Stage,Group,1,Germany,Serge Gnabry,37,0.028658802,Blocked,Open Play,Left Foot,0
+3857284,Group Stage,Group,1,Germany,Jamal Musiala,37,0.03933018,Blocked,Open Play,Right Foot,0
+3857284,Group Stage,Group,1,Germany,İlkay Gündoğan,40,0.031919174,Saved,Open Play,Right Foot,0
+3857284,Group Stage,Group,1,Germany,Joshua Kimmich,41,0.05113006,Off T,Open Play,Right Foot,0
+3857284,Group Stage,Group,1,Germany,Jamal Musiala,44,0.06614002,Off T,Open Play,Right Foot,0
+3857284,Group Stage,Group,1,Germany,Joshua Kimmich,48,0.047906045,Saved,Open Play,Left Foot,0
+3857284,Group Stage,Group,1,Germany,Serge Gnabry,48,0.21508263,Wayward,Open Play,Left Foot,0
+3857284,Group Stage,Group,1,Japan,Daizen Maeda,50,0.07710243,Off T,Open Play,Head,0
+3857284,Group Stage,Group,2,Germany,Serge Gnabry,46,0.013327111,Post,Open Play,Right Foot,0
+3857284,Group Stage,Group,2,Japan,Daichi Kamada,49,0.06444196,Blocked,Open Play,Right Foot,0
+3857284,Group Stage,Group,2,Germany,Jamal Musiala,50,0.15860753,Off T,Open Play,Right Foot,0
+3857284,Group Stage,Group,2,Japan,Takuma Asano,57,0.06737846,Off T,Open Play,Head,0
+3857284,Group Stage,Group,2,Germany,İlkay Gündoğan,59,0.10696415,Post,Open Play,Right Foot,0
+3857284,Group Stage,Group,2,Japan,Takuma Asano,60,0.06586899,Off T,Open Play,Left Foot,0
+3857284,Group Stage,Group,2,Japan,Takuma Asano,65,0.029970925,Blocked,Open Play,Left Foot,0
+3857284,Group Stage,Group,2,Japan,Ko Itakura,66,0.034016185,Blocked,Open Play,Head,0
+3857284,Group Stage,Group,2,Japan,Takuma Asano,67,0.0360808,Blocked,Open Play,Right Foot,0
+3857284,Group Stage,Group,2,Germany,Jonas Hofmann,69,0.32657883,Saved,Open Play,Right Foot,0
+3857284,Group Stage,Group,2,Germany,Serge Gnabry,69,0.02483029,Saved,Open Play,Left Foot,0
+3857284,Group Stage,Group,2,Germany,Serge Gnabry,70,0.11167552,Saved,Open Play,Head,0
+3857284,Group Stage,Group,2,Germany,Serge Gnabry,70,0.0550312,Saved,Open Play,Right Foot,0
+3857284,Group Stage,Group,2,Japan,Junya Ito,72,0.06845111,Saved,Open Play,Right Foot,0
+3857284,Group Stage,Group,2,Japan,Hiroki Sakai,72,0.28772855,Off T,Open Play,Right Foot,0
+3857284,Group Stage,Group,2,Japan,Takumi Minamino,74,0.013784891,Saved,Open Play,Left Foot,0
+3857284,Group Stage,Group,2,Japan,Ritsu Doan,74,0.4777511,Goal,Open Play,Left Foot,1
+3857284,Group Stage,Group,2,Germany,Antonio Rüdiger,79,0.18550046,Off T,Open Play,Head,0
+3857284,Group Stage,Group,2,Japan,Takuma Asano,82,0.02668418,Goal,Open Play,Right Foot,1
+3857284,Group Stage,Group,2,Germany,Niclas Füllkrug,89,0.031593546,Off T,Open Play,Head,0
+3857284,Group Stage,Group,2,Germany,Antonio Rüdiger,93,0.017847534,Off T,Open Play,Right Foot,0
+3857284,Group Stage,Group,2,Germany,Leon Goretzka,94,0.088851534,Off T,Open Play,Right Foot,0
+3857284,Group Stage,Group,2,Germany,Niklas Süle,97,0.07610536,Blocked,Open Play,Right Foot,0
+3857254,Group Stage,Group,1,Tunisia,Youssef Msakni,2,0.023819994,Blocked,Open Play,Right Foot,0
+3857254,Group Stage,Group,1,Tunisia,Issam Jebali,4,0.014059674,Blocked,Open Play,Left Foot,0
+3857254,Group Stage,Group,1,Tunisia,Mohamed Dräger,10,0.033114884,Blocked,Open Play,Right Foot,0
+3857254,Group Stage,Group,1,Tunisia,Youssef Msakni,11,0.04366076,Off T,Open Play,Head,0
+3857254,Group Stage,Group,1,Denmark,Kasper Dolberg,22,0.124032564,Blocked,Open Play,Right Foot,0
+3857254,Group Stage,Group,1,Denmark,Joachim Andersen,22,0.02765422,Saved,Open Play,Left Foot,0
+3857254,Group Stage,Group,1,Denmark,Pierre-Emile Højbjerg,32,0.008709067,Saved,Open Play,Right Foot,0
+3857254,Group Stage,Group,1,Tunisia,Yassine Meriah,38,0.046073906,Blocked,Open Play,Right Foot,0
+3857254,Group Stage,Group,1,Tunisia,Aïssa Bilal Laïdouni,38,0.06712157,Off T,Open Play,Right Foot,0
+3857254,Group Stage,Group,1,Tunisia,Issam Jebali,42,0.4656446,Saved,Open Play,Right Foot,0
+3857254,Group Stage,Group,1,Tunisia,Ellyes Joris Skhiri,42,0.059586592,Off T,Open Play,Left Foot,0
+3857254,Group Stage,Group,2,Tunisia,Issam Jebali,45,0.11338296,Wayward,Open Play,Head,0
+3857254,Group Stage,Group,2,Tunisia,Youssef Msakni,45,0.07208876,Off T,Open Play,Right Foot,0
+3857254,Group Stage,Group,2,Tunisia,Mohamed Dräger,50,0.020917216,Blocked,Open Play,Right Foot,0
+3857254,Group Stage,Group,2,Tunisia,Ellyes Joris Skhiri,52,0.041405495,Blocked,Open Play,Right Foot,0
+3857254,Group Stage,Group,2,Tunisia,Dylan Daniel Mahmoud Bronn,52,0.059058707,Blocked,Open Play,Right Foot,0
+3857254,Group Stage,Group,2,Denmark,Kasper Dolberg,56,0.25651878,Wayward,Open Play,Head,0
+3857254,Group Stage,Group,2,Denmark,Christian Dannemann Eriksen,68,0.08509644,Saved,Open Play,Left Foot,0
+3857254,Group Stage,Group,2,Denmark,Andreas Christensen,69,0.27134958,Wayward,Open Play,Head,0
+3857254,Group Stage,Group,2,Denmark,Andreas Evald Cornelius,69,0.5683119,Post,Open Play,Head,0
+3857254,Group Stage,Group,2,Denmark,Mathias Jensen,75,0.02872357,Off T,Open Play,Right Foot,0
+3857254,Group Stage,Group,2,Denmark,Andreas Evald Cornelius,91,0.14539434,Saved,Open Play,Head,0
+3857254,Group Stage,Group,2,Denmark,Joakim Mæhle,91,0.028684001,Blocked,Open Play,Right Foot,0
+3857254,Group Stage,Group,2,Denmark,Andreas Evald Cornelius,96,0.022084296,Saved,Open Play,Head,0
+3857265,Group Stage,Group,1,Poland,Robert Lewandowski,6,0.056964528,Blocked,Open Play,Head,0
+3857265,Group Stage,Group,1,Mexico,Héctor Alfredo Moreno Herrera,11,0.1766503,Off T,Open Play,Head,0
+3857265,Group Stage,Group,1,Mexico,Ernesto Alexis Vega Rojas,25,0.098180205,Off T,Open Play,Head,0
+3857265,Group Stage,Group,1,Mexico,Ernesto Alexis Vega Rojas,43,0.025630916,Blocked,Open Play,Left Foot,0
+3857265,Group Stage,Group,1,Mexico,Jorge Eduardo Sánchez Ramos,44,0.0069717234,Saved,Open Play,Right Foot,0
+3857265,Group Stage,Group,1,Mexico,Luis Gerardo Chávez Magallón,46,0.008207667,Blocked,Open Play,Left Foot,0
+3857265,Group Stage,Group,2,Mexico,Hirving Rodrigo Lozano Bahena,51,0.02413981,Saved,Open Play,Right Foot,0
+3857265,Group Stage,Group,2,Poland,Robert Lewandowski,57,0.7835,Saved,Penalty,Right Foot,0
+3857265,Group Stage,Group,2,Poland,Jakub Kamiński,57,0.10166888,Blocked,Open Play,Right Foot,0
+3857265,Group Stage,Group,2,Mexico,Ernesto Alexis Vega Rojas,59,0.0609232,Blocked,Open Play,Right Foot,0
+3857265,Group Stage,Group,2,Mexico,Henry Josué Martín Mex,63,0.06434309,Saved,Open Play,Head,0
+3857265,Group Stage,Group,2,Mexico,Ernesto Alexis Vega Rojas,65,0.009746956,Off T,Open Play,Right Foot,0
+3857265,Group Stage,Group,2,Mexico,Ernesto Alexis Vega Rojas,79,0.014301864,Off T,Open Play,Right Foot,0
+3857265,Group Stage,Group,2,Poland,Jakub Piotr Kiwior,81,0.12449861,Wayward,Open Play,Head,0
+3857265,Group Stage,Group,2,Poland,Jakub Kamiński,93,0.04959144,Saved,Open Play,Left Foot,0
+3857265,Group Stage,Group,2,Poland,Grzegorz Krychowiak,95,0.02170277,Off T,Open Play,Right Foot,0
+3857265,Group Stage,Group,2,Mexico,Carlos Uriel Antuna Romero,95,0.0400392,Saved,Open Play,Left Foot,0
+3857301,Group Stage,Group,1,Senegal,Ismaïla Sarr,3,0.07323868,Off T,Open Play,Right Foot,0
+3857301,Group Stage,Group,1,Senegal,Nampalys Mendy,8,0.025409508,Off T,Open Play,Right Foot,0
+3857301,Group Stage,Group,1,Qatar,Akram Hassan Afif,14,0.019990891,Off T,Open Play,Right Foot,0
+3857301,Group Stage,Group,1,Senegal,Krépin Diatta,15,0.039485876,Saved,Open Play,Left Foot,0
+3857301,Group Stage,Group,1,Senegal,Famara Diedhiou,16,0.14633009,Off T,Open Play,Head,0
+3857301,Group Stage,Group,1,Senegal,Idrissa Gana Gueye,23,0.029332913,Off T,Open Play,Right Foot,0
+3857301,Group Stage,Group,1,Qatar,Abdelkarim Hassan Al Haj Fadlalla,25,0.009041326,Blocked,Open Play,Left Foot,0
+3857301,Group Stage,Group,1,Senegal,Boulaye Dia,40,0.23054633,Goal,Open Play,Right Foot,1
+3857301,Group Stage,Group,2,Senegal,Famara Diedhiou,47,0.038498666,Goal,Open Play,Head,1
+3857301,Group Stage,Group,2,Qatar,Abdelkarim Hassan Al Haj Fadlalla,54,0.16305494,Blocked,Open Play,Right Foot,0
+3857301,Group Stage,Group,2,Senegal,Ismaïla Sarr,56,0.030363984,Blocked,Open Play,Left Foot,0
+3857301,Group Stage,Group,2,Senegal,Famara Diedhiou,58,0.05329144,Blocked,Open Play,Right Foot,0
+3857301,Group Stage,Group,2,Qatar,Abdelkarim Hassan Al Haj Fadlalla,60,0.006098259,Off T,Open Play,Right Foot,0
+3857301,Group Stage,Group,2,Qatar,Almoez Ali Zainalabiddin Abdulla,62,0.21404111,Saved,Open Play,Left Foot,0
+3857301,Group Stage,Group,2,Qatar,Ismaeel Mohammad Mohammad,66,0.3277431,Saved,Open Play,Other,0
+3857301,Group Stage,Group,2,Senegal,Nampalys Mendy,68,0.067961,Off T,Open Play,Right Foot,0
+3857301,Group Stage,Group,2,Qatar,Mohammed Muntari,77,0.072239615,Goal,Open Play,Head,1
+3857301,Group Stage,Group,2,Senegal,Boulaye Dia,80,0.052429575,Wayward,Open Play,Head,0
+3857301,Group Stage,Group,2,Senegal,Cheikh Ahmadou Bamba Mbacke Dieng,83,0.11607656,Goal,Open Play,Right Foot,1
+3857301,Group Stage,Group,2,Qatar,Abdelkarim Hassan Al Haj Fadlalla,88,0.023370314,Off T,Open Play,Left Foot,0
+3857301,Group Stage,Group,2,Qatar,Mohammed Muntari,89,0.06740542,Blocked,Open Play,Head,0
+3857301,Group Stage,Group,2,Qatar,Almoez Ali Zainalabiddin Abdulla,93,0.057101198,Off T,Open Play,Left Foot,0
+3857268,Group Stage,Group,1,Belgium,Michy Batshuayi Tunga,0,0.017552001,Saved,Open Play,Right Foot,0
+3857268,Group Stage,Group,1,Canada,Stephen Antunes Eustáquio,1,0.0798905,Blocked,Open Play,Right Foot,0
+3857268,Group Stage,Group,1,Canada,Jonathan David,6,0.12589528,Blocked,Open Play,Right Foot,0
+3857268,Group Stage,Group,1,Canada,Tajon Buchanan,7,0.05664073,Blocked,Open Play,Right Foot,0
+3857268,Group Stage,Group,1,Canada,Alphonso Davies,10,0.7835,Saved,Penalty,Left Foot,0
+3857268,Group Stage,Group,1,Canada,Jonathan David,10,0.20472932,Off T,Open Play,Right Foot,0
+3857268,Group Stage,Group,1,Canada,Richie Laryea,12,0.033730526,Off T,Open Play,Left Foot,0
+3857268,Group Stage,Group,1,Canada,Jonathan David,12,0.08619453,Blocked,Open Play,Left Foot,0
+3857268,Group Stage,Group,1,Canada,David Junior Hoilett,15,0.04071268,Off T,Open Play,Left Foot,0
+3857268,Group Stage,Group,1,Belgium,Michy Batshuayi Tunga,22,0.04664896,Blocked,Open Play,Right Foot,0
+3857268,Group Stage,Group,1,Canada,Atiba Hutchinson,26,0.04634635,Off T,Open Play,Right Foot,0
+3857268,Group Stage,Group,1,Canada,Alistair Johnston,29,0.033541974,Saved,Open Play,Right Foot,0
+3857268,Group Stage,Group,1,Canada,Jonathan David,30,0.08845105,Blocked,Open Play,Right Foot,0
+3857268,Group Stage,Group,1,Canada,Jonathan David,31,0.088843234,Off T,Open Play,Head,0
+3857268,Group Stage,Group,1,Belgium,Michy Batshuayi Tunga,32,0.08121458,Off T,Open Play,Right Foot,0
+3857268,Group Stage,Group,1,Belgium,Michy Batshuayi Tunga,43,0.24992359,Goal,Open Play,Left Foot,1
+3857268,Group Stage,Group,1,Canada,Tajon Buchanan,46,0.29588586,Off T,Open Play,Left Foot,0
+3857268,Group Stage,Group,1,Canada,Stephen Antunes Eustáquio,48,0.048581414,Blocked,Open Play,Right Foot,0
+3857268,Group Stage,Group,2,Canada,Jonathan David,47,0.120068476,Off T,Open Play,Head,0
+3857268,Group Stage,Group,2,Canada,Stephen Antunes Eustáquio,49,0.03604073,Off T,Open Play,Right Foot,0
+3857268,Group Stage,Group,2,Canada,Tajon Buchanan,62,0.0587075,Off T,Open Play,Right Foot,0
+3857268,Group Stage,Group,2,Canada,Richie Laryea,66,0.022910038,Off T,Open Play,Right Foot,0
+3857268,Group Stage,Group,2,Belgium,Michy Batshuayi Tunga,66,0.0897183,Blocked,Open Play,Right Foot,0
+3857268,Group Stage,Group,2,Canada,Jonathan David,76,0.04574546,Blocked,Open Play,Left Foot,0
+3857268,Group Stage,Group,2,Canada,Cyle Larin,79,0.07200206,Saved,Open Play,Head,0
+3857268,Group Stage,Group,2,Belgium,Leander Dendoncker,84,0.08894938,Off T,Open Play,Head,0
+3857268,Group Stage,Group,2,Belgium,Kevin De Bruyne,85,0.061057936,Off T,Open Play,Right Foot,0
+3857268,Group Stage,Group,2,Canada,Cyle Larin,85,0.111036494,Off T,Open Play,Head,0
+3857268,Group Stage,Group,2,Belgium,Thomas Meunier,90,0.025805552,Blocked,Open Play,Right Foot,0
+3857268,Group Stage,Group,2,Belgium,Kevin De Bruyne,90,0.009170555,Saved,Open Play,Right Foot,0
+3857268,Group Stage,Group,2,Canada,Cyle Larin,91,0.06675813,Blocked,Open Play,Head,0
+3857269,Group Stage,Group,1,Switzerland,Silvan Widmer,5,0.05117428,Off T,Open Play,Right Foot,0
+3857269,Group Stage,Group,1,Brazil,Vinícius José Paixão de Oliveira Júnior,26,0.21638125,Saved,Open Play,Right Foot,0
+3857269,Group Stage,Group,1,Brazil,Carlos Henrique Casimiro,27,0.023129713,Wayward,Open Play,Right Foot,0
+3857269,Group Stage,Group,1,Brazil,Raphael Dias Belloli,30,0.02201561,Saved,Open Play,Left Foot,0
+3857269,Group Stage,Group,1,Brazil,Richarlison de Andrade,31,0.022230485,Blocked,Open Play,Head,0
+3857269,Group Stage,Group,1,Brazil,Éder Gabriel Militão,36,0.02857021,Blocked,Open Play,Right Foot,0
+3857269,Group Stage,Group,1,Brazil,Thiago Emiliano da Silva,43,0.14148508,Blocked,Open Play,Head,0
+3857269,Group Stage,Group,2,Switzerland,Djibril Sow,52,0.087867536,Blocked,Open Play,Right Foot,0
+3857269,Group Stage,Group,2,Switzerland,Ruben Vargas,53,0.029704679,Blocked,Open Play,Right Foot,0
+3857269,Group Stage,Group,2,Switzerland,Manuel Obafemi Akanji,54,0.028123023,Wayward,Open Play,Head,0
+3857269,Group Stage,Group,2,Switzerland,Djibril Sow,59,0.0625126,Blocked,Open Play,Right Foot,0
+3857269,Group Stage,Group,2,Switzerland,Edimilson Fernandes,59,0.029247057,Blocked,Open Play,Right Foot,0
+3857269,Group Stage,Group,2,Brazil,Marcos Aoás Corrêa,69,0.07814184,Wayward,Open Play,Head,0
+3857269,Group Stage,Group,2,Brazil,Richarlison de Andrade,71,0.038312852,Blocked,Open Play,Left Foot,0
+3857269,Group Stage,Group,2,Brazil,Bruno Guimarães Rodriguez Moura,80,0.021188514,Saved,Open Play,Head,0
+3857269,Group Stage,Group,2,Brazil,Carlos Henrique Casimiro,82,0.068805926,Goal,Open Play,Right Foot,1
+3857269,Group Stage,Group,2,Brazil,Rodrygo Silva de Goes,86,0.04824855,Saved,Open Play,Right Foot,0
+3857269,Group Stage,Group,2,Brazil,Antony Matheus dos Santos,86,0.020722246,Off T,Open Play,Left Foot,0
+3857269,Group Stage,Group,2,Brazil,Rodrygo Silva de Goes,93,0.19349767,Blocked,Open Play,Right Foot,0
+3869321,Quarter-finals,Knockout,1,Argentina,Rodrigo Javier De Paul,4,0.02377054,Blocked,Open Play,Right Foot,0
+3869321,Quarter-finals,Knockout,1,Argentina,Lionel Andrés Messi Cuccittini,21,0.037832856,Off T,Open Play,Left Foot,0
+3869321,Quarter-finals,Knockout,1,Netherlands,Steven Bergwijn,23,0.089517,Off T,Open Play,Left Foot,0
+3869321,Quarter-finals,Knockout,1,Argentina,Rodrigo Javier De Paul,32,0.049762752,Saved,Open Play,Right Foot,0
+3869321,Quarter-finals,Knockout,1,Argentina,Nahuel Molina Lucero,34,0.43442267,Goal,Open Play,Right Foot,1
+3869321,Quarter-finals,Knockout,1,Argentina,Lionel Andrés Messi Cuccittini,39,0.03387043,Saved,Open Play,Right Foot,0
+3869321,Quarter-finals,Knockout,2,Argentina,Lionel Andrés Messi Cuccittini,62,0.07608311,Off T,Free Kick,Left Foot,0
+3869321,Quarter-finals,Knockout,2,Argentina,Lionel Andrés Messi Cuccittini,72,0.7835,Goal,Penalty,Left Foot,1
+3869321,Quarter-finals,Knockout,2,Netherlands,Wout Weghorst,82,0.047416847,Goal,Open Play,Head,1
+3869321,Quarter-finals,Knockout,2,Netherlands,Steven Berghuis,84,0.032538008,Blocked,Open Play,Left Foot,0
+3869321,Quarter-finals,Knockout,2,Netherlands,Denzel Dumfries,89,0.047394842,Off T,Open Play,Right Foot,0
+3869321,Quarter-finals,Knockout,2,Netherlands,Steven Berghuis,92,0.08017064,Blocked,Free Kick,Left Foot,0
+3869321,Quarter-finals,Knockout,2,Netherlands,Wout Weghorst,100,0.21959315,Goal,Open Play,Left Foot,1
+3869321,Quarter-finals,Knockout,4,Argentina,Lionel Andrés Messi Cuccittini,109,0.035418287,Off T,Open Play,Left Foot,0
+3869321,Quarter-finals,Knockout,4,Netherlands,Luuk de Jong,112,0.05290734,Blocked,Open Play,Left Foot,0
+3869321,Quarter-finals,Knockout,4,Argentina,Lautaro Javier Martínez,113,0.2245604,Blocked,Open Play,Right Foot,0
+3869321,Quarter-finals,Knockout,4,Argentina,Enzo Fernandez,114,0.032085553,Blocked,Open Play,Left Foot,0
+3869321,Quarter-finals,Knockout,4,Argentina,Germán Alejandro Pezzella,115,0.04452438,Off T,Open Play,Head,0
+3869321,Quarter-finals,Knockout,4,Argentina,Lautaro Javier Martínez,118,0.08241133,Saved,Open Play,Left Foot,0
+3869321,Quarter-finals,Knockout,4,Argentina,Lionel Andrés Messi Cuccittini,119,0.04201436,Blocked,Open Play,Left Foot,0
+3869321,Quarter-finals,Knockout,4,Argentina,Enzo Fernandez,120,0.038940463,Post,Open Play,Right Foot,0
+3857292,Group Stage,Group,1,Germany,Jamal Musiala,1,0.06331741,Saved,Open Play,Right Foot,0
+3857292,Group Stage,Group,1,Germany,Leon Goretzka,6,0.15352516,Wayward,Open Play,Right Foot,0
+3857292,Group Stage,Group,1,Germany,Thomas Müller,8,0.14610097,Off T,Open Play,Head,0
+3857292,Group Stage,Group,1,Germany,Serge Gnabry,9,0.0895267,Goal,Open Play,Head,1
+3857292,Group Stage,Group,1,Germany,Leon Goretzka,13,0.18187125,Saved,Open Play,Head,0
+3857292,Group Stage,Group,1,Germany,Thomas Müller,20,0.069567084,Wayward,Open Play,Head,0
+3857292,Group Stage,Group,1,Germany,Serge Gnabry,29,0.044056788,Blocked,Open Play,Right Foot,0
+3857292,Group Stage,Group,1,Germany,Joshua Kimmich,34,0.011488004,Saved,Open Play,Right Foot,0
+3857292,Group Stage,Group,1,Germany,Jamal Musiala,35,0.16202919,Off T,Open Play,Right Foot,0
+3857292,Group Stage,Group,1,Germany,Serge Gnabry,38,0.06251996,Off T,Open Play,Right Foot,0
+3857292,Group Stage,Group,1,Costa Rica,Keysher Fuller Spence,41,0.14103858,Saved,Open Play,Right Foot,0
+3857292,Group Stage,Group,1,Germany,Leroy Sané,44,0.080942705,Off T,Open Play,Left Foot,0
+3857292,Group Stage,Group,1,Germany,Leroy Sané,45,0.078109905,Blocked,Open Play,Left Foot,0
+3857292,Group Stage,Group,2,Costa Rica,Keysher Fuller Spence,51,0.050267275,Blocked,Open Play,Right Foot,0
+3857292,Group Stage,Group,2,Costa Rica,Yeltsin Ignacio Tejeda Valverde,51,0.042256437,Saved,Open Play,Right Foot,0
+3857292,Group Stage,Group,2,Germany,Serge Gnabry,54,0.029866349,Blocked,Open Play,Right Foot,0
+3857292,Group Stage,Group,2,Germany,Leroy Sané,54,0.02438984,Off T,Open Play,Left Foot,0
+3857292,Group Stage,Group,2,Costa Rica,Kendall Jamaal Waston Manley,57,0.099276,Saved,Open Play,Head,0
+3857292,Group Stage,Group,2,Costa Rica,Yeltsin Ignacio Tejeda Valverde,57,0.4798206,Goal,Open Play,Right Foot,1
+3857292,Group Stage,Group,2,Germany,Jamal Musiala,60,0.082946144,Post,Open Play,Left Foot,0
+3857292,Group Stage,Group,2,Germany,Jamal Musiala,60,0.1066145,Off T,Open Play,Right Foot,0
+3857292,Group Stage,Group,2,Germany,Thomas Müller,61,0.05438086,Blocked,Open Play,Right Foot,0
+3857292,Group Stage,Group,2,Germany,Antonio Rüdiger,61,0.41498688,Post,Open Play,Right Foot,0
+3857292,Group Stage,Group,2,Germany,Jamal Musiala,66,0.037713535,Post,Open Play,Right Foot,0
+3857292,Group Stage,Group,2,Germany,Kai Havertz,66,0.110909514,Off T,Open Play,Right Foot,0
+3857292,Group Stage,Group,2,Costa Rica,Juan Pablo Vargas Campos,69,0.18427365,Saved,Open Play,Left Foot,0
+3857292,Group Stage,Group,2,Germany,Kai Havertz,72,0.4749194,Goal,Open Play,Right Foot,1
+3857292,Group Stage,Group,2,Germany,Kai Havertz,73,0.14038351,Off T,Open Play,Left Foot,0
+3857292,Group Stage,Group,2,Germany,Niclas Füllkrug,75,0.36338806,Saved,Open Play,Right Foot,0
+3857292,Group Stage,Group,2,Costa Rica,Jewison Bennette,79,0.037811525,Off T,Open Play,Left Foot,0
+3857292,Group Stage,Group,2,Germany,Jamal Musiala,83,0.060394496,Off T,Open Play,Right Foot,0
+3857292,Group Stage,Group,2,Germany,Kai Havertz,84,0.31018513,Goal,Open Play,Left Foot,1
+3857292,Group Stage,Group,2,Germany,Kai Havertz,85,0.11890341,Saved,Open Play,Left Foot,0
+3857292,Group Stage,Group,2,Germany,Mario Götze,85,0.066507556,Saved,Open Play,Head,0
+3857292,Group Stage,Group,2,Germany,Niclas Füllkrug,88,0.510154,Goal,Open Play,Left Foot,1
+3857292,Group Stage,Group,2,Germany,Niclas Füllkrug,94,0.046867393,Blocked,Open Play,Right Foot,0
+3857292,Group Stage,Group,2,Germany,Niclas Füllkrug,95,0.13407986,Off T,Open Play,Head,0
+3857292,Group Stage,Group,2,Germany,Jamal Musiala,99,0.085460834,Saved,Open Play,Left Foot,0
+3857295,Group Stage,Group,1,Japan,Ritsu Doan,2,0.015573137,Wayward,Open Play,Left Foot,0
+3857295,Group Stage,Group,1,Costa Rica,Gerson Torres Barrantes,3,0.01353695,Wayward,Open Play,Left Foot,0
+3857295,Group Stage,Group,1,Costa Rica,Francisco Javier Calvo Quesada,34,0.014244432,Blocked,Open Play,Left Foot,0
+3857295,Group Stage,Group,1,Costa Rica,Joel Nathaniel Campbell Samuels,34,0.051288527,Off T,Open Play,Left Foot,0
+3857295,Group Stage,Group,1,Japan,Wataru Endo,37,0.03132781,Blocked,Open Play,Left Foot,0
+3857295,Group Stage,Group,2,Japan,Hidemasa Morita,45,0.09737273,Saved,Open Play,Right Foot,0
+3857295,Group Stage,Group,2,Japan,Takuma Asano,45,0.051375452,Blocked,Open Play,Right Foot,0
+3857295,Group Stage,Group,2,Japan,Wataru Endo,47,0.042255066,Blocked,Open Play,Right Foot,0
+3857295,Group Stage,Group,2,Japan,Takuma Asano,47,0.08747226,Saved,Open Play,Head,0
+3857295,Group Stage,Group,2,Japan,Ko Itakura,49,0.07774679,Blocked,Open Play,Left Foot,0
+3857295,Group Stage,Group,2,Japan,Wataru Endo,49,0.04122181,Blocked,Open Play,Right Foot,0
+3857295,Group Stage,Group,2,Japan,Yuki Soma,56,0.022210024,Wayward,Open Play,Right Foot,0
+3857295,Group Stage,Group,2,Japan,Yuki Soma,62,0.08557594,Off T,Free Kick,Right Foot,0
+3857295,Group Stage,Group,2,Japan,Daichi Kamada,71,0.10029054,Blocked,Free Kick,Right Foot,0
+3857295,Group Stage,Group,2,Japan,Yuki Soma,71,0.027111016,Blocked,Open Play,Right Foot,0
+3857295,Group Stage,Group,2,Costa Rica,Keysher Fuller Spence,80,0.120298475,Goal,Open Play,Left Foot,1
+3857295,Group Stage,Group,2,Japan,Daichi Kamada,87,0.09400092,Saved,Open Play,Right Foot,0
+3869685,Final,Knockout,1,Argentina,Alexis Mac Allister,4,0.024542088,Saved,Open Play,Right Foot,0
+3869685,Final,Knockout,1,Argentina,Rodrigo Javier De Paul,7,0.062813334,Blocked,Open Play,Right Foot,0
+3869685,Final,Knockout,1,Argentina,Ángel Fabián Di María Hernández,16,0.106800534,Off T,Open Play,Right Foot,0
+3869685,Final,Knockout,1,Argentina,Lionel Andrés Messi Cuccittini,22,0.7835,Goal,Penalty,Left Foot,1
+3869685,Final,Knockout,1,Argentina,Alexis Mac Allister,31,0.010577817,Wayward,Open Play,Right Foot,0
+3869685,Final,Knockout,1,Argentina,Ángel Fabián Di María Hernández,35,0.30340916,Goal,Open Play,Left Foot,1
+3869685,Final,Knockout,2,Argentina,Rodrigo Javier De Paul,48,0.040216275,Saved,Open Play,Right Foot,0
+3869685,Final,Knockout,2,Argentina,Julián Álvarez,58,0.05953379,Saved,Open Play,Left Foot,0
+3869685,Final,Knockout,2,Argentina,Lionel Andrés Messi Cuccittini,59,0.11555985,Off T,Open Play,Right Foot,0
+3869685,Final,Knockout,2,France,Randal Kolo Muani,67,0.09618377,Off T,Open Play,Head,0
+3869685,Final,Knockout,2,France,Kylian Mbappé Lottin,70,0.050644457,Off T,Open Play,Right Foot,0
+3869685,Final,Knockout,2,Argentina,Enzo Fernandez,71,0.041589838,Saved,Open Play,Right Foot,0
+3869685,Final,Knockout,2,France,Kylian Mbappé Lottin,79,0.7835,Goal,Penalty,Right Foot,1
+3869685,Final,Knockout,2,France,Kylian Mbappé Lottin,80,0.1017027,Goal,Open Play,Right Foot,1
+3869685,Final,Knockout,2,Argentina,Enzo Fernandez,83,0.030159522,Blocked,Open Play,Right Foot,0
+3869685,Final,Knockout,2,France,Kylian Mbappé Lottin,92,0.0324491,Blocked,Open Play,Right Foot,0
+3869685,Final,Knockout,2,France,Adrien Rabiot,93,0.09333491,Saved,Open Play,Left Foot,0
+3869685,Final,Knockout,2,Argentina,Lionel Andrés Messi Cuccittini,96,0.0430315,Saved,Open Play,Left Foot,0
+3869685,Final,Knockout,3,Argentina,Alexis Mac Allister,92,0.019259434,Off T,Open Play,Right Foot,0
+3869685,Final,Knockout,3,France,Youssouf Fofana,99,0.023031652,Blocked,Open Play,Right Foot,0
+3869685,Final,Knockout,3,Argentina,Lautaro Javier Martínez,104,0.23260574,Blocked,Open Play,Right Foot,0
+3869685,Final,Knockout,3,Argentina,Gonzalo Ariel Montiel,104,0.020604363,Blocked,Open Play,Right Foot,0
+3869685,Final,Knockout,3,Argentina,Lautaro Javier Martínez,105,0.14029205,Off T,Open Play,Left Foot,0
+3869685,Final,Knockout,4,Argentina,Lionel Andrés Messi Cuccittini,106,0.024784861,Saved,Open Play,Left Foot,0
+3869685,Final,Knockout,4,Argentina,Lautaro Javier Martínez,107,0.10407211,Saved,Open Play,Right Foot,0
+3869685,Final,Knockout,4,Argentina,Lionel Andrés Messi Cuccittini,107,0.48840353,Goal,Open Play,Right Foot,1
+3869685,Final,Knockout,4,France,Kylian Mbappé Lottin,115,0.03075741,Blocked,Open Play,Right Foot,0
+3869685,Final,Knockout,4,France,Kylian Mbappé Lottin,117,0.7835,Goal,Penalty,Right Foot,1
+3869685,Final,Knockout,4,France,Randal Kolo Muani,122,0.27751395,Saved,Open Play,Right Foot,0
+3869685,Final,Knockout,4,Argentina,Lautaro Javier Martínez,122,0.10655013,Off T,Open Play,Head,0
+3869684,3rd Place Final,Knockout,1,Croatia,Joško Gvardiol,6,0.1243582,Goal,Open Play,Head,1
+3869684,3rd Place Final,Knockout,1,Morocco,Achraf Dari,8,0.4178385,Goal,Open Play,Head,1
+3869684,3rd Place Final,Knockout,1,Croatia,Mislav Oršić,9,0.02730659,Off T,Open Play,Right Foot,0
+3869684,3rd Place Final,Knockout,1,Croatia,Josip Stanišić,13,0.040524755,Off T,Open Play,Right Foot,0
+3869684,3rd Place Final,Knockout,1,Croatia,Mislav Oršić,17,0.11308218,Blocked,Open Play,Right Foot,0
+3869684,3rd Place Final,Knockout,1,Croatia,Andrej Kramarić,17,0.13429043,Saved,Open Play,Head,0
+3869684,3rd Place Final,Knockout,1,Croatia,Luka Modrić,23,0.07012748,Saved,Open Play,Left Foot,0
+3869684,3rd Place Final,Knockout,1,Morocco,Sofiane Boufal,32,0.08611878,Off T,Open Play,Left Foot,0
+3869684,3rd Place Final,Knockout,1,Morocco,Youssef En-Nesyri,36,0.04761149,Off T,Open Play,Head,0
+3869684,3rd Place Final,Knockout,1,Morocco,Hakim Ziyech,39,0.014617449,Off T,Open Play,Left Foot,0
+3869684,3rd Place Final,Knockout,1,Croatia,Mislav Oršić,41,0.013095795,Goal,Open Play,Right Foot,1
+3869684,3rd Place Final,Knockout,1,Croatia,Marko Livaja,46,0.02019975,Blocked,Open Play,Right Foot,0
+3869684,3rd Place Final,Knockout,2,Croatia,Mislav Oršić,46,0.028195048,Blocked,Open Play,Right Foot,0
+3869684,3rd Place Final,Knockout,2,Croatia,Mislav Oršić,54,0.0065055056,Off T,Open Play,Right Foot,0
+3869684,3rd Place Final,Knockout,2,Morocco,Youssef En-Nesyri,64,0.072652236,Blocked,Open Play,Head,0
+3869684,3rd Place Final,Knockout,2,Croatia,Nikola Vlašić,70,0.03597725,Off T,Open Play,Right Foot,0
+3869684,3rd Place Final,Knockout,2,Morocco,Youssef En-Nesyri,74,0.16040824,Saved,Open Play,Left Foot,0
+3869684,3rd Place Final,Knockout,2,Croatia,Mateo Kovačić,86,0.23560598,Off T,Open Play,Left Foot,0
+3869684,3rd Place Final,Knockout,2,Morocco,Youssef En-Nesyri,89,0.057190012,Blocked,Open Play,Head,0
+3869684,3rd Place Final,Knockout,2,Morocco,Hakim Ziyech,90,0.021768013,Off T,Open Play,Left Foot,0
+3869684,3rd Place Final,Knockout,2,Morocco,Youssef En-Nesyri,95,0.1132524,Off T,Open Play,Head,0
+3857256,Group Stage,Group,1,Switzerland,Granit Xhaka,0,0.036565553,Blocked,Open Play,Left Foot,0
+3857256,Group Stage,Group,1,Switzerland,Breel-Donald Embolo,0,0.35328916,Saved,Open Play,Left Foot,0
+3857256,Group Stage,Group,1,Switzerland,Granit Xhaka,0,0.06952749,Saved,Open Play,Right Foot,0
+3857256,Group Stage,Group,1,Serbia,Nikola Milenković,4,0.08160872,Off T,Open Play,Head,0
+3857256,Group Stage,Group,1,Serbia,Andrija Živković,10,0.030001678,Post,Open Play,Left Foot,0
+3857256,Group Stage,Group,1,Serbia,Dušan Vlahović,10,0.5168786,Saved,Open Play,Other,0
+3857256,Group Stage,Group,1,Switzerland,Remo Freuler,13,0.09611784,Blocked,Open Play,Left Foot,0
+3857256,Group Stage,Group,1,Switzerland,Xherdan Shaqiri,19,0.06969889,Goal,Open Play,Left Foot,1
+3857256,Group Stage,Group,1,Switzerland,Granit Xhaka,21,0.04476528,Saved,Open Play,Left Foot,0
+3857256,Group Stage,Group,1,Serbia,Dušan Vlahović,22,0.08628477,Saved,Open Play,Head,0
+3857256,Group Stage,Group,1,Serbia,Aleksandar Mitrović,25,0.06371751,Goal,Open Play,Head,1
+3857256,Group Stage,Group,1,Switzerland,Xherdan Shaqiri,29,0.3934682,Off T,Open Play,Left Foot,0
+3857256,Group Stage,Group,1,Serbia,Dušan Vlahović,34,0.15928414,Goal,Open Play,Left Foot,1
+3857256,Group Stage,Group,1,Switzerland,Ruben Vargas,37,0.0683221,Blocked,Open Play,Right Foot,0
+3857256,Group Stage,Group,1,Switzerland,Breel-Donald Embolo,43,0.72697556,Goal,Open Play,Right Foot,1
+3857256,Group Stage,Group,1,Serbia,Aleksandar Mitrović,47,0.056521177,Wayward,Open Play,Right Foot,0
+3857256,Group Stage,Group,2,Switzerland,Remo Freuler,47,0.15381548,Goal,Open Play,Left Foot,1
+3857256,Group Stage,Group,2,Switzerland,Fabian Lukas Schär,56,0.07925899,Blocked,Open Play,Right Foot,0
+3857256,Group Stage,Group,2,Switzerland,Breel-Donald Embolo,56,0.6647709,Off T,Open Play,Right Foot,0
+3857256,Group Stage,Group,2,Serbia,Dušan Tadić,60,0.061684445,Off T,Open Play,Left Foot,0
+3857256,Group Stage,Group,2,Serbia,Aleksandar Mitrović,70,0.03203667,Blocked,Open Play,Right Foot,0
+3857256,Group Stage,Group,2,Serbia,Luka Jović,72,0.02594082,Blocked,Open Play,Head,0
+3857256,Group Stage,Group,2,Switzerland,Manuel Obafemi Akanji,81,0.030122569,Off T,Open Play,Right Foot,0
+3857256,Group Stage,Group,2,Switzerland,Christian Fassnacht,88,0.31681746,Saved,Open Play,Right Foot,0
+3857256,Group Stage,Group,2,Serbia,Luka Jović,91,0.03223471,Off T,Open Play,Head,0
+3857256,Group Stage,Group,2,Serbia,Nemanja Radonjić,99,0.042810295,Off T,Open Play,Left Foot,0
+3869151,Round of 16,Knockout,1,Argentina,Alejandro Darío Gómez,16,0.011147299,Off T,Open Play,Right Foot,0
+3869151,Round of 16,Knockout,1,Australia,Harry Souttar,28,0.06809473,Blocked,Open Play,Head,0
+3869151,Round of 16,Knockout,1,Argentina,Lionel Andrés Messi Cuccittini,34,0.06663833,Goal,Open Play,Left Foot,1
+3869151,Round of 16,Knockout,2,Argentina,Lionel Andrés Messi Cuccittini,49,0.04517154,Saved,Open Play,Left Foot,0
+3869151,Round of 16,Knockout,2,Argentina,Julián Álvarez,56,0.28060678,Goal,Open Play,Right Foot,1
+3869151,Round of 16,Knockout,2,Argentina,Lionel Andrés Messi Cuccittini,65,0.032841697,Off T,Open Play,Left Foot,0
+3869151,Round of 16,Knockout,2,Argentina,Nicolás Alejandro Tagliafico,74,0.05181273,Off T,Open Play,Left Foot,0
+3869151,Round of 16,Knockout,2,Australia,Craig Goodwin,76,0.013616442,Blocked,Open Play,Left Foot,0
+3869151,Round of 16,Knockout,2,Australia,Aziz Eraltay Behich,80,0.07721693,Blocked,Open Play,Right Foot,0
+3869151,Round of 16,Knockout,2,Australia,Ajdin Hrustic,80,0.033247408,Off T,Open Play,Left Foot,0
+3869151,Round of 16,Knockout,2,Argentina,Lautaro Javier Martínez,87,0.051439364,Off T,Open Play,Right Foot,0
+3869151,Round of 16,Knockout,2,Argentina,Lautaro Javier Martínez,88,0.24890411,Off T,Open Play,Right Foot,0
+3869151,Round of 16,Knockout,2,Argentina,Lautaro Javier Martínez,92,0.37209997,Saved,Open Play,Left Foot,0
+3869151,Round of 16,Knockout,2,Argentina,Lionel Andrés Messi Cuccittini,92,0.055600196,Off T,Open Play,Left Foot,0
+3869151,Round of 16,Knockout,2,Argentina,Exequiel Alejandro Palacios,93,0.046685893,Blocked,Open Play,Right Foot,0
+3869151,Round of 16,Knockout,2,Argentina,Lionel Andrés Messi Cuccittini,93,0.032042325,Blocked,Open Play,Left Foot,0
+3869151,Round of 16,Knockout,2,Argentina,Lautaro Javier Martínez,93,0.076142184,Saved,Open Play,Left Foot,0
+3869151,Round of 16,Knockout,2,Argentina,Lionel Andrés Messi Cuccittini,94,0.110446885,Wayward,Open Play,Left Foot,0
+3869151,Round of 16,Knockout,2,Australia,Garang Kuol,96,0.23394231,Saved,Open Play,Right Foot,0
+3857257,Group Stage,Group,1,Australia,Riley McGree,2,0.038979717,Blocked,Open Play,Left Foot,0
+3857257,Group Stage,Group,1,Denmark,Jesper Lindstrøm,10,0.09599891,Blocked,Open Play,Right Foot,0
+3857257,Group Stage,Group,1,Denmark,Mathias Jensen,10,0.019605601,Saved,Open Play,Right Foot,0
+3857257,Group Stage,Group,1,Denmark,Andreas Skov Olsen,13,0.10059545,Off T,Open Play,Right Foot,0
+3857257,Group Stage,Group,1,Australia,Riley McGree,21,0.010740947,Saved,Open Play,Left Foot,0
+3857257,Group Stage,Group,1,Denmark,Andreas Skov Olsen,24,0.09373255,Saved,Open Play,Right Foot,0
+3857257,Group Stage,Group,1,Denmark,Christian Dannemann Eriksen,28,0.035615563,Off T,Open Play,Right Foot,0
+3857257,Group Stage,Group,1,Australia,Mitchell Thomas Duke,31,0.037495814,Saved,Open Play,Head,0
+3857257,Group Stage,Group,1,Australia,Mitchell Thomas Duke,40,0.010397313,Saved,Open Play,Right Foot,0
+3857257,Group Stage,Group,2,Australia,Aziz Eraltay Behich,46,0.049681988,Blocked,Open Play,Right Foot,0
+3857257,Group Stage,Group,2,Australia,Jackson Irvine,47,0.17342122,Off T,Open Play,Left Foot,0
+3857257,Group Stage,Group,2,Denmark,Andreas Skov Olsen,51,0.046983063,Blocked,Open Play,Left Foot,0
+3857257,Group Stage,Group,2,Australia,Mathew Leckie,59,0.11353828,Goal,Open Play,Left Foot,1
+3857257,Group Stage,Group,2,Denmark,Andreas Skov Olsen,68,0.070518844,Blocked,Open Play,Left Foot,0
+3857257,Group Stage,Group,2,Denmark,Joachim Andersen,68,0.020115681,Off T,Open Play,Head,0
+3857257,Group Stage,Group,2,Denmark,Alexander Hartmann Bah,76,0.019515881,Blocked,Open Play,Right Foot,0
+3857257,Group Stage,Group,2,Denmark,Kasper Dolberg,76,0.049264465,Saved,Open Play,Left Foot,0
+3857257,Group Stage,Group,2,Denmark,Jesper Lindstrøm,81,0.048889678,Blocked,Open Play,Right Foot,0
+3857257,Group Stage,Group,2,Australia,Keanu Baccus,84,0.035468098,Blocked,Open Play,Right Foot,0
+3857257,Group Stage,Group,2,Denmark,Alexander Hartmann Bah,87,0.03670106,Off T,Open Play,Right Foot,0
+3857257,Group Stage,Group,2,Denmark,Kasper Dolberg,94,0.08217044,Saved,Open Play,Right Foot,0
+3857257,Group Stage,Group,2,Denmark,Andreas Evald Cornelius,94,0.017447446,Off T,Open Play,Head,0
+3857258,Group Stage,Group,1,Brazil,Neymar da Silva Santos Junior,12,0.00018,Saved,Corner,Right Foot,0
+3857258,Group Stage,Group,1,Brazil,Neymar da Silva Santos Junior,20,0.020173745,Blocked,Open Play,Right Foot,0
+3857258,Group Stage,Group,1,Brazil,Carlos Henrique Casimiro,20,0.0075366697,Saved,Open Play,Right Foot,0
+3857258,Group Stage,Group,1,Brazil,Raphael Dias Belloli,34,0.119197816,Saved,Open Play,Left Foot,0
+3857258,Group Stage,Group,1,Serbia,Filip Mladenović,36,0.026318645,Off T,Open Play,Head,0
+3857258,Group Stage,Group,1,Brazil,Vinícius José Paixão de Oliveira Júnior,40,0.09814694,Off T,Open Play,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Raphael Dias Belloli,45,0.4224228,Saved,Open Play,Left Foot,0
+3857258,Group Stage,Group,2,Brazil,Neymar da Silva Santos Junior,49,0.06281959,Blocked,Free Kick,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Thiago Emiliano da Silva,50,0.06673048,Blocked,Open Play,Head,0
+3857258,Group Stage,Group,2,Brazil,Richarlison de Andrade,50,0.0399856,Blocked,Open Play,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Danilo Luiz da Silva,53,0.016877638,Wayward,Open Play,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Neymar da Silva Santos Junior,54,0.11246919,Off T,Open Play,Left Foot,0
+3857258,Group Stage,Group,2,Brazil,Alex Sandro Lobo Silva,59,0.021819543,Post,Open Play,Left Foot,0
+3857258,Group Stage,Group,2,Brazil,Vinícius José Paixão de Oliveira Júnior,59,0.009459062,Off T,Open Play,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Vinícius José Paixão de Oliveira Júnior,61,0.07986015,Saved,Open Play,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Richarlison de Andrade,61,0.568145,Goal,Open Play,Right Foot,1
+3857258,Group Stage,Group,2,Brazil,Vinícius José Paixão de Oliveira Júnior,66,0.14253756,Off T,Open Play,Left Foot,0
+3857258,Group Stage,Group,2,Serbia,Strahinja Pavlović,68,0.098937765,Off T,Open Play,Head,0
+3857258,Group Stage,Group,2,Serbia,Darko Lazović,69,0.018288644,Off T,Open Play,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Richarlison de Andrade,72,0.07569885,Goal,Open Play,Right Foot,1
+3857258,Group Stage,Group,2,Brazil,Carlos Henrique Casimiro,76,0.010592449,Blocked,Open Play,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Carlos Henrique Casimiro,80,0.06218912,Post,Open Play,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Rodrygo Silva de Goes,81,0.03669105,Saved,Open Play,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Frederico Rodrigues Santos,82,0.088970646,Saved,Open Play,Left Foot,0
+3857258,Group Stage,Group,2,Serbia,Nikola Milenković,84,0.011090157,Blocked,Open Play,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Rodrygo Silva de Goes,86,0.051727816,Off T,Open Play,Right Foot,0
+3857258,Group Stage,Group,2,Brazil,Antony Matheus dos Santos,87,0.009657804,Off T,Open Play,Left Foot,0
+3857258,Group Stage,Group,2,Serbia,Nemanja Radonjić,97,0.008691933,Blocked,Open Play,Right Foot,0
+3857288,Group Stage,Group,1,Australia,Fran Karačić,5,0.015131147,Blocked,Open Play,Right Foot,0
+3857288,Group Stage,Group,1,Tunisia,Mohamed Dräger,20,0.029703999,Off T,Open Play,Right Foot,0
+3857288,Group Stage,Group,1,Australia,Mitchell Thomas Duke,22,0.04459479,Goal,Open Play,Head,1
+3857288,Group Stage,Group,1,Australia,Mitchell Thomas Duke,26,0.03948435,Blocked,Open Play,Head,0
+3857288,Group Stage,Group,1,Australia,Jackson Irvine,33,0.07543106,Off T,Open Play,Right Foot,0
+3857288,Group Stage,Group,1,Tunisia,Youssef Msakni,37,0.031703874,Blocked,Open Play,Right Foot,0
+3857288,Group Stage,Group,1,Tunisia,Mohamed Dräger,40,0.21984866,Blocked,Open Play,Right Foot,0
+3857288,Group Stage,Group,1,Australia,Mitchell Thomas Duke,43,0.040856346,Saved,Open Play,Head,0
+3857288,Group Stage,Group,1,Australia,Fran Karačić,43,0.035070673,Blocked,Open Play,Left Foot,0
+3857288,Group Stage,Group,1,Australia,Fran Karačić,45,0.0052714557,Wayward,Open Play,Right Foot,0
+3857288,Group Stage,Group,1,Tunisia,Youssef Msakni,47,0.23484555,Off T,Open Play,Right Foot,0
+3857288,Group Stage,Group,2,Australia,Mitchell Thomas Duke,56,0.06400663,Wayward,Open Play,Head,0
+3857288,Group Stage,Group,2,Tunisia,Ferjani Sassi,60,0.020219443,Off T,Open Play,Right Foot,0
+3857288,Group Stage,Group,2,Tunisia,Youssef Msakni,65,0.058604978,Blocked,Open Play,Right Foot,0
+3857288,Group Stage,Group,2,Tunisia,Youssef Msakni,71,0.026706748,Saved,Open Play,Left Foot,0
+3857288,Group Stage,Group,2,Tunisia,Youssef Msakni,71,0.048467197,Saved,Open Play,Right Foot,0
+3857288,Group Stage,Group,2,Australia,Aaron Mooy,73,0.039191317,Off T,Open Play,Right Foot,0
+3857288,Group Stage,Group,2,Tunisia,Youssef Msakni,74,0.10262261,Off T,Open Play,Head,0
+3857288,Group Stage,Group,2,Tunisia,Montassar Omar Talbi,83,0.012159805,Saved,Open Play,Right Foot,0
+3857288,Group Stage,Group,2,Tunisia,Taha Yassine Khenissi,85,0.012915949,Blocked,Open Play,Right Foot,0
+3857288,Group Stage,Group,2,Tunisia,Naïm Sliti,86,0.1403044,Blocked,Open Play,Left Foot,0
+3857288,Group Stage,Group,2,Tunisia,Wahbi Khazri,87,0.09264534,Saved,Open Play,Left Foot,0
+3857288,Group Stage,Group,2,Tunisia,Wahbi Khazri,91,0.021421792,Blocked,Open Play,Right Foot,0
+3857267,Group Stage,Group,1,Senegal,Idrissa Gana Gueye,2,0.21271749,Off T,Open Play,Right Foot,0
+3857267,Group Stage,Group,1,Senegal,Boulaye Dia,7,0.16839646,Off T,Open Play,Right Foot,0
+3857267,Group Stage,Group,1,Ecuador,Enner Remberto Valencia Lastra,9,0.021615954,Blocked,Free Kick,Right Foot,0
+3857267,Group Stage,Group,1,Ecuador,Enner Remberto Valencia Lastra,9,0.02803523,Blocked,Open Play,Right Foot,0
+3857267,Group Stage,Group,1,Senegal,Ismaïla Sarr,10,0.042373266,Blocked,Open Play,Right Foot,0
+3857267,Group Stage,Group,1,Senegal,Iliman Ndiaye,11,0.02889044,Off T,Open Play,Left Foot,0
+3857267,Group Stage,Group,1,Senegal,Ismaïla Sarr,23,0.023828069,Blocked,Open Play,Right Foot,0
+3857267,Group Stage,Group,1,Senegal,Pape Gueye,24,0.025696881,Blocked,Open Play,Left Foot,0
+3857267,Group Stage,Group,1,Senegal,Abdou Diallo,24,0.035411544,Wayward,Open Play,Head,0
+3857267,Group Stage,Group,1,Senegal,Pathé Ismaël Ciss,36,0.03057826,Off T,Open Play,Head,0
+3857267,Group Stage,Group,1,Senegal,Ismaïla Sarr,43,0.7835,Goal,Penalty,Right Foot,1
+3857267,Group Stage,Group,1,Senegal,Iliman Ndiaye,46,0.04522632,Blocked,Open Play,Left Foot,0
+3857267,Group Stage,Group,2,Ecuador,José Adoni Cifuentes Charcopa,48,0.025271386,Saved,Open Play,Right Foot,0
+3857267,Group Stage,Group,2,Ecuador,Michael Steveen Estrada Martínez,56,0.042533338,Off T,Open Play,Head,0
+3857267,Group Stage,Group,2,Ecuador,Felix Eduardo Torres Caicedo,66,0.15397952,Wayward,Open Play,Head,0
+3857267,Group Stage,Group,2,Ecuador,Moisés Isaac Caicedo Corozo,66,0.5894187,Goal,Open Play,Right Foot,1
+3857267,Group Stage,Group,2,Senegal,Kalidou Koulibaly,69,0.23427999,Goal,Open Play,Right Foot,1
+3857267,Group Stage,Group,2,Ecuador,Gonzalo Jordy Plata Jiménez,75,0.058988493,Saved,Open Play,Left Foot,0
+3857267,Group Stage,Group,2,Senegal,Boulaye Dia,81,0.04455093,Off T,Open Play,Right Foot,0
+3857267,Group Stage,Group,2,Senegal,Pape Gueye,87,0.03201506,Saved,Open Play,Right Foot,0
+3857267,Group Stage,Group,2,Ecuador,Jeremy Leonel Sarmiento Morante,88,0.02928531,Saved,Open Play,Head,0
+3857267,Group Stage,Group,2,Ecuador,Jackson Gabriel Porozo Vernaza,93,0.052534856,Off T,Open Play,Head,0
+3857287,Group Stage,Group,1,Uruguay,Matías Vecino Falero,12,0.052239094,Saved,Open Play,Head,0
+3857287,Group Stage,Group,1,Uruguay,Federico Santiago Valverde Dipetta,18,0.05187739,Off T,Open Play,Left Foot,0
+3857287,Group Stage,Group,1,South Korea,Ui-Jo Hwang,33,0.323128,Off T,Open Play,Right Foot,0
+3857287,Group Stage,Group,1,South Korea,In-Beom Hwang,38,0.007071261,Off T,Open Play,Right Foot,0
+3857287,Group Stage,Group,1,Uruguay,Diego Roberto Godín Leal,42,0.054689027,Post,Open Play,Head,0
+3857287,Group Stage,Group,1,Uruguay,José María Giménez de Vargas,45,0.046385217,Off T,Open Play,Head,0
+3857287,Group Stage,Group,2,South Korea,Min Jae Kim,52,0.046898182,Wayward,Open Play,Other,0
+3857287,Group Stage,Group,2,Uruguay,Rodrigo Bentancur Colmán,54,0.052523207,Blocked,Open Play,Right Foot,0
+3857287,Group Stage,Group,2,Uruguay,Federico Santiago Valverde Dipetta,68,0.014167523,Wayward,Open Play,Right Foot,0
+3857287,Group Stage,Group,2,Uruguay,Edinson Roberto Cavani Gómez,68,0.03804607,Blocked,Open Play,Right Foot,0
+3857287,Group Stage,Group,2,South Korea,Kang-In Lee,74,0.023162797,Blocked,Open Play,Left Foot,0
+3857287,Group Stage,Group,2,South Korea,Gue-Sung Cho,76,0.036145955,Off T,Open Play,Left Foot,0
+3857287,Group Stage,Group,2,Uruguay,Darwin Gabriel Núñez Ribeiro,80,0.028178101,Off T,Open Play,Right Foot,0
+3857287,Group Stage,Group,2,Uruguay,Edinson Roberto Cavani Gómez,86,0.06689449,Off T,Open Play,Head,0
+3857287,Group Stage,Group,2,Uruguay,Federico Santiago Valverde Dipetta,88,0.012294213,Post,Open Play,Right Foot,0
+3857287,Group Stage,Group,2,South Korea,Heung-Min Son,89,0.0335565,Off T,Open Play,Left Foot,0
+3857287,Group Stage,Group,2,South Korea,In-Beom Hwang,93,0.023029828,Off T,Open Play,Left Foot,0
+3869486,Quarter-finals,Knockout,1,Portugal,João Félix Sequeira,3,0.0989785,Saved,Open Play,Head,0
+3869486,Quarter-finals,Knockout,1,Morocco,Youssef En-Nesyri,5,0.117904566,Off T,Open Play,Head,0
+3869486,Quarter-finals,Knockout,1,Portugal,Raphaël Adelino José Guerreiro,12,0.019215545,Blocked,Open Play,Left Foot,0
+3869486,Quarter-finals,Knockout,1,Morocco,Hakim Ziyech,17,0.008206696,Off T,Open Play,Left Foot,0
+3869486,Quarter-finals,Knockout,1,Morocco,Youssef En-Nesyri,25,0.043849364,Off T,Open Play,Head,0
+3869486,Quarter-finals,Knockout,1,Portugal,João Félix Sequeira,30,0.027014187,Blocked,Open Play,Right Foot,0
+3869486,Quarter-finals,Knockout,1,Morocco,Selim Amallah,34,0.06053267,Off T,Open Play,Left Foot,0
+3869486,Quarter-finals,Knockout,1,Morocco,Sofiane Boufal,34,0.03503226,Saved,Open Play,Right Foot,0
+3869486,Quarter-finals,Knockout,1,Portugal,João Félix Sequeira,38,0.060545366,Off T,Open Play,Right Foot,0
+3869486,Quarter-finals,Knockout,1,Morocco,Youssef En-Nesyri,41,0.20030825,Goal,Open Play,Head,1
+3869486,Quarter-finals,Knockout,1,Portugal,Bruno Miguel Borges Fernandes,44,0.0067060287,Post,Open Play,Right Foot,0
+3869486,Quarter-finals,Knockout,1,Morocco,Yahia Attiyat allah,46,0.082217455,Off T,Open Play,Left Foot,0
+3869486,Quarter-finals,Knockout,2,Morocco,Azzedine Ounahi,55,0.032880384,Off T,Open Play,Right Foot,0
+3869486,Quarter-finals,Knockout,2,Portugal,Gonçalo Matias Ramos,57,0.10594022,Off T,Open Play,Head,0
+3869486,Quarter-finals,Knockout,2,Portugal,João Félix Sequeira,60,0.026895314,Blocked,Open Play,Head,0
+3869486,Quarter-finals,Knockout,2,Portugal,Bruno Miguel Borges Fernandes,63,0.057325892,Off T,Open Play,Right Foot,0
+3869486,Quarter-finals,Knockout,2,Portugal,Bernardo Mota Veiga de Carvalho e Silva,70,0.10927713,Wayward,Open Play,Right Foot,0
+3869486,Quarter-finals,Knockout,2,Portugal,João Félix Sequeira,81,0.025960794,Saved,Open Play,Left Foot,0
+3869486,Quarter-finals,Knockout,2,Portugal,Cristiano Ronaldo dos Santos Aveiro,90,0.05699573,Saved,Open Play,Right Foot,0
+3869486,Quarter-finals,Knockout,2,Morocco,Zakaria Aboukhlal,95,0.39109123,Saved,Open Play,Right Foot,0
+3869486,Quarter-finals,Knockout,2,Portugal,Kléper Laveran Lima Ferreira,96,0.14926605,Off T,Open Play,Head,0
+3857260,Group Stage,Group,1,Mexico,Luis Gerardo Chávez Magallón,1,0.021919996,Off T,Open Play,Left Foot,0
+3857260,Group Stage,Group,1,Saudi Arabia,Saleh Khalid Al Shehri,2,0.02182735,Saved,Open Play,Left Foot,0
+3857260,Group Stage,Group,1,Mexico,Ernesto Alexis Vega Rojas,2,0.3665275,Saved,Open Play,Right Foot,0
+3857260,Group Stage,Group,1,Saudi Arabia,Mohammed Kanoo,7,0.047937077,Off T,Open Play,Right Foot,0
+3857260,Group Stage,Group,1,Saudi Arabia,Mohammed Kanoo,12,0.073429175,Off T,Free Kick,Right Foot,0
+3857260,Group Stage,Group,1,Mexico,Luis Gerardo Chávez Magallón,22,0.01981399,Saved,Open Play,Left Foot,0
+3857260,Group Stage,Group,1,Mexico,Orbelín Pineda Alvarado,24,0.0489465,Saved,Open Play,Right Foot,0
+3857260,Group Stage,Group,1,Mexico,Orbelín Pineda Alvarado,26,0.30787364,Wayward,Open Play,Head,0
+3857260,Group Stage,Group,1,Mexico,Luis Gerardo Chávez Magallón,34,0.016814427,Blocked,Open Play,Left Foot,0
+3857260,Group Stage,Group,1,Mexico,Jesús Daniel Gallardo Vasconcelos,35,0.06430086,Off T,Open Play,Right Foot,0
+3857260,Group Stage,Group,1,Mexico,Luis Gerardo Chávez Magallón,40,0.0066389865,Blocked,Free Kick,Left Foot,0
+3857260,Group Stage,Group,1,Mexico,Orbelín Pineda Alvarado,40,0.062194254,Blocked,Open Play,Left Foot,0
+3857260,Group Stage,Group,1,Mexico,Ernesto Alexis Vega Rojas,44,0.04950449,Blocked,Open Play,Right Foot,0
+3857260,Group Stage,Group,1,Mexico,Luis Gerardo Chávez Magallón,44,0.015146091,Blocked,Open Play,Left Foot,0
+3857260,Group Stage,Group,1,Saudi Arabia,Ali Al Hassan,50,0.10154356,Off T,Open Play,Head,0
+3857260,Group Stage,Group,2,Mexico,Luis Gerardo Chávez Magallón,46,0.018109906,Saved,Open Play,Left Foot,0
+3857260,Group Stage,Group,2,Mexico,Hirving Rodrigo Lozano Bahena,46,0.0068189544,Blocked,Open Play,Right Foot,0
+3857260,Group Stage,Group,2,Mexico,Henry Josué Martín Mex,46,0.28809994,Goal,Open Play,Left Foot,1
+3857260,Group Stage,Group,2,Saudi Arabia,Sultan Abdullah Salim Al Ghannam,49,0.21450256,Off T,Open Play,Right Foot,0
+3857260,Group Stage,Group,2,Mexico,Luis Gerardo Chávez Magallón,51,0.024289701,Goal,Free Kick,Left Foot,1
+3857260,Group Stage,Group,2,Saudi Arabia,Sultan Abdullah Salim Al Ghannam,54,0.030311959,Off T,Open Play,Head,0
+3857260,Group Stage,Group,2,Mexico,Henry Josué Martín Mex,58,0.09122391,Wayward,Open Play,Head,0
+3857260,Group Stage,Group,2,Saudi Arabia,Abdulelah Al Amri,61,0.037819926,Off T,Open Play,Head,0
+3857260,Group Stage,Group,2,Mexico,Hirving Rodrigo Lozano Bahena,66,0.05300886,Saved,Open Play,Right Foot,0
+3857260,Group Stage,Group,2,Saudi Arabia,Firas Tariq Nasser Al Albirakan,66,0.013105479,Blocked,Open Play,Left Foot,0
+3857260,Group Stage,Group,2,Mexico,Henry Josué Martín Mex,69,0.22500646,Off T,Open Play,Left Foot,0
+3857260,Group Stage,Group,2,Mexico,Luis Gerardo Chávez Magallón,72,0.027150616,Saved,Free Kick,Left Foot,0
+3857260,Group Stage,Group,2,Mexico,Orbelín Pineda Alvarado,75,0.08600338,Off T,Open Play,Right Foot,0
+3857260,Group Stage,Group,2,Mexico,Carlos Uriel Antuna Romero,77,0.26870292,Blocked,Open Play,Right Foot,0
+3857260,Group Stage,Group,2,Mexico,Edson Omar Álvarez Velázquez,77,0.013687578,Saved,Open Play,Right Foot,0
+3857260,Group Stage,Group,2,Saudi Arabia,Salem Mohammed Al Dawsari,80,0.019886926,Off T,Open Play,Right Foot,0
+3857260,Group Stage,Group,2,Mexico,Luis Gerardo Chávez Magallón,82,0.057560198,Blocked,Open Play,Left Foot,0
+3857260,Group Stage,Group,2,Mexico,Rogelio Gabriel Funes Mori,88,0.06664524,Blocked,Open Play,Right Foot,0
+3857260,Group Stage,Group,2,Mexico,Hirving Rodrigo Lozano Bahena,91,0.05359905,Saved,Free Kick,Right Foot,0
+3857260,Group Stage,Group,2,Mexico,Hirving Rodrigo Lozano Bahena,93,0.06253588,Off T,Open Play,Right Foot,0
+3857260,Group Stage,Group,2,Saudi Arabia,Salem Mohammed Al Dawsari,94,0.51574713,Goal,Open Play,Right Foot,1
+3857264,Group Stage,Group,1,Poland,Krystian Bielik,4,0.061495427,Blocked,Open Play,Left Foot,0
+3857264,Group Stage,Group,1,Argentina,Lionel Andrés Messi Cuccittini,6,0.050872557,Saved,Open Play,Right Foot,0
+3857264,Group Stage,Group,1,Argentina,Ángel Fabián Di María Hernández,8,0.034158513,Blocked,Open Play,Left Foot,0
+3857264,Group Stage,Group,1,Argentina,Lionel Andrés Messi Cuccittini,9,0.053250678,Saved,Open Play,Left Foot,0
+3857264,Group Stage,Group,1,Argentina,Marcos Javier Acuña,16,0.05141401,Off T,Open Play,Right Foot,0
+3857264,Group Stage,Group,1,Poland,Kamil Glik,21,0.06557972,Wayward,Open Play,Right Foot,0
+3857264,Group Stage,Group,1,Argentina,Julián Álvarez,27,0.1493578,Blocked,Open Play,Right Foot,0
+3857264,Group Stage,Group,1,Argentina,Marcos Javier Acuña,27,0.024708062,Off T,Open Play,Left Foot,0
+3857264,Group Stage,Group,1,Argentina,Ángel Fabián Di María Hernández,32,0.00018,Saved,Corner,Left Foot,0
+3857264,Group Stage,Group,1,Argentina,Enzo Fernandez,34,0.024548035,Off T,Open Play,Right Foot,0
+3857264,Group Stage,Group,1,Argentina,Julián Álvarez,35,0.19083758,Saved,Open Play,Left Foot,0
+3857264,Group Stage,Group,1,Argentina,Lionel Andrés Messi Cuccittini,38,0.7835,Saved,Penalty,Left Foot,0
+3857264,Group Stage,Group,1,Argentina,Julián Álvarez,42,0.03720347,Saved,Open Play,Right Foot,0
+3857264,Group Stage,Group,1,Argentina,Rodrigo Javier De Paul,42,0.3152717,Saved,Open Play,Other,0
+3857264,Group Stage,Group,1,Argentina,Ángel Fabián Di María Hernández,43,0.010134568,Saved,Open Play,Left Foot,0
+3857264,Group Stage,Group,2,Argentina,Alexis Mac Allister,45,0.107545994,Goal,Open Play,Right Foot,1
+3857264,Group Stage,Group,2,Poland,Kamil Glik,49,0.04381306,Off T,Open Play,Head,0
+3857264,Group Stage,Group,2,Poland,Michał Skóraś,52,0.026707038,Blocked,Open Play,Left Foot,0
+3857264,Group Stage,Group,2,Argentina,Lionel Andrés Messi Cuccittini,52,0.06119443,Wayward,Open Play,Left Foot,0
+3857264,Group Stage,Group,2,Argentina,Lionel Andrés Messi Cuccittini,55,0.058334265,Wayward,Open Play,Left Foot,0
+3857264,Group Stage,Group,2,Argentina,Julián Álvarez,55,0.15200824,Blocked,Open Play,Left Foot,0
+3857264,Group Stage,Group,2,Argentina,Alexis Mac Allister,60,0.13009955,Saved,Open Play,Left Foot,0
+3857264,Group Stage,Group,2,Argentina,Lionel Andrés Messi Cuccittini,63,0.023947677,Blocked,Open Play,Left Foot,0
+3857264,Group Stage,Group,2,Argentina,Julián Álvarez,66,0.10054177,Goal,Open Play,Right Foot,1
+3857264,Group Stage,Group,2,Argentina,Lionel Andrés Messi Cuccittini,70,0.13232325,Saved,Open Play,Left Foot,0
+3857264,Group Stage,Group,2,Argentina,Julián Álvarez,72,0.18145993,Off T,Open Play,Right Foot,0
+3857264,Group Stage,Group,2,Argentina,Lautaro Javier Martínez,85,0.17955275,Off T,Open Play,Right Foot,0
+3857264,Group Stage,Group,2,Argentina,Nicolás Alejandro Tagliafico,91,0.22421487,Saved,Open Play,Left Foot,0
+3857289,Group Stage,Group,1,Mexico,César Jasib Montes Castro,9,0.0988946,Off T,Open Play,Left Foot,0
+3857289,Group Stage,Group,1,Argentina,Lautaro Javier Martínez,39,0.13799548,Off T,Open Play,Head,0
+3857289,Group Stage,Group,1,Mexico,Ernesto Alexis Vega Rojas,44,0.05948228,Saved,Free Kick,Right Foot,0
+3857289,Group Stage,Group,1,Mexico,Ernesto Alexis Vega Rojas,49,0.0077116457,Off T,Open Play,Right Foot,0
+3857289,Group Stage,Group,2,Mexico,Hirving Rodrigo Lozano Bahena,47,0.040303126,Blocked,Open Play,Right Foot,0
+3857289,Group Stage,Group,2,Argentina,Lionel Andrés Messi Cuccittini,50,0.067327775,Off T,Free Kick,Left Foot,0
+3857289,Group Stage,Group,2,Argentina,Lionel Andrés Messi Cuccittini,63,0.033919714,Goal,Open Play,Left Foot,1
+3857289,Group Stage,Group,2,Argentina,Nahuel Molina Lucero,69,0.050896797,Off T,Open Play,Right Foot,0
+3857289,Group Stage,Group,2,Argentina,Enzo Fernandez,86,0.035064373,Goal,Open Play,Right Foot,1
+3869254,Round of 16,Knockout,1,Switzerland,Breel-Donald Embolo,4,0.06137733,Blocked,Open Play,Left Foot,0
+3869254,Round of 16,Knockout,1,Portugal,Gonçalo Matias Ramos,16,0.10102074,Goal,Open Play,Left Foot,1
+3869254,Round of 16,Knockout,1,Portugal,Otávio Edmilson da Silva Monteiro,21,0.032515083,Saved,Open Play,Right Foot,0
+3869254,Round of 16,Knockout,1,Portugal,Gonçalo Matias Ramos,21,0.072023906,Saved,Open Play,Right Foot,0
+3869254,Round of 16,Knockout,1,Switzerland,Xherdan Shaqiri,29,0.023890225,Saved,Free Kick,Left Foot,0
+3869254,Round of 16,Knockout,1,Portugal,Kléper Laveran Lima Ferreira,32,0.12779379,Goal,Open Play,Head,1
+3869254,Round of 16,Knockout,1,Switzerland,Remo Freuler,37,0.2948616,Saved,Open Play,Head,0
+3869254,Round of 16,Knockout,1,Switzerland,Fabian Lukas Schär,37,0.024413843,Off T,Open Play,Right Foot,0
+3869254,Round of 16,Knockout,1,Portugal,Gonçalo Matias Ramos,42,0.31703457,Saved,Open Play,Left Foot,0
+3869254,Round of 16,Knockout,1,Portugal,Raphaël Adelino José Guerreiro,47,0.021823613,Off T,Open Play,Left Foot,0
+3869254,Round of 16,Knockout,2,Portugal,Gonçalo Matias Ramos,48,0.09938955,Wayward,Open Play,Head,0
+3869254,Round of 16,Knockout,2,Portugal,Gonçalo Matias Ramos,50,0.5086819,Goal,Open Play,Left Foot,1
+3869254,Round of 16,Knockout,2,Portugal,João Félix Sequeira,52,0.043932665,Blocked,Open Play,Left Foot,0
+3869254,Round of 16,Knockout,2,Portugal,Kléper Laveran Lima Ferreira,53,0.05800441,Wayward,Open Play,Head,0
+3869254,Round of 16,Knockout,2,Portugal,Raphaël Adelino José Guerreiro,54,0.35848966,Goal,Open Play,Left Foot,1
+3869254,Round of 16,Knockout,2,Switzerland,Manuel Obafemi Akanji,57,0.6688656,Goal,Open Play,Right Foot,1
+3869254,Round of 16,Knockout,2,Switzerland,Xherdan Shaqiri,65,0.007870479,Wayward,Open Play,Left Foot,0
+3869254,Round of 16,Knockout,2,Portugal,Gonçalo Matias Ramos,66,0.46699882,Goal,Open Play,Right Foot,1
+3869254,Round of 16,Knockout,2,Switzerland,Denis Lemi Zakaria Lako Lado,70,0.04188712,Blocked,Open Play,Right Foot,0
+3869254,Round of 16,Knockout,2,Portugal,Cristiano Ronaldo dos Santos Aveiro,75,0.028790973,Blocked,Free Kick,Right Foot,0
+3869254,Round of 16,Knockout,2,Switzerland,Breel-Donald Embolo,79,0.032889098,Blocked,Open Play,Right Foot,0
+3869254,Round of 16,Knockout,2,Switzerland,Granit Xhaka,80,0.0836758,Off T,Open Play,Head,0
+3869254,Round of 16,Knockout,2,Switzerland,Noah Okafor,84,0.032096077,Blocked,Open Play,Right Foot,0
+3869254,Round of 16,Knockout,2,Portugal,Rafael Alexandre Conceição Leão,91,0.010257767,Goal,Open Play,Right Foot,1
+3869254,Round of 16,Knockout,2,Portugal,Rúben Santos Gato Alves Dias,93,0.03750256,Blocked,Open Play,Head,0
+3869118,Round of 16,Knockout,1,England,John Stones,20,0.08366814,Off T,Open Play,Other,0
+3869118,Round of 16,Knockout,1,Senegal,Boulaye Dia,21,0.05336251,Blocked,Open Play,Right Foot,0
+3869118,Round of 16,Knockout,1,Senegal,Ismaïla Sarr,22,0.629174,Off T,Open Play,Right Foot,0
+3869118,Round of 16,Knockout,1,Senegal,Boulaye Dia,31,0.0358749,Saved,Open Play,Left Foot,0
+3869118,Round of 16,Knockout,1,England,Jordan Brian Henderson,38,0.13174866,Goal,Open Play,Left Foot,1
+3869118,Round of 16,Knockout,1,England,Harry Kane,40,0.18422936,Off T,Open Play,Right Foot,0
+3869118,Round of 16,Knockout,1,England,Harry Kane,47,0.20664306,Goal,Open Play,Right Foot,1
+3869118,Round of 16,Knockout,2,Senegal,Pape Matar Sarr,49,0.018660808,Off T,Open Play,Left Foot,0
+3869118,Round of 16,Knockout,2,England,Bukayo Saka,53,0.03518777,Off T,Open Play,Right Foot,0
+3869118,Round of 16,Knockout,2,England,Harry Kane,55,0.015214441,Saved,Open Play,Right Foot,0
+3869118,Round of 16,Knockout,2,England,Bukayo Saka,56,0.21738943,Goal,Open Play,Left Foot,1
+3869118,Round of 16,Knockout,2,Senegal,Pape Matar Sarr,68,0.013223637,Blocked,Open Play,Right Foot,0
+3869118,Round of 16,Knockout,2,Senegal,Pape Matar Sarr,73,0.021199826,Off T,Free Kick,Right Foot,0
+3869118,Round of 16,Knockout,2,Senegal,Ismaïla Sarr,83,0.107544675,Off T,Open Play,Head,0
+3869118,Round of 16,Knockout,2,Senegal,Pape Gueye,86,0.027956013,Blocked,Open Play,Left Foot,0
+3869118,Round of 16,Knockout,2,Senegal,Pape Matar Sarr,88,0.032847784,Off T,Open Play,Right Foot,0
+3869118,Round of 16,Knockout,2,England,Marcus Rashford,90,0.1459426,Off T,Open Play,Right Foot,0
+3869118,Round of 16,Knockout,2,Senegal,Cheikh Ahmadou Bamba Mbacke Dieng,92,0.03296228,Blocked,Free Kick,Right Foot,0
+3869519,Semi-finals,Knockout,1,Croatia,Dejan Lovren,15,0.014029023,Off T,Open Play,Head,0
+3869519,Semi-finals,Knockout,1,Argentina,Enzo Fernandez,24,0.027808638,Saved,Open Play,Right Foot,0
+3869519,Semi-finals,Knockout,1,Croatia,Ivan Perišić,30,0.034139045,Off T,Open Play,Right Foot,0
+3869519,Semi-finals,Knockout,1,Argentina,Lionel Andrés Messi Cuccittini,33,0.7835,Goal,Penalty,Left Foot,1
+3869519,Semi-finals,Knockout,1,Argentina,Julián Álvarez,38,0.36172354,Goal,Open Play,Right Foot,1
+3869519,Semi-finals,Knockout,1,Argentina,Rodrigo Javier De Paul,40,0.027667157,Blocked,Open Play,Right Foot,0
+3869519,Semi-finals,Knockout,1,Argentina,Alexis Mac Allister,41,0.0684051,Saved,Open Play,Head,0
+3869519,Semi-finals,Knockout,1,Croatia,Luka Modrić,44,0.026162526,Blocked,Open Play,Right Foot,0
+3869519,Semi-finals,Knockout,1,Croatia,Mario Pašalić,44,0.07864248,Off T,Open Play,Right Foot,0
+3869519,Semi-finals,Knockout,2,Argentina,Leandro Daniel Paredes,48,0.014370957,Saved,Open Play,Right Foot,0
+3869519,Semi-finals,Knockout,2,Argentina,Lionel Andrés Messi Cuccittini,57,0.10581502,Saved,Open Play,Left Foot,0
+3869519,Semi-finals,Knockout,2,Croatia,Mislav Oršić,57,0.021008598,Blocked,Open Play,Right Foot,0
+3869519,Semi-finals,Knockout,2,Croatia,Dejan Lovren,61,0.09374543,Blocked,Open Play,Head,0
+3869519,Semi-finals,Knockout,2,Argentina,Julián Álvarez,68,0.33366448,Goal,Open Play,Right Foot,1
+3869519,Semi-finals,Knockout,2,Croatia,Ivan Perišić,72,0.00752127,Saved,Free Kick,Left Foot,0
+3869519,Semi-finals,Knockout,2,Croatia,Ivan Perišić,74,0.0058680973,Off T,Open Play,Left Foot,0
+3869519,Semi-finals,Knockout,2,Croatia,Mislav Oršić,77,0.011610668,Off T,Open Play,Right Foot,0
+3869519,Semi-finals,Knockout,2,Argentina,Alexis Mac Allister,82,0.14140838,Off T,Open Play,Right Foot,0
+3869519,Semi-finals,Knockout,2,Croatia,Lovro Majer,88,0.044770177,Saved,Open Play,Left Foot,0
+3869519,Semi-finals,Knockout,2,Croatia,Nikola Vlašić,92,0.049129687,Off T,Open Play,Left Foot,0
+3869519,Semi-finals,Knockout,2,Croatia,Dejan Lovren,94,0.02342664,Off T,Open Play,Left Foot,0
+3869354,Quarter-finals,Knockout,1,England,Philip Foden,3,0.022691524,Blocked,Open Play,Left Foot,0
+3869354,Quarter-finals,Knockout,1,France,Olivier Giroud,10,0.21537142,Saved,Open Play,Head,0
+3869354,Quarter-finals,Knockout,1,France,Aurélien Djani Tchouaméni,16,0.027870113,Goal,Open Play,Right Foot,1
+3869354,Quarter-finals,Knockout,1,England,Luke Shaw,20,0.05589417,Saved,Free Kick,Left Foot,0
+3869354,Quarter-finals,Knockout,1,England,Harry Kane,21,0.07522586,Saved,Open Play,Right Foot,0
+3869354,Quarter-finals,Knockout,1,England,Jude Bellingham,21,0.21807538,Blocked,Open Play,Head,0
+3869354,Quarter-finals,Knockout,1,England,Harry Kane,28,0.018916143,Saved,Open Play,Right Foot,0
+3869354,Quarter-finals,Knockout,1,France,Kylian Mbappé Lottin,38,0.06798863,Off T,Open Play,Left Foot,0
+3869354,Quarter-finals,Knockout,2,England,Jude Bellingham,46,0.046397094,Saved,Open Play,Right Foot,0
+3869354,Quarter-finals,Knockout,2,England,Harry Maguire,47,0.048588943,Blocked,Open Play,Head,0
+3869354,Quarter-finals,Knockout,2,England,Jordan Brian Henderson,51,0.017202334,Blocked,Open Play,Right Foot,0
+3869354,Quarter-finals,Knockout,2,England,Harry Kane,53,0.7835,Goal,Penalty,Right Foot,1
+3869354,Quarter-finals,Knockout,2,France,Adrien Rabiot,54,0.06667264,Saved,Open Play,Left Foot,0
+3869354,Quarter-finals,Knockout,2,England,Bukayo Saka,59,0.07073746,Saved,Open Play,Right Foot,0
+3869354,Quarter-finals,Knockout,2,France,Ousmane Dembélé,60,0.030820057,Blocked,Open Play,Left Foot,0
+3869354,Quarter-finals,Knockout,2,England,Harry Kane,61,0.029508974,Saved,Open Play,Left Foot,0
+3869354,Quarter-finals,Knockout,2,England,Harry Maguire,69,0.07199757,Post,Open Play,Head,0
+3869354,Quarter-finals,Knockout,2,England,Luke Shaw,70,0.006951497,Blocked,Open Play,Left Foot,0
+3869354,Quarter-finals,Knockout,2,France,Olivier Giroud,74,0.075690374,Off T,Open Play,Head,0
+3869354,Quarter-finals,Knockout,2,France,Olivier Giroud,76,0.20829616,Saved,Open Play,Left Foot,0
+3869354,Quarter-finals,Knockout,2,France,Olivier Giroud,77,0.14665264,Goal,Open Play,Head,1
+3869354,Quarter-finals,Knockout,2,England,Harry Kane,83,0.7835,Off T,Penalty,Right Foot,0
+3869354,Quarter-finals,Knockout,2,England,Mason Mount,88,0.024138648,Off T,Open Play,Right Foot,0
+3869354,Quarter-finals,Knockout,2,England,Marcus Rashford,100,0.07922588,Off T,Free Kick,Right Foot,0
+3869552,Semi-finals,Knockout,1,France,Kylian Mbappé Lottin,4,0.09459595,Blocked,Open Play,Left Foot,0
+3869552,Semi-finals,Knockout,1,France,Theo Bernard François Hernández,4,0.0979349,Goal,Open Play,Left Foot,1
+3869552,Semi-finals,Knockout,1,Morocco,Azzedine Ounahi,9,0.01924696,Saved,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,1,Morocco,Hakim Ziyech,16,0.06111174,Off T,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,1,France,Olivier Giroud,16,0.09802507,Post,Open Play,Left Foot,0
+3869552,Semi-finals,Knockout,1,Morocco,Achraf Hakimi Mouh,25,0.020597277,Blocked,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,1,France,Aurélien Djani Tchouaméni,32,0.040336993,Blocked,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,1,France,Olivier Giroud,34,0.060999498,Blocked,Open Play,Head,0
+3869552,Semi-finals,Knockout,1,France,Youssouf Fofana,34,0.061363008,Off T,Open Play,Left Foot,0
+3869552,Semi-finals,Knockout,1,France,Kylian Mbappé Lottin,35,0.15100354,Blocked,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,1,France,Olivier Giroud,35,0.2635025,Off T,Open Play,Left Foot,0
+3869552,Semi-finals,Knockout,1,France,Raphaël Varane,39,0.07554505,Off T,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,1,Morocco,Jawad El Yamiq,43,0.06408756,Saved to Post,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,1,Morocco,Sofiane Boufal,43,0.035300843,Off T,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,2,France,Jules Koundé,46,0.01766911,Blocked,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,2,Morocco,Yahia Attiyat allah,52,0.24936919,Wayward,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,2,Morocco,Sofyan Amrabat,53,0.020691318,Off T,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,2,France,Marcus Thuram,70,0.115658596,Off T,Open Play,Head,0
+3869552,Semi-finals,Knockout,2,France,Youssouf Fofana,73,0.040043775,Off T,Open Play,Left Foot,0
+3869552,Semi-finals,Knockout,2,France,Kylian Mbappé Lottin,78,0.033641826,Blocked,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,2,France,Randal Kolo Muani,78,0.8521293,Goal,Open Play,Right Foot,1
+3869552,Semi-finals,Knockout,2,Morocco,Zakaria Aboukhlal,85,0.024939176,Wayward,Open Play,Head,0
+3869552,Semi-finals,Knockout,2,Morocco,Abdessamad Ezzalzouli,92,0.05950738,Blocked,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,2,Morocco,Azzedine Ounahi,92,0.06379096,Blocked,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,2,Morocco,Azzedine Ounahi,93,0.03807111,Blocked,Open Play,Left Foot,0
+3869552,Semi-finals,Knockout,2,Morocco,Azzedine Ounahi,93,0.067406826,Blocked,Open Play,Right Foot,0
+3869552,Semi-finals,Knockout,2,Morocco,Abderrazak Hamdallah,93,0.50624365,Blocked,Open Play,Other,0
+3869420,Quarter-finals,Knockout,1,Brazil,Vinícius José Paixão de Oliveira Júnior,4,0.008460451,Saved,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,1,Croatia,Ivan Perišić,12,0.19016835,Off T,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,1,Croatia,Andrej Kramarić,18,0.026674595,Blocked,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,1,Brazil,Vinícius José Paixão de Oliveira Júnior,19,0.06970771,Blocked,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,1,Brazil,Neymar da Silva Santos Junior,20,0.025347186,Saved,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,1,Brazil,Carlos Henrique Casimiro,22,0.030699778,Blocked,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,1,Croatia,Ivan Perišić,29,0.012010745,Off T,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,1,Brazil,Neymar da Silva Santos Junior,41,0.008240742,Saved,Free Kick,Right Foot,0
+3869420,Quarter-finals,Knockout,2,Croatia,Ivan Perišić,50,0.11005159,Wayward,Open Play,Head,0
+3869420,Quarter-finals,Knockout,2,Brazil,Neymar da Silva Santos Junior,54,0.16692519,Saved,Open Play,Left Foot,0
+3869420,Quarter-finals,Knockout,2,Brazil,Carlos Henrique Casimiro,65,0.026057322,Blocked,Free Kick,Right Foot,0
+3869420,Quarter-finals,Knockout,2,Brazil,Lucas Tolentino Coelho de Lima,65,0.26807922,Saved,Open Play,Left Foot,0
+3869420,Quarter-finals,Knockout,2,Brazil,Éder Gabriel Militão,66,0.04353941,Blocked,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,2,Croatia,Andrej Kramarić,70,0.030721588,Blocked,Open Play,Left Foot,0
+3869420,Quarter-finals,Knockout,2,Brazil,Neymar da Silva Santos Junior,75,0.12963046,Saved,Open Play,Left Foot,0
+3869420,Quarter-finals,Knockout,2,Brazil,Lucas Tolentino Coelho de Lima,79,0.092192985,Saved,Open Play,Left Foot,0
+3869420,Quarter-finals,Knockout,2,Brazil,Richarlison de Andrade,81,0.067200735,Off T,Open Play,Head,0
+3869420,Quarter-finals,Knockout,2,Croatia,Nikola Vlašić,84,0.026884926,Blocked,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,2,Brazil,Éder Gabriel Militão,85,0.04975106,Blocked,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,2,Brazil,Éder Gabriel Militão,85,0.06132018,Blocked,Open Play,Left Foot,0
+3869420,Quarter-finals,Knockout,2,Brazil,Antony Matheus dos Santos,93,0.013999131,Saved,Open Play,Left Foot,0
+3869420,Quarter-finals,Knockout,3,Brazil,Pedro Guilherme Abreu dos Santos,91,0.057022728,Wayward,Open Play,Head,0
+3869420,Quarter-finals,Knockout,3,Brazil,Pedro Guilherme Abreu dos Santos,100,0.113875866,Saved,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,3,Croatia,Marcelo Brozović,102,0.12467693,Off T,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,3,Brazil,Danilo Luiz da Silva,104,0.0154907415,Off T,Open Play,Right Foot,0
+3869420,Quarter-finals,Knockout,3,Brazil,Neymar da Silva Santos Junior,105,0.4674385,Goal,Open Play,Right Foot,1
+3869420,Quarter-finals,Knockout,4,Croatia,Bruno Petković,116,0.09977819,Goal,Open Play,Left Foot,1
+3869420,Quarter-finals,Knockout,4,Croatia,Lovro Majer,119,0.01192189,Off T,Open Play,Left Foot,0
+3869420,Quarter-finals,Knockout,4,Brazil,Carlos Henrique Casimiro,121,0.10135116,Saved,Open Play,Left Foot,0
+3869220,Round of 16,Knockout,1,Morocco,Achraf Hakimi Mouh,11,0.041958537,Off T,Free Kick,Right Foot,0
+3869220,Round of 16,Knockout,1,Spain,Marco Asensio Willemsen,25,0.025564773,Off T,Open Play,Left Foot,0
+3869220,Round of 16,Knockout,1,Morocco,Noussair Mazraoui,32,0.023416335,Saved,Open Play,Left Foot,0
+3869220,Round of 16,Knockout,1,Morocco,Nayef Aguerd,41,0.25141555,Off T,Open Play,Head,0
+3869220,Round of 16,Knockout,2,Spain,Daniel Olmo Carvajal,54,0.0073576192,Saved,Open Play,Right Foot,0
+3869220,Round of 16,Knockout,2,Spain,Daniel Olmo Carvajal,77,0.031760626,Off T,Open Play,Right Foot,0
+3869220,Round of 16,Knockout,2,Spain,Álvaro Borja Morata Martín,81,0.017266534,Wayward,Open Play,Right Foot,0
+3869220,Round of 16,Knockout,2,Morocco,Walid Cheddira,85,0.119254045,Saved Off Target,Open Play,Right Foot,0
+3869220,Round of 16,Knockout,2,Spain,Álvaro Borja Morata Martín,90,0.049165204,Off T,Open Play,Head,0
+3869220,Round of 16,Knockout,2,Spain,Aymeric Laporte,95,0.04145577,Blocked,Open Play,Head,0
+3869220,Round of 16,Knockout,3,Spain,Alejandro Balde Martínez,99,0.077706024,Blocked,Open Play,Left Foot,0
+3869220,Round of 16,Knockout,3,Spain,Rodrigo Hernández Cascante,102,0.0056476467,Off T,Open Play,Right Foot,0
+3869220,Round of 16,Knockout,3,Morocco,Walid Cheddira,103,0.1301347,Saved,Open Play,Left Foot,0
+3869220,Round of 16,Knockout,3,Spain,Marcos Llorente Moreno,106,0.024551911,Blocked,Open Play,Right Foot,0
+3869220,Round of 16,Knockout,4,Morocco,Abdelhamid Sabiri,105,0.004195439,Off T,Open Play,Right Foot,0
+3869220,Round of 16,Knockout,4,Spain,Sergio Busquets i Burgos,120,0.0709334,Blocked,Open Play,Left Foot,0
+3869220,Round of 16,Knockout,4,Spain,Carlos Soler Barragán,121,0.039505202,Blocked,Open Play,Head,0
+3869220,Round of 16,Knockout,4,Spain,Pablo Sarabia García,122,0.10407615,Post,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,1,Japan,Shogo Taniguchi,2,0.11361285,Off T,Open Play,Head,0
+3869219,Round of 16,Knockout,1,Croatia,Ivan Perišić,7,0.05943511,Saved,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,1,Croatia,Andrej Kramarić,7,0.17775308,Blocked,Open Play,Left Foot,0
+3869219,Round of 16,Knockout,1,Croatia,Joško Gvardiol,23,0.061746918,Off T,Open Play,Left Foot,0
+3869219,Round of 16,Knockout,1,Japan,Daichi Kamada,40,0.08994952,Wayward,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,1,Japan,Daizen Maeda,42,0.45874894,Goal,Open Play,Left Foot,1
+3869219,Round of 16,Knockout,2,Japan,Daichi Kamada,45,0.03904812,Off T,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,2,Croatia,Mateo Kovačić,48,0.02993381,Off T,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,2,Japan,Hidemasa Morita,49,0.041140273,Wayward,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,2,Croatia,Ivan Perišić,54,0.02684295,Goal,Open Play,Head,1
+3869219,Round of 16,Knockout,2,Japan,Wataru Endo,56,0.019910807,Saved,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,2,Japan,Wataru Endo,59,0.020528734,Blocked,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,2,Japan,Hidemasa Morita,59,0.052081473,Blocked,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,2,Japan,Ritsu Doan,59,0.056113943,Saved,Open Play,Left Foot,0
+3869219,Round of 16,Knockout,2,Croatia,Luka Modrić,62,0.031055314,Saved,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,2,Croatia,Ivan Perišić,65,0.018378427,Blocked,Open Play,Left Foot,0
+3869219,Round of 16,Knockout,2,Croatia,Andrej Kramarić,65,0.018472007,Blocked,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,2,Croatia,Ante Budimir,65,0.10111922,Off T,Open Play,Head,0
+3869219,Round of 16,Knockout,2,Croatia,Mario Pašalić,73,0.035465226,Off T,Open Play,Head,0
+3869219,Round of 16,Knockout,2,Croatia,Ivan Perišić,76,0.030077945,Blocked,Open Play,Left Foot,0
+3869219,Round of 16,Knockout,2,Croatia,Mario Pašalić,85,0.052599985,Off T,Open Play,Head,0
+3869219,Round of 16,Knockout,3,Japan,Shogo Taniguchi,91,0.0608747,Off T,Open Play,Head,0
+3869219,Round of 16,Knockout,3,Croatia,Ivan Perišić,100,0.07439702,Blocked,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,3,Croatia,Borna Barišić,100,0.015196718,Blocked,Open Play,Left Foot,0
+3869219,Round of 16,Knockout,3,Japan,Kaoru Mitoma,104,0.054134306,Saved,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,3,Japan,Wataru Endo,104,0.02615668,Blocked,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,3,Japan,Takumi Minamino,104,0.03667642,Blocked,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,4,Croatia,Marko Livaja,113,0.047236525,Saved,Open Play,Head,0
+3869219,Round of 16,Knockout,4,Croatia,Mislav Oršić,120,0.009676031,Blocked,Open Play,Right Foot,0
+3869219,Round of 16,Knockout,4,Croatia,Lovro Majer,120,0.06501122,Off T,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,1,Brazil,Neymar da Silva Santos Junior,6,0.083826184,Wayward,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,1,Brazil,Vinícius José Paixão de Oliveira Júnior,6,0.13057186,Goal,Open Play,Right Foot,1
+3869253,Round of 16,Knockout,1,Brazil,Neymar da Silva Santos Junior,12,0.7835,Goal,Penalty,Right Foot,1
+3869253,Round of 16,Knockout,1,South Korea,Hee-Chan Hwang,16,0.016991004,Saved,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,1,South Korea,In-Beom Hwang,16,0.026666574,Off T,Open Play,Left Foot,0
+3869253,Round of 16,Knockout,1,South Korea,Hee-Chan Hwang,24,0.0058221314,Saved,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,1,Brazil,Richarlison de Andrade,28,0.5379008,Goal,Open Play,Left Foot,1
+3869253,Round of 16,Knockout,1,Brazil,Raphael Dias Belloli,30,0.02589997,Off T,Open Play,Left Foot,0
+3869253,Round of 16,Knockout,1,South Korea,Hee-Chan Hwang,31,0.017834108,Saved,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,1,Brazil,Carlos Henrique Casimiro,33,0.029429397,Off T,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,1,Brazil,Lucas Tolentino Coelho de Lima,35,0.08633457,Goal,Open Play,Right Foot,1
+3869253,Round of 16,Knockout,1,Brazil,Lucas Tolentino Coelho de Lima,45,0.2577265,Saved,Open Play,Left Foot,0
+3869253,Round of 16,Knockout,1,Brazil,Richarlison de Andrade,48,0.2681848,Saved,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,1,Brazil,Neymar da Silva Santos Junior,48,0.26870713,Off T,Open Play,Other,0
+3869253,Round of 16,Knockout,2,Brazil,Raphael Dias Belloli,45,0.04634087,Saved,Open Play,Left Foot,0
+3869253,Round of 16,Knockout,2,South Korea,Heung-Min Son,46,0.1490943,Saved,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,2,Brazil,Raphael Dias Belloli,53,0.080992505,Saved,Open Play,Left Foot,0
+3869253,Round of 16,Knockout,2,Brazil,Vinícius José Paixão de Oliveira Júnior,53,0.05640157,Off T,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,2,Brazil,Raphael Dias Belloli,57,0.04321825,Blocked,Free Kick,Left Foot,0
+3869253,Round of 16,Knockout,2,Brazil,Raphael Dias Belloli,61,0.16284284,Saved,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,2,South Korea,Hee-Chan Hwang,67,0.04724954,Saved,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,2,South Korea,Seung-Ho Paik,75,0.023081098,Goal,Open Play,Left Foot,1
+3869253,Round of 16,Knockout,2,Brazil,Daniel Alves da Silva,88,0.027839905,Blocked,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,2,Brazil,Gleison Bremer Silva Nascimento,89,0.34439024,Saved,Open Play,Head,0
+3869253,Round of 16,Knockout,2,South Korea,Hee-Chan Hwang,89,0.058088522,Off T,Open Play,Right Foot,0
+3869253,Round of 16,Knockout,2,Brazil,Daniel Alves da Silva,92,0.027316706,Off T,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,1,France,Raphaël Varane,3,0.1462742,Off T,Open Play,Head,0
+3869152,Round of 16,Knockout,1,France,Ousmane Dembélé,10,0.040392082,Blocked,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,1,France,Aurélien Djani Tchouaméni,12,0.017185243,Saved,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,1,France,Ousmane Dembélé,16,0.07651916,Saved,Open Play,Left Foot,0
+3869152,Round of 16,Knockout,1,Poland,Robert Lewandowski,20,0.03323787,Off T,Open Play,Left Foot,0
+3869152,Round of 16,Knockout,1,France,Jules Koundé,21,0.01624438,Saved,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,1,Poland,Przemysław Frankowski,24,0.043646414,Blocked,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,1,Poland,Robert Lewandowski,32,0.042642463,Blocked,Free Kick,Right Foot,0
+3869152,Round of 16,Knockout,1,Poland,Matty Cash,33,0.023505978,Wayward,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,1,France,Kylian Mbappé Lottin,34,0.047962468,Saved,Open Play,Left Foot,0
+3869152,Round of 16,Knockout,1,France,Olivier Giroud,35,0.046657436,Wayward,Open Play,Left Foot,0
+3869152,Round of 16,Knockout,1,Poland,Piotr Zieliński,37,0.13905574,Saved,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,1,Poland,Piotr Zieliński,37,0.2098723,Blocked,Open Play,Left Foot,0
+3869152,Round of 16,Knockout,1,Poland,Jakub Kamiński,37,0.07224382,Blocked,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,1,France,Olivier Giroud,43,0.28635955,Goal,Open Play,Left Foot,1
+3869152,Round of 16,Knockout,1,Poland,Jakub Kamiński,45,0.03898995,Blocked,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,2,France,Antoine Griezmann,47,0.008752431,Saved,Free Kick,Left Foot,0
+3869152,Round of 16,Knockout,2,France,Theo Bernard François Hernández,47,0.032634486,Off T,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,2,France,Kylian Mbappé Lottin,55,0.02943752,Blocked,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,2,France,Kylian Mbappé Lottin,62,0.054253228,Wayward,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,2,France,Olivier Giroud,65,0.12365263,Off T,Open Play,Left Foot,0
+3869152,Round of 16,Knockout,2,Poland,Kamil Glik,70,0.041239407,Off T,Open Play,Head,0
+3869152,Round of 16,Knockout,2,France,Kylian Mbappé Lottin,73,0.08738103,Goal,Open Play,Right Foot,1
+3869152,Round of 16,Knockout,2,France,Theo Bernard François Hernández,80,0.069959894,Off T,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,2,France,Kylian Mbappé Lottin,90,0.042708755,Goal,Open Play,Right Foot,1
+3869152,Round of 16,Knockout,2,Poland,Robert Lewandowski,91,0.061160102,Wayward,Open Play,Right Foot,0
+3869152,Round of 16,Knockout,2,Poland,Robert Lewandowski,93,0.10443308,Blocked,Open Play,Head,0
+3869152,Round of 16,Knockout,2,Poland,Robert Lewandowski,98,0.7835,Goal,Penalty,Right Foot,1
+3869117,Round of 16,Knockout,1,United States,Christian Pulisic,2,0.3196895,Saved,Open Play,Left Foot,0
+3869117,Round of 16,Knockout,1,Netherlands,Memphis Depay,9,0.16183718,Goal,Open Play,Right Foot,1
+3869117,Round of 16,Knockout,1,Netherlands,Daley Blind,17,0.07337185,Off T,Open Play,Left Foot,0
+3869117,Round of 16,Knockout,1,Netherlands,Memphis Depay,20,0.008920797,Off T,Open Play,Right Foot,0
+3869117,Round of 16,Knockout,1,United States,Timothy Weah,42,0.028368456,Saved,Open Play,Right Foot,0
+3869117,Round of 16,Knockout,1,United States,Sergino Dest,43,0.07418261,Blocked,Open Play,Right Foot,0
+3869117,Round of 16,Knockout,1,Netherlands,Daley Blind,45,0.2502288,Goal,Open Play,Right Foot,1
+3869117,Round of 16,Knockout,2,United States,Weston McKennie,48,0.03899759,Wayward,Open Play,Head,0
+3869117,Round of 16,Knockout,2,United States,Tim Ream,48,0.2582279,Saved,Open Play,Left Foot,0
+3869117,Round of 16,Knockout,2,United States,Weston McKennie,48,0.06857926,Wayward,Open Play,Head,0
+3869117,Round of 16,Knockout,2,United States,Sergino Dest,50,0.01609117,Wayward,Open Play,Left Foot,0
+3869117,Round of 16,Knockout,2,United States,Christian Pulisic,52,0.040512722,Saved,Open Play,Right Foot,0
+3869117,Round of 16,Knockout,2,United States,Weston McKennie,53,0.053084504,Off T,Open Play,Left Foot,0
+3869117,Round of 16,Knockout,2,Netherlands,Cody Mathès Gakpo,60,0.053106464,Blocked,Open Play,Left Foot,0
+3869117,Round of 16,Knockout,2,Netherlands,Memphis Depay,60,0.046333984,Saved,Open Play,Right Foot,0
+3869117,Round of 16,Knockout,2,United States,Timothy Weah,62,0.04334448,Blocked,Open Play,Left Foot,0
+3869117,Round of 16,Knockout,2,Netherlands,Virgil van Dijk,70,0.08036702,Off T,Open Play,Head,0
+3869117,Round of 16,Knockout,2,Netherlands,Teun Koopmeiners,70,0.04472613,Saved,Open Play,Left Foot,0
+3869117,Round of 16,Knockout,2,Netherlands,Memphis Depay,70,0.27671057,Saved,Open Play,Head,0
+3869117,Round of 16,Knockout,2,United States,Giovanni Reyna,73,0.042619057,Off T,Open Play,Left Foot,0
+3869117,Round of 16,Knockout,2,United States,Haji Wright,74,0.046546377,Blocked,Open Play,Right Foot,0
+3869117,Round of 16,Knockout,2,United States,Haji Wright,75,0.3636808,Goal,Open Play,Right Foot,1
+3869117,Round of 16,Knockout,2,Netherlands,Steven Bergwijn,77,0.25042096,Off T,Open Play,Right Foot,0
+3869117,Round of 16,Knockout,2,United States,Christian Pulisic,78,0.031073315,Saved,Open Play,Left Foot,0
+3869117,Round of 16,Knockout,2,Netherlands,Denzel Dumfries,80,0.23592436,Goal,Open Play,Left Foot,1
+3869117,Round of 16,Knockout,2,United States,Walker Zimmerman,85,0.05674074,Off T,Open Play,Right Foot,0
+3869117,Round of 16,Knockout,2,United States,Giovanni Reyna,88,0.043403003,Blocked,Open Play,Left Foot,0
+3869117,Round of 16,Knockout,2,United States,Yunus Dimoara Musah,93,0.054460905,Blocked,Open Play,Right Foot,0
+3869117,Round of 16,Knockout,2,United States,Haji Wright,94,0.072495155,Wayward,Open Play,Head,0
+3857270,Group Stage,Group,1,Uruguay,Mathías Olivera Miramontes,2,0.039672486,Off T,Open Play,Left Foot,0
+3857270,Group Stage,Group,1,Portugal,William Silva de Carvalho,2,0.048683427,Off T,Open Play,Right Foot,0
+3857270,Group Stage,Group,1,Portugal,Bruno Miguel Borges Fernandes,7,0.014580331,Off T,Open Play,Right Foot,0
+3857270,Group Stage,Group,1,Uruguay,José María Giménez de Vargas,11,0.050594334,Off T,Open Play,Head,0
+3857270,Group Stage,Group,1,Portugal,João Félix Sequeira,15,0.033737455,Blocked,Open Play,Right Foot,0
+3857270,Group Stage,Group,1,Portugal,Cristiano Ronaldo dos Santos Aveiro,17,0.026755862,Blocked,Free Kick,Right Foot,0
+3857270,Group Stage,Group,1,Portugal,Rúben Diogo Da Silva Neves,19,0.015326656,Blocked,Open Play,Right Foot,0
+3857270,Group Stage,Group,1,Uruguay,Rodrigo Bentancur Colmán,31,0.49410823,Saved,Open Play,Right Foot,0
+3857270,Group Stage,Group,1,Portugal,Cristiano Ronaldo dos Santos Aveiro,34,0.029249214,Blocked,Open Play,Left Foot,0
+3857270,Group Stage,Group,1,Portugal,João Félix Sequeira,34,0.022321237,Blocked,Open Play,Right Foot,0
+3857270,Group Stage,Group,1,Uruguay,Rodrigo Bentancur Colmán,35,0.07433986,Wayward,Open Play,Right Foot,0
+3857270,Group Stage,Group,1,Portugal,Bruno Miguel Borges Fernandes,36,0.028039778,Blocked,Open Play,Right Foot,0
+3857270,Group Stage,Group,2,Portugal,João Félix Sequeira,51,0.036293734,Off T,Open Play,Left Foot,0
+3857270,Group Stage,Group,2,Portugal,Bruno Miguel Borges Fernandes,53,0.0077694156,Goal,Open Play,Right Foot,1
+3857270,Group Stage,Group,2,Portugal,Cristiano Ronaldo dos Santos Aveiro,56,0.007159395,Wayward,Open Play,Right Foot,0
+3857270,Group Stage,Group,2,Uruguay,Edinson Roberto Cavani Gómez,57,0.07401822,Off T,Open Play,Right Foot,0
+3857270,Group Stage,Group,2,Uruguay,Darwin Gabriel Núñez Ribeiro,59,0.03092143,Saved,Open Play,Right Foot,0
+3857270,Group Stage,Group,2,Uruguay,Mathías Olivera Miramontes,64,0.041303303,Blocked,Open Play,Head,0
+3857270,Group Stage,Group,2,Uruguay,Maximiliano Gómez González,74,0.047642853,Post,Open Play,Right Foot,0
+3857270,Group Stage,Group,2,Uruguay,Luis Alberto Suárez Díaz,77,0.088375136,Off T,Open Play,Left Foot,0
+3857270,Group Stage,Group,2,Uruguay,Giorgian Daniel De Arrascaeta Benedetti,78,0.2560759,Saved,Open Play,Right Foot,0
+3857270,Group Stage,Group,2,Portugal,Rafael Alexandre Conceição Leão,82,0.026902085,Off T,Open Play,Right Foot,0
+3857270,Group Stage,Group,2,Uruguay,Federico Santiago Valverde Dipetta,85,0.019629322,Off T,Open Play,Right Foot,0
+3857270,Group Stage,Group,2,Portugal,Bruno Miguel Borges Fernandes,92,0.7835,Goal,Penalty,Right Foot,1
+3857270,Group Stage,Group,2,Portugal,Bruno Miguel Borges Fernandes,97,0.032710962,Saved,Open Play,Right Foot,0
+3857270,Group Stage,Group,2,Portugal,Bruno Miguel Borges Fernandes,98,0.100704454,Post,Open Play,Right Foot,0
+3857263,Group Stage,Group,1,Spain,Daniel Olmo Carvajal,6,0.032144632,Saved to Post,Open Play,Right Foot,0
+3857263,Group Stage,Group,1,Spain,Jordi Alba Ramos,21,0.021667236,Off T,Open Play,Right Foot,0
+3857263,Group Stage,Group,1,Germany,Serge Gnabry,24,0.028963488,Off T,Open Play,Left Foot,0
+3857263,Group Stage,Group,1,Spain,Ferrán Torres García,25,0.068952255,Blocked,Open Play,Left Foot,0
+3857263,Group Stage,Group,1,Germany,Antonio Rüdiger,29,0.0065071667,Off T,Open Play,Right Foot,0
+3857263,Group Stage,Group,1,Spain,Ferrán Torres García,35,0.04777013,Blocked,Open Play,Right Foot,0
+3857263,Group Stage,Group,1,Germany,Antonio Rüdiger,44,0.008851705,Saved,Open Play,Right Foot,0
+3857263,Group Stage,Group,2,Germany,Joshua Kimmich,55,0.09558376,Saved,Open Play,Right Foot,0
+3857263,Group Stage,Group,2,Spain,Daniel Olmo Carvajal,58,0.0118638035,Saved,Open Play,Right Foot,0
+3857263,Group Stage,Group,2,Spain,Álvaro Borja Morata Martín,61,0.31874228,Goal,Open Play,Right Foot,1
+3857263,Group Stage,Group,2,Germany,Leon Goretzka,63,0.036448006,Blocked,Open Play,Right Foot,0
+3857263,Group Stage,Group,2,Spain,Marco Asensio Willemsen,64,0.13836038,Off T,Open Play,Left Foot,0
+3857263,Group Stage,Group,2,Germany,Niclas Füllkrug,72,0.3730103,Wayward,Open Play,Right Foot,0
+3857263,Group Stage,Group,2,Germany,Jamal Musiala,72,0.28996226,Saved,Open Play,Right Foot,0
+3857263,Group Stage,Group,2,Germany,Serge Gnabry,72,0.024480116,Blocked,Open Play,Right Foot,0
+3857263,Group Stage,Group,2,Germany,Niclas Füllkrug,73,0.065169856,Off T,Open Play,Head,0
+3857263,Group Stage,Group,2,Germany,Joshua Kimmich,80,0.053563386,Blocked,Free Kick,Right Foot,0
+3857263,Group Stage,Group,2,Germany,Niclas Füllkrug,82,0.16441207,Goal,Open Play,Right Foot,1
+3857259,Group Stage,Group,1,Serbia,Aleksandar Mitrović,5,0.06545554,Off T,Open Play,Head,0
+3857259,Group Stage,Group,1,Serbia,Aleksandar Mitrović,10,0.016927462,Post,Open Play,Left Foot,0
+3857259,Group Stage,Group,1,Serbia,Filip Kostić,10,0.012009094,Off T,Open Play,Left Foot,0
+3857259,Group Stage,Group,1,Cameroon,Nicolas Alexis Julio N'Koulou Ndoubena,15,0.046143826,Off T,Open Play,Left Foot,0
+3857259,Group Stage,Group,1,Serbia,Aleksandar Mitrović,16,0.063389905,Off T,Open Play,Right Foot,0
+3857259,Group Stage,Group,1,Cameroon,Pierre Kunde Malong,18,0.009715966,Saved,Open Play,Right Foot,0
+3857259,Group Stage,Group,1,Cameroon,Pierre Kunde Malong,19,0.029523049,Blocked,Open Play,Right Foot,0
+3857259,Group Stage,Group,1,Cameroon,Nicolas Alexis Julio N'Koulou Ndoubena,28,0.09064111,Blocked,Open Play,Head,0
+3857259,Group Stage,Group,1,Cameroon,Jean-Charles Castelletto,28,0.8945071,Goal,Open Play,Right Foot,1
+3857259,Group Stage,Group,1,Cameroon,Pierre Kunde Malong,42,0.0845098,Saved,Open Play,Right Foot,0
+3857259,Group Stage,Group,1,Cameroon,Pierre Kunde Malong,42,0.056867022,Off T,Open Play,Right Foot,0
+3857259,Group Stage,Group,1,Serbia,Strahinja Pavlović,45,0.07892812,Goal,Open Play,Head,1
+3857259,Group Stage,Group,1,Serbia,Sergej Milinković-Savić,47,0.058657028,Goal,Open Play,Left Foot,1
+3857259,Group Stage,Group,1,Serbia,Aleksandar Mitrović,50,0.08318807,Blocked,Open Play,Right Foot,0
+3857259,Group Stage,Group,1,Serbia,Saša Lukić,51,0.039666813,Blocked,Open Play,Right Foot,0
+3857259,Group Stage,Group,2,Serbia,Aleksandar Mitrović,52,0.8974681,Goal,Open Play,Right Foot,1
+3857259,Group Stage,Group,2,Cameroon,Vincent Paté Aboubakar,59,0.05176351,Blocked,Open Play,Left Foot,0
+3857259,Group Stage,Group,2,Cameroon,Karl Brillant Toko Ekambi,61,0.02132554,Saved,Open Play,Right Foot,0
+3857259,Group Stage,Group,2,Serbia,Sergej Milinković-Savić,62,0.10917903,Off T,Open Play,Right Foot,0
+3857259,Group Stage,Group,2,Cameroon,Vincent Paté Aboubakar,62,0.28323865,Goal,Open Play,Right Foot,1
+3857259,Group Stage,Group,2,Cameroon,Jean-Eric Maxim Choupo-Moting,65,0.46942416,Goal,Open Play,Left Foot,1
+3857259,Group Stage,Group,2,Serbia,Nikola Milenković,69,0.0304652,Wayward,Open Play,Head,0
+3857259,Group Stage,Group,2,Serbia,Aleksandar Mitrović,75,0.10947208,Saved,Open Play,Right Foot,0
+3857259,Group Stage,Group,2,Serbia,Sergej Milinković-Savić,77,0.032438725,Off T,Open Play,Right Foot,0
+3857259,Group Stage,Group,2,Cameroon,Vincent Paté Aboubakar,86,0.025639288,Saved,Open Play,Right Foot,0
+3857259,Group Stage,Group,2,Serbia,Aleksandar Mitrović,88,0.1134657,Off T,Open Play,Right Foot,0
+3857259,Group Stage,Group,2,Cameroon,Georges-Kévin Nkoudou Mbida,94,0.0070103277,Saved,Free Kick,Right Foot,0
+3857259,Group Stage,Group,2,Serbia,Marko Grujić,94,0.027356416,Saved,Open Play,Right Foot,0
+3857283,Group Stage,Group,1,Belgium,Michy Batshuayi Tunga,4,0.13561569,Saved,Open Play,Left Foot,0
+3857283,Group Stage,Group,1,Belgium,Kevin De Bruyne,15,0.023734333,Blocked,Open Play,Right Foot,0
+3857283,Group Stage,Group,1,Belgium,Amadou Onana,16,0.22733837,Off T,Open Play,Head,0
+3857283,Group Stage,Group,1,Belgium,Thomas Meunier,18,0.050302412,Saved,Open Play,Right Foot,0
+3857283,Group Stage,Group,1,Morocco,Hakim Ziyech,20,0.010982664,Off T,Open Play,Left Foot,0
+3857283,Group Stage,Group,1,Morocco,Selim Amallah,27,0.054105066,Off T,Open Play,Right Foot,0
+3857283,Group Stage,Group,1,Morocco,Achraf Hakimi Mouh,34,0.054164495,Off T,Open Play,Right Foot,0
+3857283,Group Stage,Group,1,Belgium,Kevin De Bruyne,34,0.021631707,Blocked,Open Play,Left Foot,0
+3857283,Group Stage,Group,1,Belgium,Kevin De Bruyne,38,0.007375095,Off T,Free Kick,Right Foot,0
+3857283,Group Stage,Group,2,Morocco,Hakim Ziyech,49,0.02991042,Saved,Open Play,Left Foot,0
+3857283,Group Stage,Group,2,Belgium,Eden Hazard,51,0.009158539,Saved,Open Play,Right Foot,0
+3857283,Group Stage,Group,2,Belgium,Amadou Onana,51,0.06452631,Off T,Open Play,Head,0
+3857283,Group Stage,Group,2,Morocco,Sofiane Boufal,56,0.01369968,Off T,Open Play,Right Foot,0
+3857283,Group Stage,Group,2,Morocco,Noussair Mazraoui,60,0.022188112,Off T,Open Play,Right Foot,0
+3857283,Group Stage,Group,2,Belgium,Dries Mertens,64,0.065653466,Saved,Open Play,Right Foot,0
+3857283,Group Stage,Group,2,Morocco,Azzedine Ounahi,68,0.023304239,Off T,Open Play,Right Foot,0
+3857283,Group Stage,Group,2,Morocco,Romain Saïss,72,0.56495196,Goal,Open Play,Other,1
+3857283,Group Stage,Group,2,Belgium,Jan Vertonghen,81,0.03727616,Off T,Open Play,Head,0
+3857283,Group Stage,Group,2,Morocco,Abderrazak Hamdallah,90,0.036752854,Saved,Open Play,Left Foot,0
+3857283,Group Stage,Group,2,Morocco,Zakaria Aboukhlal,91,0.18104906,Goal,Open Play,Right Foot,1
+3857286,Group Stage,Group,1,Ecuador,Enner Remberto Valencia Lastra,15,0.7835,Goal,Penalty,Right Foot,1
+3857286,Group Stage,Group,1,Ecuador,Romario Andrés Ibarra Mina,28,0.057691004,Off T,Open Play,Right Foot,0
+3857286,Group Stage,Group,1,Ecuador,Enner Remberto Valencia Lastra,30,0.08878088,Goal,Open Play,Head,1
+3857286,Group Stage,Group,1,Qatar,Abdelkarim Hassan Al Haj Fadlalla,32,0.0062173195,Off T,Open Play,Left Foot,0
+3857286,Group Stage,Group,1,Qatar,Almoez Ali Zainalabiddin Abdulla,49,0.21267414,Off T,Open Play,Head,0
+3857286,Group Stage,Group,2,Ecuador,Angelo Smit Preciado Quiñónez,51,0.0066099144,Off T,Open Play,Right Foot,0
+3857286,Group Stage,Group,2,Ecuador,Romario Andrés Ibarra Mina,54,0.07894745,Saved,Open Play,Right Foot,0
+3857286,Group Stage,Group,2,Qatar,Pedro Miguel Correia,61,0.030855335,Off T,Open Play,Head,0
+3857286,Group Stage,Group,2,Qatar,Akram Hassan Afif,74,0.009109482,Off T,Open Play,Right Foot,0
+3857286,Group Stage,Group,2,Qatar,Mohammed Muntari,85,0.045332674,Off T,Open Play,Right Foot,0
+3857286,Group Stage,Group,2,Ecuador,Kevin José Rodríguez Cortez,94,0.13848205,Off T,Open Play,Head,0
+3857300,Group Stage,Group,1,Argentina,Lionel Andrés Messi Cuccittini,1,0.15308252,Saved,Open Play,Left Foot,0
+3857300,Group Stage,Group,1,Argentina,Lionel Andrés Messi Cuccittini,9,0.7835,Goal,Penalty,Left Foot,1
+3857300,Group Stage,Group,1,Argentina,Alejandro Darío Gómez,20,0.011924569,Off T,Open Play,Right Foot,0
+3857300,Group Stage,Group,1,Argentina,Lautaro Javier Martínez,41,0.0877444,Blocked,Open Play,Head,0
+3857300,Group Stage,Group,1,Argentina,Rodrigo Javier De Paul,41,0.050540753,Off T,Open Play,Right Foot,0
+3857300,Group Stage,Group,2,Saudi Arabia,Saleh Khalid Al Shehri,47,0.080592275,Goal,Open Play,Left Foot,1
+3857300,Group Stage,Group,2,Saudi Arabia,Nawaf Shaker Al Abid,52,0.040064447,Blocked,Open Play,Left Foot,0
+3857300,Group Stage,Group,2,Saudi Arabia,Salem Mohammed Al Dawsari,52,0.03280492,Goal,Open Play,Right Foot,1
+3857300,Group Stage,Group,2,Argentina,Lisandro Martínez,62,0.33156127,Blocked,Open Play,Right Foot,0
+3857300,Group Stage,Group,2,Argentina,Nicolás Alejandro Tagliafico,62,0.63619345,Saved,Open Play,Other,0
+3857300,Group Stage,Group,2,Argentina,Lautaro Javier Martínez,68,0.077176735,Off T,Open Play,Head,0
+3857300,Group Stage,Group,2,Argentina,Ángel Fabián Di María Hernández,71,0.0639515,Saved,Open Play,Right Foot,0
+3857300,Group Stage,Group,2,Argentina,Ángel Fabián Di María Hernández,73,0.015201165,Blocked,Open Play,Left Foot,0
+3857300,Group Stage,Group,2,Argentina,Enzo Fernandez,75,0.036932193,Off T,Open Play,Head,0
+3857300,Group Stage,Group,2,Argentina,Lionel Andrés Messi Cuccittini,79,0.056788407,Off T,Free Kick,Left Foot,0
+3857300,Group Stage,Group,2,Argentina,Lionel Andrés Messi Cuccittini,83,0.077553175,Saved,Open Play,Head,0
+3857300,Group Stage,Group,2,Argentina,Nicolás Hernán Otamendi,90,0.048093256,Wayward,Open Play,Head,0
+3857300,Group Stage,Group,2,Argentina,Julián Álvarez,100,0.061390053,Saved,Open Play,Head,0
+3857299,Group Stage,Group,1,South Korea,Gue-Sung Cho,3,0.09163986,Blocked,Open Play,Left Foot,0
+3857299,Group Stage,Group,1,South Korea,Woo-Yeong Jeong,7,0.03008143,Blocked,Open Play,Right Foot,0
+3857299,Group Stage,Group,1,South Korea,Min Jae Kim,7,0.059008703,Wayward,Open Play,Head,0
+3857299,Group Stage,Group,1,South Korea,In-Beom Hwang,7,0.019586006,Blocked,Open Play,Right Foot,0
+3857299,Group Stage,Group,1,South Korea,Gue-Sung Cho,17,0.055939306,Blocked,Open Play,Head,0
+3857299,Group Stage,Group,1,Ghana,Mohamed Salisu,23,0.4040968,Goal,Open Play,Left Foot,1
+3857299,Group Stage,Group,1,Ghana,Mohammed Kudus,33,0.20083603,Goal,Open Play,Head,1
+3857299,Group Stage,Group,1,South Korea,Woo-Young Jung,44,0.010946972,Off T,Open Play,Right Foot,0
+3857299,Group Stage,Group,1,Ghana,Thomas Teye Partey,49,0.21468838,Off T,Open Play,Head,0
+3857299,Group Stage,Group,2,Ghana,Tariq Lamptey,49,0.07450179,Off T,Open Play,Left Foot,0
+3857299,Group Stage,Group,2,South Korea,Gue-Sung Cho,52,0.07677545,Saved,Open Play,Head,0
+3857299,Group Stage,Group,2,South Korea,Gue-Sung Cho,57,0.23484395,Goal,Open Play,Head,1
+3857299,Group Stage,Group,2,South Korea,Gue-Sung Cho,60,0.16237147,Goal,Open Play,Head,1
+3857299,Group Stage,Group,2,Ghana,Iñaki Williams Arthuer,67,0.10557394,Wayward,Open Play,Right Foot,0
+3857299,Group Stage,Group,2,Ghana,Mohammed Kudus,67,0.15416233,Goal,Open Play,Left Foot,1
+3857299,Group Stage,Group,2,South Korea,Kang-In Lee,74,0.034794893,Saved,Free Kick,Left Foot,0
+3857299,Group Stage,Group,2,South Korea,Heung-Min Son,75,0.065267496,Blocked,Open Play,Right Foot,0
+3857299,Group Stage,Group,2,South Korea,Kang-In Lee,75,0.011154885,Blocked,Open Play,Left Foot,0
+3857299,Group Stage,Group,2,South Korea,Jin-Su Kim,75,0.19109753,Blocked,Open Play,Left Foot,0
+3857299,Group Stage,Group,2,Ghana,Salis Abdul Samed,82,0.026676558,Off T,Open Play,Right Foot,0
+3857299,Group Stage,Group,2,South Korea,Jin-Su Kim,83,0.03964235,Off T,Open Play,Left Foot,0
+3857299,Group Stage,Group,2,South Korea,Jin-Su Kim,85,0.054534186,Wayward,Open Play,Head,0
+3857299,Group Stage,Group,2,South Korea,Heung-Min Son,90,0.060233038,Blocked,Open Play,Right Foot,0
+3857299,Group Stage,Group,2,South Korea,Young-Gwon Kim,90,0.064945966,Blocked,Open Play,Left Foot,0
+3857299,Group Stage,Group,2,South Korea,Sang-Ho Na,90,0.05996953,Saved,Open Play,Head,0
+3857299,Group Stage,Group,2,South Korea,Gue-Sung Cho,93,0.014336902,Saved,Open Play,Left Foot,0
+3857299,Group Stage,Group,2,South Korea,Kang-In Lee,99,0.025138553,Off T,Open Play,Left Foot,0
+3857299,Group Stage,Group,2,South Korea,Kyung-Won Kwon,100,0.005484339,Blocked,Open Play,Left Foot,0
+3857293,Group Stage,Group,1,Ghana,Jordan Ayew,15,0.07146578,Saved,Open Play,Right Foot,0
+3857293,Group Stage,Group,1,Ghana,André Ayew Pelé,20,0.7835,Saved,Penalty,Left Foot,0
+3857293,Group Stage,Group,1,Uruguay,Darwin Gabriel Núñez Ribeiro,22,0.15781382,Blocked,Open Play,Right Foot,0
+3857293,Group Stage,Group,1,Uruguay,Luis Alberto Suárez Díaz,25,0.2733873,Saved,Open Play,Right Foot,0
+3857293,Group Stage,Group,1,Uruguay,Giorgian Daniel De Arrascaeta Benedetti,25,0.71106935,Goal,Open Play,Head,1
+3857293,Group Stage,Group,1,Uruguay,Giorgian Daniel De Arrascaeta Benedetti,31,0.16736692,Goal,Open Play,Right Foot,1
+3857293,Group Stage,Group,1,Ghana,Mohammed Kudus,36,0.041819587,Blocked,Open Play,Left Foot,0
+3857293,Group Stage,Group,1,Uruguay,José María Giménez de Vargas,49,0.03238874,Off T,Open Play,Head,0
+3857293,Group Stage,Group,2,Ghana,Osman Bukari,45,0.08441304,Off T,Open Play,Right Foot,0
+3857293,Group Stage,Group,2,Uruguay,Facundo Pellistri Rebollo,64,0.099497445,Off T,Open Play,Right Foot,0
+3857293,Group Stage,Group,2,Uruguay,Federico Santiago Valverde Dipetta,69,0.0066686436,Saved,Open Play,Right Foot,0
+3857293,Group Stage,Group,2,Uruguay,Federico Santiago Valverde Dipetta,69,0.008103582,Off T,Open Play,Right Foot,0
+3857293,Group Stage,Group,2,Ghana,Mohammed Kudus,70,0.04665373,Off T,Open Play,Right Foot,0
+3857293,Group Stage,Group,2,Uruguay,Federico Santiago Valverde Dipetta,76,0.003913026,Off T,Open Play,Right Foot,0
+3857293,Group Stage,Group,2,Ghana,Antoine Semenyo,78,0.12024433,Off T,Open Play,Left Foot,0
+3857293,Group Stage,Group,2,Ghana,Mohammed Kudus,80,0.05586675,Saved,Open Play,Left Foot,0
+3857293,Group Stage,Group,2,Ghana,Mohammed Kudus,94,0.10750313,Blocked,Open Play,Left Foot,0
+3857293,Group Stage,Group,2,Uruguay,Maximiliano Gómez González,94,0.030132728,Saved,Open Play,Right Foot,0
+3857293,Group Stage,Group,2,Ghana,Kamaldeen Sulemana,95,0.081227794,Saved,Open Play,Right Foot,0
+3857293,Group Stage,Group,2,Uruguay,Sebastián Coates Nión,96,0.103292696,Off T,Open Play,Right Foot,0
+3857293,Group Stage,Group,2,Uruguay,Diego Nicolás De La Cruz Arcosa,99,0.0429242,Saved,Free Kick,Right Foot,0
+3857291,Group Stage,Group,1,Spain,Daniel Olmo Carvajal,4,0.20824905,Off T,Open Play,Right Foot,0
+3857291,Group Stage,Group,1,Spain,Marco Asensio Willemsen,8,0.1501565,Off T,Open Play,Left Foot,0
+3857291,Group Stage,Group,1,Spain,Daniel Olmo Carvajal,10,0.48925844,Goal,Open Play,Right Foot,1
+3857291,Group Stage,Group,1,Spain,Marco Asensio Willemsen,20,0.09218961,Goal,Open Play,Left Foot,1
+3857291,Group Stage,Group,1,Spain,Ferrán Torres García,30,0.7835,Goal,Penalty,Right Foot,1
+3857291,Group Stage,Group,1,Spain,Marco Asensio Willemsen,42,0.015886325,Blocked,Open Play,Left Foot,0
+3857291,Group Stage,Group,1,Spain,Marco Asensio Willemsen,49,0.04809784,Off T,Open Play,Left Foot,0
+3857291,Group Stage,Group,2,Spain,Marco Asensio Willemsen,47,0.08547543,Off T,Open Play,Left Foot,0
+3857291,Group Stage,Group,2,Spain,Ferrán Torres García,53,0.10498973,Goal,Open Play,Left Foot,1
+3857291,Group Stage,Group,2,Spain,Daniel Olmo Carvajal,61,0.017297672,Off T,Open Play,Right Foot,0
+3857291,Group Stage,Group,2,Spain,Álvaro Borja Morata Martín,62,0.06487478,Off T,Open Play,Right Foot,0
+3857291,Group Stage,Group,2,Spain,Daniel Olmo Carvajal,69,0.033574425,Saved,Open Play,Head,0
+3857291,Group Stage,Group,2,Spain,Pablo Martín Páez Gavira,73,0.056229107,Goal,Open Play,Right Foot,1
+3857291,Group Stage,Group,2,Spain,Carlos Soler Barragán,89,0.33333436,Goal,Open Play,Right Foot,1
+3857291,Group Stage,Group,2,Spain,Álvaro Borja Morata Martín,91,0.16366571,Goal,Open Play,Left Foot,1
+3857291,Group Stage,Group,2,Spain,Carlos Soler Barragán,95,0.10654532,Off T,Open Play,Right Foot,0
+3857291,Group Stage,Group,2,Spain,Carlos Soler Barragán,97,0.008599174,Blocked,Free Kick,Right Foot,0
+3857281,Group Stage,Group,1,Canada,Alphonso Davies,1,0.08130363,Goal,Open Play,Head,1
+3857281,Group Stage,Group,1,Croatia,Marko Livaja,21,0.4341785,Saved,Open Play,Right Foot,0
+3857281,Group Stage,Group,1,Croatia,Marko Livaja,34,0.24546398,Saved,Open Play,Right Foot,0
+3857281,Group Stage,Group,1,Croatia,Andrej Kramarić,35,0.14639324,Goal,Open Play,Left Foot,1
+3857281,Group Stage,Group,1,Croatia,Marko Livaja,43,0.13916126,Goal,Open Play,Right Foot,1
+3857281,Group Stage,Group,1,Croatia,Andrej Kramarić,46,0.059277993,Off T,Open Play,Left Foot,0
+3857281,Group Stage,Group,2,Canada,Jonathan Osorio,48,0.03829635,Off T,Open Play,Right Foot,0
+3857281,Group Stage,Group,2,Croatia,Andrej Kramarić,53,0.24875651,Saved,Open Play,Right Foot,0
+3857281,Group Stage,Group,2,Canada,Jonathan David,55,0.052886155,Saved,Open Play,Right Foot,0
+3857281,Group Stage,Group,2,Canada,Tajon Buchanan,57,0.023891453,Blocked,Open Play,Right Foot,0
+3857281,Group Stage,Group,2,Canada,Alphonso Davies,62,0.011981465,Blocked,Free Kick,Left Foot,0
+3857281,Group Stage,Group,2,Croatia,Andrej Kramarić,69,0.10933437,Goal,Open Play,Left Foot,1
+3857281,Group Stage,Group,2,Croatia,Andrej Kramarić,71,0.1355834,Wayward,Open Play,Left Foot,0
+3857281,Group Stage,Group,2,Canada,David Junior Hoilett,76,0.019849088,Off T,Open Play,Right Foot,0
+3857281,Group Stage,Group,2,Croatia,Ivan Perišić,77,0.031612467,Saved,Open Play,Left Foot,0
+3857281,Group Stage,Group,2,Croatia,Marcelo Brozović,77,0.30414897,Saved,Open Play,Left Foot,0
+3857281,Group Stage,Group,2,Croatia,Ivan Perišić,81,0.02367336,Off T,Open Play,Left Foot,0
+3857281,Group Stage,Group,2,Croatia,Mislav Oršić,89,0.045590583,Saved,Open Play,Right Foot,0
+3857281,Group Stage,Group,2,Canada,David Junior Hoilett,92,0.03737635,Blocked,Open Play,Right Foot,0
+3857281,Group Stage,Group,2,Canada,David Junior Hoilett,92,0.02121069,Off T,Open Play,Right Foot,0
+3857281,Group Stage,Group,2,Croatia,Lovro Majer,93,0.68703645,Goal,Open Play,Left Foot,1
+3857280,Group Stage,Group,1,Brazil,Frederico Rodrigues Santos,1,0.29454654,Wayward,Open Play,Left Foot,0
+3857280,Group Stage,Group,1,Brazil,Antony Matheus dos Santos,1,0.038875267,Wayward,Open Play,Left Foot,0
+3857280,Group Stage,Group,1,Brazil,Gabriel Teodoro Martinelli Silva,13,0.12449543,Saved,Open Play,Head,0
+3857280,Group Stage,Group,1,Brazil,Gabriel Fernando de Jesus,14,0.044797283,Off T,Open Play,Head,0
+3857280,Group Stage,Group,1,Brazil,Frederico Rodrigues Santos,21,0.083684884,Blocked,Open Play,Right Foot,0
+3857280,Group Stage,Group,1,Brazil,Rodrygo Silva de Goes,29,0.0651609,Blocked,Free Kick,Right Foot,0
+3857280,Group Stage,Group,1,Brazil,Daniel Alves da Silva,33,0.06485747,Off T,Free Kick,Right Foot,0
+3857280,Group Stage,Group,1,Brazil,Antony Matheus dos Santos,37,0.033440635,Saved,Open Play,Left Foot,0
+3857280,Group Stage,Group,1,Brazil,Gabriel Teodoro Martinelli Silva,45,0.047920834,Saved,Open Play,Right Foot,0
+3857280,Group Stage,Group,1,Brazil,Rodrygo Silva de Goes,46,0.06651591,Off T,Open Play,Right Foot,0
+3857280,Group Stage,Group,1,Cameroon,Bryan Mbeumo,47,0.11827337,Saved,Open Play,Head,0
+3857280,Group Stage,Group,2,Cameroon,Vincent Paté Aboubakar,50,0.07058843,Off T,Open Play,Right Foot,0
+3857280,Group Stage,Group,2,Brazil,Gabriel Fernando de Jesus,52,0.27918908,Saved,Open Play,Right Foot,0
+3857280,Group Stage,Group,2,Cameroon,Pierre Kunde Malong,53,0.006493906,Off T,Open Play,Right Foot,0
+3857280,Group Stage,Group,2,Brazil,Gabriel Teodoro Martinelli Silva,55,0.038835723,Saved,Open Play,Right Foot,0
+3857280,Group Stage,Group,2,Brazil,Éder Gabriel Militão,56,0.075584605,Saved,Open Play,Left Foot,0
+3857280,Group Stage,Group,2,Brazil,Antony Matheus dos Santos,57,0.037848417,Saved,Open Play,Left Foot,0
+3857280,Group Stage,Group,2,Brazil,Bruno Guimarães Rodriguez Moura,72,0.086029716,Off T,Open Play,Right Foot,0
+3857280,Group Stage,Group,2,Cameroon,Jules Olivier Ntcham,77,0.03332142,Saved,Open Play,Right Foot,0
+3857280,Group Stage,Group,2,Cameroon,Vincent Paté Aboubakar,79,0.042308386,Blocked,Open Play,Right Foot,0
+3857280,Group Stage,Group,2,Cameroon,Christopher Wooh,80,0.05692788,Wayward,Open Play,Right Foot,0
+3857280,Group Stage,Group,2,Brazil,Bruno Guimarães Rodriguez Moura,83,0.14917652,Blocked,Open Play,Right Foot,0
+3857280,Group Stage,Group,2,Brazil,Pedro Guilherme Abreu dos Santos,88,0.18481041,Off T,Open Play,Left Foot,0
+3857280,Group Stage,Group,2,Cameroon,Vincent Paté Aboubakar,91,0.05544736,Goal,Open Play,Head,1
+3857280,Group Stage,Group,2,Brazil,Pedro Guilherme Abreu dos Santos,95,0.07645427,Off T,Open Play,Head,0
+3857280,Group Stage,Group,2,Brazil,Bruno Guimarães Rodriguez Moura,96,0.17098139,Saved,Open Play,Head,0
+3857280,Group Stage,Group,2,Brazil,Gabriel Teodoro Martinelli Silva,97,0.1945778,Off T,Open Play,Head,0
+3857280,Group Stage,Group,2,Brazil,Bruno Guimarães Rodriguez Moura,98,0.22043578,Off T,Open Play,Right Foot,0
+3857279,Group Stage,Group,1,France,Ousmane Dembélé,1,0.018982504,Blocked,Open Play,Left Foot,0
+3857279,Group Stage,Group,1,Australia,Riley McGree,2,0.030384658,Off T,Open Play,Right Foot,0
+3857279,Group Stage,Group,1,Australia,Craig Goodwin,8,0.19147108,Goal,Open Play,Left Foot,1
+3857279,Group Stage,Group,1,France,Theo Bernard François Hernández,12,0.017692888,Wayward,Open Play,Left Foot,0
+3857279,Group Stage,Group,1,Australia,Mitchell Thomas Duke,21,0.017896876,Off T,Open Play,Right Foot,0
+3857279,Group Stage,Group,1,France,Antoine Griezmann,25,0.034694295,Blocked,Open Play,Right Foot,0
+3857279,Group Stage,Group,1,France,Adrien Rabiot,26,0.16905431,Goal,Open Play,Head,1
+3857279,Group Stage,Group,1,France,Olivier Giroud,28,0.17925091,Off T,Open Play,Head,0
+3857279,Group Stage,Group,1,France,Olivier Giroud,31,0.77927965,Goal,Open Play,Right Foot,1
+3857279,Group Stage,Group,1,France,Kylian Mbappé Lottin,36,0.08709453,Blocked,Open Play,Right Foot,0
+3857279,Group Stage,Group,1,France,Olivier Giroud,36,0.14067347,Off T,Open Play,Right Foot,0
+3857279,Group Stage,Group,1,France,Ousmane Dembélé,39,0.08098688,Off T,Open Play,Right Foot,0
+3857279,Group Stage,Group,1,France,Antoine Griezmann,41,0.04884043,Off T,Open Play,Left Foot,0
+3857279,Group Stage,Group,1,France,Kylian Mbappé Lottin,44,0.5517509,Off T,Open Play,Right Foot,0
+3857279,Group Stage,Group,1,Australia,Jackson Irvine,46,0.083539926,Post,Open Play,Head,0
+3857279,Group Stage,Group,2,France,Aurélien Djani Tchouaméni,49,0.035826564,Blocked,Open Play,Right Foot,0
+3857279,Group Stage,Group,2,France,Olivier Giroud,49,0.07860331,Off T,Open Play,Left Foot,0
+3857279,Group Stage,Group,2,France,Kylian Mbappé Lottin,60,0.12751806,Blocked,Open Play,Right Foot,0
+3857279,Group Stage,Group,2,France,Kylian Mbappé Lottin,62,0.07606661,Blocked,Open Play,Left Foot,0
+3857279,Group Stage,Group,2,France,Ibrahima Konaté,62,0.096129,Off T,Open Play,Head,0
+3857279,Group Stage,Group,2,France,Kylian Mbappé Lottin,63,0.027555656,Blocked,Open Play,Right Foot,0
+3857279,Group Stage,Group,2,France,Antoine Griezmann,66,0.17584424,Blocked,Open Play,Left Foot,0
+3857279,Group Stage,Group,2,France,Kylian Mbappé Lottin,66,0.013371275,Wayward,Open Play,Left Foot,0
+3857279,Group Stage,Group,2,France,Kylian Mbappé Lottin,67,0.14142905,Goal,Open Play,Head,1
+3857279,Group Stage,Group,2,France,Olivier Giroud,70,0.16888039,Goal,Open Play,Head,1
+3857279,Group Stage,Group,2,France,Ibrahima Konaté,89,0.07988335,Saved,Open Play,Head,0
+3857279,Group Stage,Group,2,France,Theo Bernard François Hernández,90,0.041087516,Saved,Open Play,Head,0
+3857262,Group Stage,Group,1,Portugal,Ricardo Jorge Luz Horta,4,0.29158956,Goal,Open Play,Right Foot,1
+3857262,Group Stage,Group,1,Portugal,João Pedro Cavaco Cancelo,14,0.010523141,Saved,Open Play,Right Foot,0
+3857262,Group Stage,Group,1,South Korea,Heung-Min Son,15,0.011031977,Blocked,Open Play,Right Foot,0
+3857262,Group Stage,Group,1,South Korea,Gue-Sung Cho,16,0.040536147,Saved,Open Play,Head,0
+3857262,Group Stage,Group,1,South Korea,Young-Gwon Kim,26,0.6242964,Goal,Open Play,Left Foot,1
+3857262,Group Stage,Group,1,South Korea,In-Beom Hwang,30,0.020656463,Blocked,Open Play,Left Foot,0
+3857262,Group Stage,Group,1,Portugal,José Diogo Dalot Teixeira,33,0.036435805,Saved,Open Play,Left Foot,0
+3857262,Group Stage,Group,1,Portugal,Vitor Machado Ferreira,34,0.017112639,Saved,Open Play,Right Foot,0
+3857262,Group Stage,Group,1,Portugal,Cristiano Ronaldo dos Santos Aveiro,36,0.022429451,Blocked,Open Play,Right Foot,0
+3857262,Group Stage,Group,1,South Korea,Heung-Min Son,39,0.024709688,Saved,Open Play,Left Foot,0
+3857262,Group Stage,Group,1,Portugal,Matheus Luiz Nunes,40,0.007849269,Off T,Open Play,Right Foot,0
+3857262,Group Stage,Group,1,Portugal,Vitor Machado Ferreira,41,0.03675865,Saved,Open Play,Right Foot,0
+3857262,Group Stage,Group,1,Portugal,Cristiano Ronaldo dos Santos Aveiro,41,0.28873095,Off T,Open Play,Head,0
+3857262,Group Stage,Group,1,Portugal,Ricardo Jorge Luz Horta,43,0.11468789,Saved,Open Play,Left Foot,0
+3857262,Group Stage,Group,1,Portugal,Ricardo Jorge Luz Horta,46,0.052517958,Blocked,Open Play,Right Foot,0
+3857262,Group Stage,Group,2,South Korea,Heung-Min Son,55,0.023785131,Blocked,Open Play,Right Foot,0
+3857262,Group Stage,Group,2,South Korea,Jae-Sung Lee,56,0.021393217,Off T,Open Play,Left Foot,0
+3857262,Group Stage,Group,2,South Korea,Heung-Min Son,65,0.039930075,Saved,Open Play,Left Foot,0
+3857262,Group Stage,Group,2,South Korea,In-Beom Hwang,66,0.100738145,Saved,Open Play,Left Foot,0
+3857262,Group Stage,Group,2,South Korea,Heung-Min Son,69,0.04621987,Blocked,Open Play,Right Foot,0
+3857262,Group Stage,Group,2,Portugal,Rafael Alexandre Conceição Leão,71,0.029762346,Off T,Open Play,Right Foot,0
+3857262,Group Stage,Group,2,South Korea,Kang-In Lee,73,0.023724081,Off T,Free Kick,Left Foot,0
+3857262,Group Stage,Group,2,Portugal,João Maria Lobo Alves Palhinha Gonçalves,80,0.021024177,Blocked,Open Play,Right Foot,0
+3857262,Group Stage,Group,2,Portugal,João Pedro Cavaco Cancelo,89,0.04430043,Blocked,Open Play,Left Foot,0
+3857262,Group Stage,Group,2,South Korea,Hee-Chan Hwang,90,0.42196128,Goal,Open Play,Right Foot,1

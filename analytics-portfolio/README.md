@@ -10,7 +10,8 @@ modülleri. Her modül: Python pipeline + ham veri + grafikler + Japonca PDF rap
 | 🏀💜💛 **Basketball — Lakers On/Off** | LeBron & Dončić: 4 senaryoda Lakers hücum verimliliği (2025-26) + robustluk | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
 | 🏀🌍 **NBA vs EuroLeague** | İki ligin stil farkı: tempo/şut saati, atış seçimi, verimlilik, fiziksellik (2024-25) | stats.nba.com + EuroLeague API | ✅ **Tamamlandı** |
 | 🏀🇯🇵 **京都ハンナリーズ (B.League)** | Kyoto Hannaryz 2025-26: hücum/savunma verimliliği, ligdeki zayıflıklar, nasıl gelişilir | RealGM (B.League) | ✅ **Tamamlandı** |
-| ⚽ **Football** | — (planlandı) | StatsBomb açık verisi / FBref | ⏳ Sırada (ertelendi) |
+| ⚽ **Football — WC2022 (xG)** | Beklenen vs gerçek gol (G−xG, PK'siz) → bitiricilik beceri mi şans mı; grup→eleme kalıcılık | StatsBomb Open Data | ✅ **Tamamlandı** |
+| ⚽ **Football — WC2026 (xG'siz)** | Çansa yaratma × bitiricilik; başarı hangisiyle ilişkili? (xG yok → dönüşüm yaklaşımı) | FBref (soccerdata) | ✅ **Tamamlandı** |
 
 ## Ortam
 
@@ -24,7 +25,7 @@ analytics-portfolio/
 ├── basketball-lakers/     # ✅ tamamlandı (LeBron & Dončić on/off)
 ├── euroleague-vs-nba/     # ✅ tamamlandı (NBA vs EuroLeague stil)
 ├── kyoto-hannaryz/        # ✅ tamamlandı (B.League takım analizi, Japonca)
-├── football/              # (ertelendi)
+├── football/              # ✅ tamamlandı (WC2022 xG + WC2026 xG'siz finishing)
 └── README.md              # bu dosya
 ```
 
@@ -39,6 +40,6 @@ Her modülün kendi `README.md`, `requirements.txt` ve `SOURCES.md` dosyası var
 4. **İş odaklı çıkarım** — her analiz "ne yapmalı?" sorusuna somut yanıt verir.
 
 ---
-*5 modül tamamlandı (baseball, basketball eFG, Lakers on/off, NBA vs EuroLeague,
-京都ハンナリーズ B.League). Football modülü (StatsBomb / FBref) istendiğinde
-aynı şablonla üretilebilir.*
+*7 analiz tamamlandı: baseball, basketball eFG, Lakers on/off, NBA vs EuroLeague,
+京都ハンナリーズ B.League, football WC2022 (xG) ve WC2026 (xG'siz). Üç branş da
+(beyzbol, basketbol, futbol) aynı "beklenen vs gerçek" çerçevesiyle kapsanmıştır.*

@@ -1,0 +1,283 @@
+{
+  "tournament": {
+    "shots": 1430,
+    "goals": 152,
+    "xg": 137.9,
+    "gap": 14.1,
+    "conv_rate": 0.106,
+    "avg_xg_per_shot": 0.096,
+    "basis": "non-penalty"
+  },
+  "tournament_all": {
+    "shots": 1453,
+    "goals": 169,
+    "xg": 155.9,
+    "gap": 13.1
+  },
+  "penalties": {
+    "n": 23,
+    "goals": 17,
+    "xg": 18.0
+  },
+  "team_over": [
+    {
+      "team": "Netherlands",
+      "shots": 43,
+      "G": 10,
+      "xG": 4.99,
+      "gap": 5.01
+    },
+    {
+      "team": "England",
+      "shots": 61,
+      "G": 12,
+      "xG": 7.17,
+      "gap": 4.83
+    },
+    {
+      "team": "Portugal",
+      "shots": 64,
+      "G": 10,
+      "xG": 5.75,
+      "gap": 4.25
+    },
+    {
+      "team": "Spain",
+      "shots": 47,
+      "G": 8,
+      "xG": 3.97,
+      "gap": 4.03
+    },
+    {
+      "team": "France",
+      "shots": 100,
+      "G": 14,
+      "xG": 10.25,
+      "gap": 3.75
+    },
+    {
+      "team": "Ghana",
+      "shots": 24,
+      "G": 5,
+      "xG": 2.57,
+      "gap": 2.43
+    }
+  ],
+  "team_under": [
+    {
+      "team": "Brazil",
+      "shots": 94,
+      "G": 7,
+      "xG": 9.72,
+      "gap": -2.72
+    },
+    {
+      "team": "Belgium",
+      "shots": 35,
+      "G": 1,
+      "xG": 3.69,
+      "gap": -2.69
+    },
+    {
+      "team": "Germany",
+      "shots": 67,
+      "G": 5,
+      "xG": 7.45,
+      "gap": -2.45
+    },
+    {
+      "team": "Denmark",
+      "shots": 35,
+      "G": 1,
+      "xG": 3.19,
+      "gap": -2.19
+    },
+    {
+      "team": "Canada",
+      "shots": 34,
+      "G": 1,
+      "xG": 3.15,
+      "gap": -2.15
+    },
+    {
+      "team": "Wales",
+      "shots": 23,
+      "G": 0,
+      "xG": 1.44,
+      "gap": -1.44
+    }
+  ],
+  "min_xg": 1.0,
+  "player_over": [
+    {
+      "player": "Kylian Mbappé Lottin",
+      "team": "France",
+      "shots": 29,
+      "G": 6,
+      "xG": 2.67,
+      "gap": 3.33,
+      "name": "Mbappé"
+    },
+    {
+      "player": "Julián Álvarez",
+      "team": "Argentina",
+      "shots": 11,
+      "G": 4,
+      "xG": 1.91,
+      "gap": 2.09,
+      "name": "J. Álvarez"
+    },
+    {
+      "player": "Álvaro Borja Morata Martín",
+      "team": "Spain",
+      "shots": 8,
+      "G": 3,
+      "xG": 1.11,
+      "gap": 1.89,
+      "name": "Morata"
+    },
+    {
+      "player": "Marcus Rashford",
+      "team": "England",
+      "shots": 11,
+      "G": 3,
+      "xG": 1.38,
+      "gap": 1.62,
+      "name": "Rashford"
+    },
+    {
+      "player": "Richarlison de Andrade",
+      "team": "Brazil",
+      "shots": 8,
+      "G": 3,
+      "xG": 1.62,
+      "gap": 1.38,
+      "name": "Richarlison"
+    },
+    {
+      "player": "Gonçalo Matias Ramos",
+      "team": "Portugal",
+      "shots": 7,
+      "G": 3,
+      "xG": 1.67,
+      "gap": 1.33,
+      "name": "G. Ramos"
+    },
+    {
+      "player": "Olivier Giroud",
+      "team": "France",
+      "shots": 17,
+      "G": 4,
+      "xG": 3.04,
+      "gap": 0.96,
+      "name": "Giroud"
+    },
+    {
+      "player": "Youssef En-Nesyri",
+      "team": "Morocco",
+      "shots": 11,
+      "G": 2,
+      "xG": 1.05,
+      "gap": 0.95,
+      "name": "En-Nesyri"
+    }
+  ],
+  "player_under": [
+    {
+      "player": "Lautaro Javier Martínez",
+      "team": "Argentina",
+      "shots": 14,
+      "G": 0,
+      "xG": 2.12,
+      "gap": -2.12,
+      "name": "Lautaro Martínez"
+    },
+    {
+      "player": "Romelu Lukaku Menama",
+      "team": "Belgium",
+      "shots": 5,
+      "G": 0,
+      "xG": 1.68,
+      "gap": -1.68,
+      "name": "Lukaku"
+    },
+    {
+      "player": "Cristiano Ronaldo dos Santos Aveiro",
+      "team": "Portugal",
+      "shots": 10,
+      "G": 0,
+      "xG": 1.16,
+      "gap": -1.16,
+      "name": "Ronaldo"
+    },
+    {
+      "player": "Jamal Musiala",
+      "team": "Germany",
+      "shots": 11,
+      "G": 0,
+      "xG": 1.15,
+      "gap": -1.15,
+      "name": "Musiala"
+    },
+    {
+      "player": "Ismaïla Sarr",
+      "team": "Senegal",
+      "shots": 9,
+      "G": 0,
+      "xG": 1.07,
+      "gap": -1.07,
+      "name": "Sarr"
+    },
+    {
+      "player": "Robert Lewandowski",
+      "team": "Poland",
+      "shots": 10,
+      "G": 1,
+      "xG": 1.56,
+      "gap": -0.56,
+      "name": "Lewandowski"
+    },
+    {
+      "player": "Breel-Donald Embolo",
+      "team": "Switzerland",
+      "shots": 6,
+      "G": 2,
+      "xG": 2.39,
+      "gap": -0.39,
+      "name": "Embolo"
+    },
+    {
+      "player": "Neymar da Silva Santos Junior",
+      "team": "Brazil",
+      "shots": 11,
+      "G": 1,
+      "xG": 1.35,
+      "gap": -0.35,
+      "name": "Neymar"
+    }
+  ],
+  "n_players_qualified": 28,
+  "persistence": {
+    "n_teams": 16,
+    "r": 0.044,
+    "p": 0.871,
+    "min_group_shots": 8
+  },
+  "terciles": {
+    "under": {
+      "grp": -0.019,
+      "ko": -0.016,
+      "n": 6
+    },
+    "mid": {
+      "grp": 0.025,
+      "ko": 0.032,
+      "n": 5
+    },
+    "over": {
+      "grp": 0.096,
+      "ko": 0.009,
+      "n": 5
+    }
+  }
+}

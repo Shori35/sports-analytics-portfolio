@@ -1,0 +1,319 @@
+{
+  "champion": "Spain",
+  "tournament": {
+    "teams": 48,
+    "matches": 104,
+    "goals": 295,
+    "npG": 279,
+    "PK": 16,
+    "shots": 2578,
+    "SoT": 886,
+    "avg_conv": 0.315,
+    "sot_pct": 0.344,
+    "goals_per_match": 2.84
+  },
+  "success_corr": {
+    "chance_creation_SoTpg": {
+      "r": 0.568,
+      "p": 0.0
+    },
+    "finishing_conv": {
+      "r": 0.323,
+      "p": 0.025
+    },
+    "n_teams": 48
+  },
+  "team_over": [
+    {
+      "team": "Japan",
+      "npG": 8,
+      "SoT": 13,
+      "conv": 0.615,
+      "gap": 3.91
+    },
+    {
+      "team": "Argentina",
+      "npG": 17,
+      "SoT": 44,
+      "conv": 0.386,
+      "gap": 3.14
+    },
+    {
+      "team": "Netherlands",
+      "npG": 10,
+      "SoT": 22,
+      "conv": 0.455,
+      "gap": 3.07
+    },
+    {
+      "team": "United States",
+      "npG": 9,
+      "SoT": 19,
+      "conv": 0.474,
+      "gap": 3.02
+    },
+    {
+      "team": "Norway",
+      "npG": 12,
+      "SoT": 29,
+      "conv": 0.414,
+      "gap": 2.87
+    },
+    {
+      "team": "Senegal",
+      "npG": 10,
+      "SoT": 23,
+      "conv": 0.435,
+      "gap": 2.76
+    }
+  ],
+  "team_under": [
+    {
+      "team": "Spain",
+      "npG": 12,
+      "SoT": 54,
+      "conv": 0.222,
+      "gap": -5.0
+    },
+    {
+      "team": "Colombia",
+      "npG": 5,
+      "SoT": 30,
+      "conv": 0.167,
+      "gap": -4.45
+    },
+    {
+      "team": "Ecuador",
+      "npG": 2,
+      "SoT": 20,
+      "conv": 0.1,
+      "gap": -4.3
+    },
+    {
+      "team": "South Africa",
+      "npG": 1,
+      "SoT": 11,
+      "conv": 0.091,
+      "gap": -2.46
+    },
+    {
+      "team": "Panama",
+      "npG": 0,
+      "SoT": 7,
+      "conv": 0.0,
+      "gap": -2.2
+    },
+    {
+      "team": "Türkiye",
+      "npG": 3,
+      "SoT": 16,
+      "conv": 0.188,
+      "gap": -2.04
+    }
+  ],
+  "top_scorers": [
+    {
+      "player": "Kylian Mbappé",
+      "team": "France",
+      "npG": 9,
+      "SoT": 23,
+      "Sh": 41
+    },
+    {
+      "player": "Lionel Messi",
+      "team": "Argentina",
+      "npG": 8,
+      "SoT": 18,
+      "Sh": 35
+    },
+    {
+      "player": "Jude Bellingham",
+      "team": "England",
+      "npG": 7,
+      "SoT": 13,
+      "Sh": 19
+    },
+    {
+      "player": "Erling Haaland",
+      "team": "Norway",
+      "npG": 7,
+      "SoT": 13,
+      "Sh": 20
+    },
+    {
+      "player": "Ousmane Dembélé",
+      "team": "France",
+      "npG": 6,
+      "SoT": 10,
+      "Sh": 20
+    },
+    {
+      "player": "Vinicius Júnior",
+      "team": "Brazil",
+      "npG": 4,
+      "SoT": 11,
+      "Sh": 17
+    },
+    {
+      "player": "Harry Kane",
+      "team": "England",
+      "npG": 4,
+      "SoT": 12,
+      "Sh": 23
+    },
+    {
+      "player": "Julián Quiñones",
+      "team": "Mexico",
+      "npG": 4,
+      "SoT": 6,
+      "Sh": 14
+    },
+    {
+      "player": "Ismaila Sarr",
+      "team": "Senegal",
+      "npG": 4,
+      "SoT": 6,
+      "Sh": 17
+    },
+    {
+      "player": "Mikel Oyarzabal",
+      "team": "Spain",
+      "npG": 4,
+      "SoT": 12,
+      "Sh": 23
+    }
+  ],
+  "min_sot": 6,
+  "player_over": [
+    {
+      "player": "Erling Haaland",
+      "team": "Norway",
+      "npG": 7,
+      "SoT": 13,
+      "conv": 0.538,
+      "gap": 2.91
+    },
+    {
+      "player": "Jude Bellingham",
+      "team": "England",
+      "npG": 7,
+      "SoT": 13,
+      "conv": 0.538,
+      "gap": 2.91
+    },
+    {
+      "player": "Ousmane Dembélé",
+      "team": "France",
+      "npG": 6,
+      "SoT": 10,
+      "conv": 0.6,
+      "gap": 2.85
+    },
+    {
+      "player": "Lionel Messi",
+      "team": "Argentina",
+      "npG": 8,
+      "SoT": 18,
+      "conv": 0.444,
+      "gap": 2.33
+    },
+    {
+      "player": "Julián Quiñones",
+      "team": "Mexico",
+      "npG": 4,
+      "SoT": 6,
+      "conv": 0.667,
+      "gap": 2.11
+    },
+    {
+      "player": "Ismaila Sarr",
+      "team": "Senegal",
+      "npG": 4,
+      "SoT": 6,
+      "conv": 0.667,
+      "gap": 2.11
+    },
+    {
+      "player": "Kylian Mbappé",
+      "team": "France",
+      "npG": 9,
+      "SoT": 23,
+      "conv": 0.391,
+      "gap": 1.76
+    },
+    {
+      "player": "Cody Gakpo",
+      "team": "Netherlands",
+      "npG": 3,
+      "SoT": 6,
+      "conv": 0.5,
+      "gap": 1.11
+    }
+  ],
+  "player_under": [
+    {
+      "player": "Lamine Yamal",
+      "team": "Spain",
+      "npG": 1,
+      "SoT": 12,
+      "conv": 0.083,
+      "gap": -2.78
+    },
+    {
+      "player": "Maxim De Cuyper",
+      "team": "Belgium",
+      "npG": 0,
+      "SoT": 6,
+      "conv": 0.0,
+      "gap": -1.89
+    },
+    {
+      "player": "Enner Valencia",
+      "team": "Ecuador",
+      "npG": 0,
+      "SoT": 6,
+      "conv": 0.0,
+      "gap": -1.89
+    },
+    {
+      "player": "Désiré Doué",
+      "team": "France",
+      "npG": 1,
+      "SoT": 8,
+      "conv": 0.125,
+      "gap": -1.52
+    },
+    {
+      "player": "Luis Díaz",
+      "team": "Colombia",
+      "npG": 1,
+      "SoT": 6,
+      "conv": 0.167,
+      "gap": -0.89
+    },
+    {
+      "player": "Alexander Isak",
+      "team": "Sweden",
+      "npG": 1,
+      "SoT": 6,
+      "conv": 0.167,
+      "gap": -0.89
+    },
+    {
+      "player": "Viktor Gyökeres",
+      "team": "Sweden",
+      "npG": 1,
+      "SoT": 6,
+      "conv": 0.167,
+      "gap": -0.89
+    },
+    {
+      "player": "Cristiano Ronaldo",
+      "team": "Portugal",
+      "npG": 2,
+      "SoT": 9,
+      "conv": 0.222,
+      "gap": -0.83
+    }
+  ]
+}

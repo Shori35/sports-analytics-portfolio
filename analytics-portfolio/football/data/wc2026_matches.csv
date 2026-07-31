@@ -1,0 +1,105 @@
+﻿round,date,home_team,away_team,home_score,away_score,game_id
+Group stage,2026-06-11,Korea Republic,Czechia,2.0,1.0,beebb792
+Group stage,2026-06-11,Mexico,South Africa,2.0,0.0,3c1e3816
+Group stage,2026-06-12,Canada,Bosnia–Herz,1.0,1.0,f6d2bd84
+Group stage,2026-06-12,United States,Paraguay,4.0,1.0,f6c0596c
+Group stage,2026-06-13,Australia,Türkiye,2.0,0.0,4ff2342a
+Group stage,2026-06-13,Brazil,Morocco,1.0,1.0,72d993fd
+Group stage,2026-06-13,Haiti,Scotland,0.0,1.0,58c3106f
+Group stage,2026-06-13,Qatar,Switzerland,1.0,1.0,58580af9
+Group stage,2026-06-14,Côte d'Ivoire,Ecuador,1.0,0.0,f8ee7eef
+Group stage,2026-06-14,Germany,Curaçao,7.0,1.0,a2c54ed9
+Group stage,2026-06-14,Netherlands,Japan,2.0,2.0,faa0cb98
+Group stage,2026-06-14,Sweden,Tunisia,5.0,1.0,6df52cfd
+Group stage,2026-06-15,Belgium,Egypt,1.0,1.0,5f18a385
+Group stage,2026-06-15,IR Iran,New Zealand,2.0,2.0,a039dc32
+Group stage,2026-06-15,Saudi Arabia,Uruguay,1.0,1.0,82de5964
+Group stage,2026-06-15,Spain,Cabo Verde,0.0,0.0,c100284d
+Group stage,2026-06-16,Argentina,Algeria,3.0,0.0,881ab666
+Group stage,2026-06-16,Austria,Jordan,3.0,1.0,140e19d9
+Group stage,2026-06-16,France,Senegal,3.0,1.0,2712fac7
+Group stage,2026-06-16,Iraq,Norway,1.0,4.0,17eda16a
+Group stage,2026-06-17,England,Croatia,4.0,2.0,c42ce3be
+Group stage,2026-06-17,Ghana,Panama,1.0,0.0,9f71086a
+Group stage,2026-06-17,Portugal,Congo DR,1.0,1.0,c95830e9
+Group stage,2026-06-17,Uzbekistan,Colombia,1.0,3.0,3329959e
+Group stage,2026-06-18,Canada,Qatar,6.0,0.0,60dedabb
+Group stage,2026-06-18,Czechia,South Africa,1.0,1.0,02f675d6
+Group stage,2026-06-18,Mexico,Korea Republic,1.0,0.0,50a429da
+Group stage,2026-06-18,Switzerland,Bosnia–Herz,4.0,1.0,5134daab
+Group stage,2026-06-19,Brazil,Haiti,3.0,0.0,48cce92a
+Group stage,2026-06-19,Scotland,Morocco,0.0,1.0,2a469714
+Group stage,2026-06-19,Türkiye,Paraguay,0.0,1.0,82209c60
+Group stage,2026-06-19,United States,Australia,2.0,0.0,580cb771
+Group stage,2026-06-20,Ecuador,Curaçao,0.0,0.0,ca7eecdb
+Group stage,2026-06-20,Germany,Côte d'Ivoire,2.0,1.0,43fec9f3
+Group stage,2026-06-20,Netherlands,Sweden,5.0,1.0,816f4180
+Group stage,2026-06-20,Tunisia,Japan,0.0,4.0,27695f4a
+Group stage,2026-06-21,Belgium,IR Iran,0.0,0.0,c96f559b
+Group stage,2026-06-21,New Zealand,Egypt,1.0,3.0,d5699a16
+Group stage,2026-06-21,Spain,Saudi Arabia,4.0,0.0,0fcac1d8
+Group stage,2026-06-21,Uruguay,Cabo Verde,2.0,2.0,bc0e570b
+Group stage,2026-06-22,Argentina,Austria,2.0,0.0,e7d8a062
+Group stage,2026-06-22,France,Iraq,3.0,0.0,31f1f241
+Group stage,2026-06-22,Jordan,Algeria,1.0,2.0,eb19002c
+Group stage,2026-06-22,Norway,Senegal,3.0,2.0,7382111b
+Group stage,2026-06-23,Colombia,Congo DR,1.0,0.0,f2e8741b
+Group stage,2026-06-23,England,Ghana,0.0,0.0,3dac8725
+Group stage,2026-06-23,Panama,Croatia,0.0,1.0,28a6d770
+Group stage,2026-06-23,Portugal,Uzbekistan,5.0,0.0,904bbbdc
+Group stage,2026-06-24,Bosnia–Herz,Qatar,3.0,1.0,a59cb59d
+Group stage,2026-06-24,Czechia,Mexico,0.0,3.0,f26b468c
+Group stage,2026-06-24,Morocco,Haiti,4.0,2.0,2307866a
+Group stage,2026-06-24,Scotland,Brazil,0.0,3.0,0ef71ab6
+Group stage,2026-06-24,South Africa,Korea Republic,1.0,0.0,311661a5
+Group stage,2026-06-24,Switzerland,Canada,2.0,1.0,199a57aa
+Group stage,2026-06-25,Curaçao,Côte d'Ivoire,0.0,2.0,89835aff
+Group stage,2026-06-25,Ecuador,Germany,2.0,1.0,cc4ebc5b
+Group stage,2026-06-25,Japan,Sweden,1.0,1.0,994aa701
+Group stage,2026-06-25,Paraguay,Australia,0.0,0.0,c8fa19f5
+Group stage,2026-06-25,Tunisia,Netherlands,1.0,3.0,63b14e23
+Group stage,2026-06-25,Türkiye,United States,3.0,2.0,358fd0fc
+Group stage,2026-06-26,Cabo Verde,Saudi Arabia,0.0,0.0,8d6d70b6
+Group stage,2026-06-26,Egypt,IR Iran,1.0,1.0,acc93b55
+Group stage,2026-06-26,New Zealand,Belgium,1.0,5.0,f527457d
+Group stage,2026-06-26,Norway,France,1.0,4.0,1bcdcfc8
+Group stage,2026-06-26,Senegal,Iraq,5.0,0.0,583c1910
+Group stage,2026-06-26,Uruguay,Spain,0.0,1.0,48dd64d5
+Group stage,2026-06-27,Algeria,Austria,3.0,3.0,79a8f8c8
+Group stage,2026-06-27,Colombia,Portugal,0.0,0.0,ded93e98
+Group stage,2026-06-27,Congo DR,Uzbekistan,3.0,1.0,6287f9c7
+Group stage,2026-06-27,Croatia,Ghana,2.0,1.0,a051b2ea
+Group stage,2026-06-27,Jordan,Argentina,1.0,3.0,5ec98037
+Group stage,2026-06-27,Panama,England,0.0,2.0,d7e30dec
+Round of 32,2026-06-28,South Africa,Canada,0.0,1.0,c4104726
+Round of 32,2026-06-29,Brazil,Japan,2.0,1.0,58289f35
+Round of 32,2026-06-29,Germany,Paraguay,,,89da405b
+Round of 32,2026-06-29,Netherlands,Morocco,,,bebca560
+Round of 32,2026-06-30,Côte d'Ivoire,Norway,1.0,2.0,d280258e
+Round of 32,2026-06-30,France,Sweden,3.0,0.0,da47849b
+Round of 32,2026-06-30,Mexico,Ecuador,2.0,0.0,5eca3d3a
+Round of 32,2026-07-01,Belgium,Senegal,3.0,2.0,cf968279
+Round of 32,2026-07-01,England,Congo DR,2.0,1.0,520a5665
+Round of 32,2026-07-01,United States,Bosnia–Herz,2.0,0.0,89aea7f3
+Round of 32,2026-07-02,Portugal,Croatia,2.0,1.0,87717b95
+Round of 32,2026-07-02,Spain,Austria,3.0,0.0,288fba4d
+Round of 32,2026-07-02,Switzerland,Algeria,2.0,0.0,b2f307a9
+Round of 32,2026-07-03,Argentina,Cabo Verde,3.0,2.0,675b328b
+Round of 32,2026-07-03,Australia,Egypt,,,3ccca695
+Round of 32,2026-07-03,Colombia,Ghana,1.0,0.0,d4ac0040
+Round of 16,2026-07-04,Canada,Morocco,0.0,3.0,b709bfa1
+Round of 16,2026-07-04,Paraguay,France,0.0,1.0,8ad9833e
+Round of 16,2026-07-05,Brazil,Norway,1.0,2.0,dabafdc1
+Round of 16,2026-07-05,Mexico,England,2.0,3.0,3ed2ad56
+Round of 16,2026-07-06,Portugal,Spain,0.0,1.0,fe9daeb3
+Round of 16,2026-07-06,United States,Belgium,1.0,4.0,ac3ca9ea
+Round of 16,2026-07-07,Argentina,Egypt,3.0,2.0,99ef3f64
+Round of 16,2026-07-07,Switzerland,Colombia,,,fb7171eb
+Quarter-finals,2026-07-09,France,Morocco,2.0,0.0,c069f408
+Quarter-finals,2026-07-10,Spain,Belgium,2.0,1.0,ed14068b
+Quarter-finals,2026-07-11,Argentina,Switzerland,3.0,1.0,3ae43552
+Quarter-finals,2026-07-11,Norway,England,1.0,2.0,4a03a810
+Semi-finals,2026-07-14,France,Spain,0.0,2.0,9575513b
+Semi-finals,2026-07-15,England,Argentina,1.0,2.0,47dbfe60
+Third-place match,2026-07-18,France,England,4.0,6.0,aba06a2a
+Final,2026-07-19,Spain,Argentina,1.0,0.0,bedbfe84
