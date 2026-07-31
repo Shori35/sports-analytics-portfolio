@@ -1,0 +1,1317 @@
+﻿match_id,stage,phase,period,minute,team,player,x,y,play_pattern,shot_type,body_part,technique,outcome,xg,goal
+3930166,Group Stage,Group,1,3,Czech Republic,Pavel Šulc,103.0,33.9,From Goal Kick,Open Play,Right Foot,Normal,Blocked,0.06054878,0
+3930166,Group Stage,Group,1,7,Portugal,Cristiano Ronaldo dos Santos Aveiro,108.6,40.1,Regular Play,Open Play,Head,Normal,Off T,0.054354656,0
+3930166,Group Stage,Group,1,16,Portugal,Nuno Mendes,89.6,25.3,Regular Play,Open Play,Left Foot,Normal,Off T,0.007152914,0
+3930166,Group Stage,Group,1,21,Portugal,Rúben Santos Gato Alves Dias,99.7,52.2,From Throw In,Open Play,Right Foot,Normal,Blocked,0.03168744,0
+3930166,Group Stage,Group,1,22,Portugal,João Pedro Cavaco Cancelo,104.7,25.1,From Corner,Open Play,Right Foot,Normal,Blocked,0.028342715,0
+3930166,Group Stage,Group,1,23,Portugal,Bruno Miguel Borges Fernandes,92.6,20.6,From Corner,Open Play,Right Foot,Normal,Blocked,0.0055739963,0
+3930166,Group Stage,Group,1,31,Portugal,Cristiano Ronaldo dos Santos Aveiro,109.8,36.7,Regular Play,Open Play,Left Foot,Normal,Saved,0.4916691,0
+3930166,Group Stage,Group,1,31,Portugal,Vitor Machado Ferreira,96.7,32.6,Regular Play,Open Play,Right Foot,Normal,Saved,0.037158106,0
+3930166,Group Stage,Group,1,32,Portugal,Vitor Machado Ferreira,106.6,35.4,Regular Play,Open Play,Right Foot,Normal,Blocked,0.15270437,0
+3930166,Group Stage,Group,1,45,Portugal,Cristiano Ronaldo dos Santos Aveiro,107.9,51.7,From Corner,Open Play,Left Foot,Normal,Saved,0.07862081,0
+3930166,Group Stage,Group,2,45,Portugal,José Diogo Dalot Teixeira,99.2,55.7,From Free Kick,Open Play,Left Foot,Normal,Off T,0.02290134,0
+3930166,Group Stage,Group,2,51,Portugal,Bernardo Mota Veiga de Carvalho e Silva,101.9,56.1,From Free Kick,Open Play,Left Foot,Normal,Off T,0.032631624,0
+3930166,Group Stage,Group,2,54,Portugal,Cristiano Ronaldo dos Santos Aveiro,111.8,40.5,From Throw In,Open Play,Head,Normal,Blocked,0.09138278,0
+3930166,Group Stage,Group,2,57,Portugal,Cristiano Ronaldo dos Santos Aveiro,92.3,38.0,From Free Kick,Free Kick,Right Foot,Normal,Saved,0.05240551,0
+3930166,Group Stage,Group,2,59,Portugal,Rafael Alexandre Conceição Leão,107.9,20.4,From Corner,Open Play,Right Foot,Normal,Blocked,0.008591539,0
+3930166,Group Stage,Group,2,61,Czech Republic,Mojmír Chytil,107.6,41.8,From Goal Kick,Open Play,Head,Normal,Wayward,0.040316492,0
+3930166,Group Stage,Group,2,61,Czech Republic,Lukáš Provod,98.3,48.1,From Goal Kick,Open Play,Right Foot,Normal,Goal,0.035857204,1
+3930166,Group Stage,Group,2,68,Portugal,Nuno Mendes,115.0,30.7,From Throw In,Open Play,Head,Normal,Saved,0.045160558,0
+3930166,Group Stage,Group,2,71,Portugal,Bernardo Mota Veiga de Carvalho e Silva,108.9,25.4,From Throw In,Open Play,Left Foot,Normal,Saved,0.067471,0
+3930166,Group Stage,Group,2,77,Portugal,Vitor Machado Ferreira,91.3,35.1,From Throw In,Open Play,Right Foot,Normal,Saved,0.03203486,0
+3930166,Group Stage,Group,2,80,Portugal,Bruno Miguel Borges Fernandes,107.1,16.8,From Corner,Open Play,Right Foot,Normal,Blocked,0.0076566194,0
+3930166,Group Stage,Group,2,80,Czech Republic,Petr Ševčík,106.1,44.5,From Throw In,Open Play,Left Foot,Normal,Blocked,0.11256568,0
+3930166,Group Stage,Group,2,80,Czech Republic,Tomáš Souček,100.6,44.7,From Throw In,Open Play,Left Foot,Normal,Off T,0.06547854,0
+3930166,Group Stage,Group,2,91,Portugal,Francisco Fernandes Conceição,115.7,36.1,From Goal Kick,Open Play,Left Foot,Normal,Goal,0.59001094,1
+3930159,Group Stage,Group,1,1,Hungary,Attila Szalai,110.6,27.7,From Free Kick,Open Play,Right Foot,Volley,Wayward,0.09601528,0
+3930159,Group Stage,Group,1,9,Hungary,Roland Sallai,98.1,48.0,Regular Play,Open Play,Right Foot,Normal,Off T,0.044836354,0
+3930159,Group Stage,Group,1,11,Switzerland,Kwadwo Duah,108.4,41.6,Regular Play,Open Play,Right Foot,Normal,Goal,0.38862705,1
+3930159,Group Stage,Group,1,19,Switzerland,Ruben Vargas,107.1,47.2,From Keeper,Open Play,Right Foot,Normal,Saved,0.4467253,0
+3930159,Group Stage,Group,1,21,Switzerland,Fabian Lukas Schär,93.4,51.8,From Corner,Open Play,Right Foot,Normal,Blocked,0.017150318,0
+3930159,Group Stage,Group,1,28,Switzerland,Fabian Lukas Schär,103.4,50.1,Regular Play,Open Play,Left Foot,Normal,Blocked,0.053312253,0
+3930159,Group Stage,Group,1,39,Hungary,Willi Orban,111.3,39.9,From Free Kick,Open Play,Head,Normal,Saved,0.14360759,0
+3930159,Group Stage,Group,1,44,Switzerland,Michel Aebischer,96.0,34.5,Regular Play,Open Play,Right Foot,Normal,Goal,0.03557817,1
+3930159,Group Stage,Group,2,46,Switzerland,Kwadwo Duah,110.1,51.0,From Throw In,Open Play,Right Foot,Normal,Blocked,0.06089901,0
+3930159,Group Stage,Group,2,47,Switzerland,Kwadwo Duah,105.0,29.0,From Throw In,Open Play,Left Foot,Normal,Saved,0.10888988,0
+3930159,Group Stage,Group,2,53,Switzerland,Ruben Vargas,108.6,30.2,From Throw In,Open Play,Left Foot,Half Volley,Saved,0.12474265,0
+3930159,Group Stage,Group,2,57,Switzerland,Dan Ndoye,96.4,50.9,From Free Kick,Open Play,Right Foot,Normal,Off T,0.03159932,0
+3930159,Group Stage,Group,2,62,Hungary,Barnabás Varga,111.8,42.5,From Free Kick,Open Play,Head,Normal,Off T,0.15456991,0
+3930159,Group Stage,Group,2,65,Hungary,Barnabás Varga,115.5,42.1,From Throw In,Open Play,Head,Diving Header,Goal,0.57968694,1
+3930159,Group Stage,Group,2,68,Hungary,Roland Sallai,104.9,35.6,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.08412952,0
+3930159,Group Stage,Group,2,70,Switzerland,Dan Ndoye,108.7,25.6,From Throw In,Open Play,Right Foot,Normal,Blocked,0.052711353,0
+3930159,Group Stage,Group,2,71,Switzerland,Fabian Lukas Schär,113.3,42.4,From Corner,Open Play,Head,Normal,Off T,0.11983715,0
+3930159,Group Stage,Group,2,82,Switzerland,Dan Ndoye,105.0,49.0,Regular Play,Open Play,Right Foot,Normal,Off T,0.14827995,0
+3930159,Group Stage,Group,2,88,Switzerland,Vincent Sierro,91.4,28.3,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.020479834,0
+3930159,Group Stage,Group,2,89,Switzerland,Granit Xhaka,116.5,49.9,From Corner,Open Play,Head,Normal,Saved,0.044237033,0
+3930159,Group Stage,Group,2,92,Switzerland,Breel-Donald Embolo,104.3,41.5,From Counter,Open Play,Right Foot,Lob,Goal,0.4426999,1
+3930163,Group Stage,Group,1,12,England,Jude Bellingham,113.4,39.5,From Throw In,Open Play,Head,Normal,Goal,0.28910747,1
+3930163,Group Stage,Group,1,18,England,Trent Alexander-Arnold,95.8,51.0,Regular Play,Open Play,Right Foot,Half Volley,Off T,0.025817266,0
+3930163,Group Stage,Group,1,19,Serbia,Aleksandar Mitrović,103.0,47.3,Regular Play,Open Play,Right Foot,Normal,Off T,0.09554446,0
+3930163,Group Stage,Group,1,22,Serbia,Dušan Vlahović,98.9,46.6,From Goal Kick,Open Play,Left Foot,Normal,Blocked,0.037229445,0
+3930163,Group Stage,Group,1,29,England,Trent Alexander-Arnold,92.2,46.3,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.05354343,0
+3930163,Group Stage,Group,2,55,England,Trent Alexander-Arnold,90.8,50.6,From Free Kick,Open Play,Right Foot,Normal,Saved,0.023010701,0
+3930163,Group Stage,Group,2,76,England,Harry Kane,114.8,36.2,From Free Kick,Open Play,Head,Normal,Saved to Post,0.16733526,0
+3930163,Group Stage,Group,2,81,Serbia,Dušan Vlahović,96.9,32.1,From Free Kick,Open Play,Left Foot,Normal,Saved,0.045151852,0
+3930163,Group Stage,Group,2,82,Serbia,Veljko Birmančević,98.1,35.4,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.033204958,0
+3930163,Group Stage,Group,2,88,Serbia,Sergej Milinković-Savić,89.8,27.7,From Throw In,Open Play,Right Foot,Normal,Off T,0.01536182,0
+3930163,Group Stage,Group,2,92,Serbia,Ivan Ilić,90.5,30.5,From Throw In,Open Play,Left Foot,Normal,Blocked,0.02291271,0
+3930181,Group Stage,Group,1,4,Slovenia,Benjamin Šeško,108.3,38.4,From Free Kick,Open Play,Head,Normal,Saved,0.06892924,0
+3930181,Group Stage,Group,1,18,Slovenia,Andraž Šporar,95.3,42.9,Regular Play,Open Play,Left Foot,Half Volley,Saved Off Target,0.04272891,0
+3930181,Group Stage,Group,1,29,England,Harry Kane,102.6,38.8,From Keeper,Open Play,Left Foot,Normal,Blocked,0.042826455,0
+3930181,Group Stage,Group,1,30,England,Harry Kane,107.8,35.8,From Corner,Open Play,Head,Normal,Blocked,0.027990201,0
+3930181,Group Stage,Group,1,30,England,Harry Kane,98.9,22.2,From Corner,Open Play,Right Foot,Normal,Saved,0.020003181,0
+3930181,Group Stage,Group,1,31,Slovenia,Andraž Šporar,92.8,35.5,From Keeper,Open Play,Left Foot,Normal,Blocked,0.025362415,0
+3930181,Group Stage,Group,1,34,England,Phil Foden,89.4,52.7,From Free Kick,Free Kick,Left Foot,Normal,Saved,0.02118464,0
+3930181,Group Stage,Group,1,39,England,Harry Kane,115.7,43.3,Regular Play,Open Play,Right Foot,Volley,Off T,0.39533535,0
+3930181,Group Stage,Group,1,42,England,Harry Kane,89.8,50.8,From Throw In,Open Play,Right Foot,Normal,Blocked,0.022610057,0
+3930181,Group Stage,Group,2,50,England,Phil Foden,88.6,43.7,From Corner,Open Play,Left Foot,Volley,Off T,0.011521615,0
+3930181,Group Stage,Group,2,57,England,John Stones,112.0,40.9,From Corner,Open Play,Head,Normal,Blocked,0.07156796,0
+3930181,Group Stage,Group,2,62,Slovenia,Adam Gnezda Čerin,92.3,51.6,From Throw In,Open Play,Left Foot,Normal,Off T,0.027896708,0
+3930181,Group Stage,Group,2,74,England,Declan Rice,106.7,23.3,From Throw In,Open Play,Right Foot,Half Volley,Off T,0.035136804,0
+3930181,Group Stage,Group,2,82,England,Phil Foden,97.7,32.1,Regular Play,Open Play,Left Foot,Normal,Blocked,0.038287748,0
+3930181,Group Stage,Group,2,91,England,Cole Palmer,103.2,55.2,From Throw In,Open Play,Left Foot,Normal,Saved,0.0473352,0
+3930181,Group Stage,Group,2,93,England,Trent Alexander-Arnold,90.1,44.8,From Throw In,Open Play,Right Foot,Normal,Off T,0.02242279,0
+3930178,Group Stage,Group,1,4,Croatia,Luka Sučić,91.7,51.0,Regular Play,Open Play,Left Foot,Normal,Saved,0.021476122,0
+3930178,Group Stage,Group,1,10,Italy,Lorenzo Pellegrini,103.9,30.6,Regular Play,Open Play,Head,Normal,Off T,0.040648647,0
+3930178,Group Stage,Group,1,20,Italy,Mateo Retegui,113.2,41.4,From Free Kick,Open Play,Head,Normal,Blocked,0.11477187,0
+3930178,Group Stage,Group,1,21,Italy,Mateo Retegui,106.2,36.1,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.050440855,0
+3930178,Group Stage,Group,1,25,Italy,Mateo Retegui,111.3,25.7,Regular Play,Open Play,Left Foot,Normal,Blocked,0.02528777,0
+3930178,Group Stage,Group,1,26,Italy,Alessandro Bastoni,113.0,33.8,From Corner,Open Play,Head,Normal,Saved,0.14318198,0
+3930178,Group Stage,Group,1,30,Croatia,Luka Modrić,99.8,54.3,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.020104777,0
+3930178,Group Stage,Group,1,35,Italy,Lorenzo Pellegrini,103.4,27.1,From Free Kick,Open Play,Left Foot,Normal,Saved,0.027555797,0
+3930178,Group Stage,Group,2,51,Croatia,Andrej Kramarić,107.2,26.5,From Throw In,Open Play,Right Foot,Normal,Blocked,0.024291756,0
+3930178,Group Stage,Group,2,53,Croatia,Luka Modrić,108.0,40.0,Other,Penalty,Right Foot,Normal,Saved,0.7835,0
+3930178,Group Stage,Group,2,54,Croatia,Ante Budimir,111.3,40.9,Other,Open Play,Left Foot,Volley,Saved,0.14855804,0
+3930178,Group Stage,Group,2,54,Croatia,Luka Modrić,114.9,35.5,Other,Open Play,Left Foot,Normal,Goal,0.48530436,1
+3930178,Group Stage,Group,2,56,Italy,Davide Frattesi,107.5,29.9,From Kick Off,Open Play,Right Foot,Normal,Blocked,0.05347716,0
+3930178,Group Stage,Group,2,60,Italy,Alessandro Bastoni,114.2,42.9,From Corner,Open Play,Head,Normal,Off T,0.16923,0
+3930178,Group Stage,Group,2,66,Italy,Matteo Darmian,112.1,28.1,Regular Play,Open Play,Left Foot,Normal,Blocked,0.055198677,0
+3930178,Group Stage,Group,2,71,Italy,Giacomo Raspadori,94.2,44.2,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.06597319,0
+3930178,Group Stage,Group,2,72,Italy,Giovanni Di Lorenzo,114.6,34.8,From Corner,Open Play,Head,Normal,Blocked,0.11527714,0
+3930178,Group Stage,Group,2,91,Italy,Gianluca Scamacca,87.8,29.5,Regular Play,Open Play,Right Foot,Normal,Blocked,0.013674787,0
+3930178,Group Stage,Group,2,97,Italy,Mattia Zaccagni,103.4,28.0,From Free Kick,Open Play,Right Foot,Normal,Goal,0.11067648,1
+3930160,Group Stage,Group,1,6,Spain,Álvaro Borja Morata Martín,98.8,47.5,Regular Play,Open Play,Left Foot,Half Volley,Saved,0.05367552,0
+3930160,Group Stage,Group,1,14,Spain,Lamine Yamal Nasraoui Ebana,106.5,49.9,Regular Play,Open Play,Left Foot,Normal,Saved Off Target,0.04807823,0
+3930160,Group Stage,Group,1,21,Croatia,Ante Budimir,107.7,39.3,Regular Play,Open Play,Head,Normal,Off T,0.048898492,0
+3930160,Group Stage,Group,1,28,Spain,Álvaro Borja Morata Martín,104.1,39.9,Regular Play,Open Play,Left Foot,Normal,Goal,0.4253404,1
+3930160,Group Stage,Group,1,29,Croatia,Mateo Kovačić,102.8,38.7,From Kick Off,Open Play,Left Foot,Normal,Saved,0.06378076,0
+3930160,Group Stage,Group,1,31,Spain,Fabián Ruiz Peña,103.9,38.7,From Throw In,Open Play,Left Foot,Normal,Goal,0.056130085,1
+3930160,Group Stage,Group,1,32,Croatia,Marcelo Brozović,101.8,40.2,From Kick Off,Open Play,Right Foot,Normal,Saved,0.07775181,0
+3930160,Group Stage,Group,1,32,Croatia,Lovro Majer,116.5,50.1,From Kick Off,Open Play,Right Foot,Normal,Off T,0.10645112,0
+3930160,Group Stage,Group,1,35,Spain,Robin Aime Robert Le Normand,114.2,35.6,From Corner,Open Play,Head,Normal,Blocked,0.108392105,0
+3930160,Group Stage,Group,1,40,Croatia,Joško Gvardiol,114.0,27.5,From Free Kick,Open Play,Left Foot,Half Volley,Off T,0.05044837,0
+3930160,Group Stage,Group,1,44,Croatia,Andrej Kramarić,86.3,47.4,From Keeper,Open Play,Right Foot,Normal,Off T,0.013197766,0
+3930160,Group Stage,Group,1,45,Croatia,Mateo Kovačić,91.0,30.4,Regular Play,Open Play,Right Foot,Normal,Off T,0.019094488,0
+3930160,Group Stage,Group,1,46,Spain,Daniel Carvajal Ramos,112.7,42.4,From Corner,Open Play,Right Foot,Volley,Goal,0.30100337,1
+3930160,Group Stage,Group,2,50,Croatia,Joško Gvardiol,101.2,24.0,Regular Play,Open Play,Left Foot,Half Volley,Blocked,0.018449154,0
+3930160,Group Stage,Group,2,51,Spain,Lamine Yamal Nasraoui Ebana,108.6,48.3,Regular Play,Open Play,Left Foot,Normal,Saved,0.28168085,0
+3930160,Group Stage,Group,2,53,Spain,Álvaro Borja Morata Martín,117.4,34.5,From Corner,Open Play,Other,Normal,Wayward,0.2103611,0
+3930160,Group Stage,Group,2,54,Croatia,Josip Stanišić,111.9,47.8,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.22294979,0
+3930160,Group Stage,Group,2,54,Croatia,Ante Budimir,117.0,37.0,From Free Kick,Open Play,Head,Normal,Blocked,0.20600665,0
+3930160,Group Stage,Group,2,54,Croatia,Andrej Kramarić,118.4,40.0,From Free Kick,Open Play,Head,Normal,Saved,0.71037304,0
+3930160,Group Stage,Group,2,54,Croatia,Mateo Kovačić,115.1,34.4,From Free Kick,Open Play,Head,Normal,Wayward,0.099854395,0
+3930160,Group Stage,Group,2,57,Spain,Lamine Yamal Nasraoui Ebana,91.3,45.4,From Free Kick,Free Kick,Left Foot,Normal,Blocked,0.042338703,0
+3930160,Group Stage,Group,2,73,Spain,Daniel Olmo Carvajal,93.9,39.0,Regular Play,Open Play,Right Foot,Normal,Blocked,0.027441183,0
+3930160,Group Stage,Group,2,79,Croatia,Bruno Petković,108.0,40.0,Other,Penalty,Right Foot,Normal,Saved,0.7835,0
+3930160,Group Stage,Group,2,83,Croatia,Ivan Perišić,101.4,28.7,From Throw In,Open Play,Right Foot,Normal,Blocked,0.035310246,0
+3930160,Group Stage,Group,2,83,Croatia,Ivan Perišić,87.3,24.7,From Throw In,Open Play,Left Foot,Normal,Saved,0.006942888,0
+3930160,Group Stage,Group,2,87,Spain,Ferrán Torres García,109.6,57.8,Regular Play,Open Play,Right Foot,Normal,Blocked,0.012741043,0
+3930160,Group Stage,Group,2,91,Croatia,Ivan Perišić,107.8,27.5,From Free Kick,Open Play,Head,Normal,Off T,0.019089911,0
+3930170,Group Stage,Group,1,3,Slovenia,Adam Gnezda Čerin,95.6,49.4,From Throw In,Open Play,Right Foot,Normal,Saved,0.041358393,0
+3930170,Group Stage,Group,1,7,Slovenia,Jan Mlakar,109.1,51.7,Regular Play,Open Play,Right Foot,Half Volley,Saved,0.14476232,0
+3930170,Group Stage,Group,1,19,Slovenia,Andraž Šporar,108.8,42.9,Regular Play,Open Play,Right Foot,Half Volley,Blocked,0.07042414,0
+3930170,Group Stage,Group,1,20,Slovenia,Timi Elšnik,90.1,41.2,Regular Play,Open Play,Left Foot,Normal,Blocked,0.023047987,0
+3930170,Group Stage,Group,1,26,Serbia,Dušan Vlahović,111.0,34.9,From Throw In,Open Play,Head,Normal,Saved,0.0682874,0
+3930170,Group Stage,Group,1,36,Slovenia,Jan Mlakar,102.6,25.2,From Throw In,Open Play,Left Foot,Half Volley,Wayward,0.020043343,0
+3930170,Group Stage,Group,1,37,Slovenia,Timi Elšnik,105.7,50.3,From Throw In,Open Play,Right Foot,Normal,Post,0.16156586,0
+3930170,Group Stage,Group,1,37,Slovenia,Andraž Šporar,110.6,38.9,From Throw In,Open Play,Left Foot,Volley,Wayward,0.45923445,0
+3930170,Group Stage,Group,1,37,Slovenia,Benjamin Šeško,109.6,35.3,From Throw In,Open Play,Right Foot,Normal,Off T,0.23846735,0
+3930170,Group Stage,Group,1,38,Serbia,Dušan Vlahović,92.3,31.2,From Free Kick,Free Kick,Left Foot,Normal,Blocked,0.042383377,0
+3930170,Group Stage,Group,1,38,Serbia,Dušan Vlahović,95.6,30.9,From Free Kick,Open Play,Left Foot,Half Volley,Blocked,0.01660744,0
+3930170,Group Stage,Group,1,41,Serbia,Aleksandar Mitrović,116.5,33.3,Regular Play,Open Play,Right Foot,Normal,Saved,0.29717425,0
+3930170,Group Stage,Group,1,42,Serbia,Saša Lukić,103.2,33.6,From Free Kick,Open Play,Right Foot,Half Volley,Blocked,0.08807026,0
+3930170,Group Stage,Group,1,43,Slovenia,Petar Stojanović,94.5,52.5,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.023205703,0
+3930170,Group Stage,Group,1,45,Serbia,Aleksandar Mitrović,113.6,32.8,From Corner,Open Play,Head,Normal,Off T,0.051894434,0
+3930170,Group Stage,Group,2,46,Serbia,Aleksandar Mitrović,112.9,50.7,From Kick Off,Open Play,Right Foot,Normal,Saved,0.2402346,0
+3930170,Group Stage,Group,2,49,Serbia,Aleksandar Mitrović,110.2,38.0,From Corner,Open Play,Head,Normal,Blocked,0.068004765,0
+3930170,Group Stage,Group,2,57,Slovenia,Benjamin Šeško,96.0,23.6,Regular Play,Open Play,Right Foot,Normal,Saved,0.021775488,0
+3930170,Group Stage,Group,2,64,Serbia,Aleksandar Mitrović,102.7,50.4,Regular Play,Open Play,Right Foot,Half Volley,Off T,0.058491293,0
+3930170,Group Stage,Group,2,68,Slovenia,Žan Karničnik,114.1,44.7,Regular Play,Open Play,Right Foot,Half Volley,Goal,0.3382771,1
+3930170,Group Stage,Group,2,71,Serbia,Aleksandar Mitrović,113.4,38.4,From Throw In,Open Play,Right Foot,Half Volley,Post,0.18343204,0
+3930170,Group Stage,Group,2,74,Serbia,Sergej Milinković-Savić,112.9,36.9,From Free Kick,Open Play,Head,Normal,Blocked,0.09501195,0
+3930170,Group Stage,Group,2,78,Slovenia,Žan Karničnik,96.9,58.1,From Throw In,Open Play,Right Foot,Normal,Off T,0.010003904,0
+3930170,Group Stage,Group,2,82,Serbia,Lazar Samardžić,101.2,28.3,Regular Play,Open Play,Left Foot,Normal,Off T,0.049244836,0
+3930170,Group Stage,Group,2,85,Serbia,Ivan Ilić,99.1,30.7,From Corner,Open Play,Left Foot,Half Volley,Blocked,0.02786128,0
+3930170,Group Stage,Group,2,94,Serbia,Mijat Gaćinović,104.4,43.9,From Free Kick,Open Play,Right Foot,Half Volley,Blocked,0.032908905,0
+3930170,Group Stage,Group,2,94,Serbia,Luka Jović,114.6,40.3,From Corner,Open Play,Head,Normal,Goal,0.14172395,1
+3938643,Group Stage,Group,1,5,Poland,Piotr Zieliński,93.9,38.9,From Goal Kick,Open Play,Right Foot,Half Volley,Saved,0.02182334,0
+3938643,Group Stage,Group,1,10,France,Theo Bernard François Hernández,112.6,27.2,Regular Play,Open Play,Left Foot,Normal,Saved,0.082832314,0
+3938643,Group Stage,Group,1,13,Poland,Sebastian Szymański,104.2,25.1,From Goal Kick,Open Play,Left Foot,Normal,Blocked,0.054202277,0
+3938643,Group Stage,Group,1,14,Poland,Kacper Urbanski,106.1,38.3,From Corner,Open Play,Left Foot,Half Volley,Saved,0.06955565,0
+3938643,Group Stage,Group,1,16,Poland,Jakub Moder,89.7,27.9,From Throw In,Open Play,Right Foot,Normal,Off T,0.016467048,0
+3938643,Group Stage,Group,1,18,France,Ousmane Dembélé,111.9,50.0,From Counter,Open Play,Right Foot,Normal,Saved,0.24532036,0
+3938643,Group Stage,Group,1,33,Poland,Robert Lewandowski,109.8,43.8,Regular Play,Open Play,Head,Normal,Off T,0.08242022,0
+3938643,Group Stage,Group,1,35,France,Aurélien Djani Tchouaméni,87.3,30.0,Regular Play,Open Play,Right Foot,Normal,Blocked,0.013516772,0
+3938643,Group Stage,Group,1,37,France,Aurélien Djani Tchouaméni,99.1,41.7,Regular Play,Open Play,Right Foot,Normal,Blocked,0.050685827,0
+3938643,Group Stage,Group,1,37,France,William Saliba,107.3,39.0,From Corner,Open Play,Right Foot,Half Volley,Off T,0.046296313,0
+3938643,Group Stage,Group,1,38,Poland,Robert Lewandowski,87.5,38.4,From Goal Kick,Open Play,Left Foot,Half Volley,Wayward,0.017444821,0
+3938643,Group Stage,Group,1,41,France,Kylian Mbappé Lottin,115.6,29.2,Regular Play,Open Play,Right Foot,Normal,Saved,0.118999206,0
+3938643,Group Stage,Group,1,41,France,Dayotchanculle Upamecano,112.3,37.3,From Corner,Open Play,Head,Normal,Off T,0.09202025,0
+3938643,Group Stage,Group,1,44,France,Kylian Mbappé Lottin,117.6,29.5,From Throw In,Open Play,Right Foot,Normal,Saved,0.033283398,0
+3938643,Group Stage,Group,2,47,France,N'Golo Kanté,100.2,42.3,From Throw In,Open Play,Right Foot,Normal,Blocked,0.06638347,0
+3938643,Group Stage,Group,2,48,France,Kylian Mbappé Lottin,103.5,23.3,From Corner,Open Play,Right Foot,Normal,Saved,0.03354426,0
+3938643,Group Stage,Group,2,48,France,Kylian Mbappé Lottin,100.0,24.9,From Corner,Open Play,Right Foot,Normal,Off T,0.03001934,0
+3938643,Group Stage,Group,2,50,France,Ousmane Dembélé,105.4,60.0,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.0069303666,0
+3938643,Group Stage,Group,2,55,France,Kylian Mbappé Lottin,108.1,40.1,Other,Penalty,Right Foot,Normal,Goal,0.7835,1
+3938643,Group Stage,Group,2,58,France,Bradley Barcola,116.6,27.4,From Throw In,Open Play,Left Foot,Normal,Saved,0.019646157,0
+3938643,Group Stage,Group,2,65,France,Antoine Griezmann,95.3,45.7,From Counter,Open Play,Left Foot,Normal,Blocked,0.04413893,0
+3938643,Group Stage,Group,2,71,Poland,Robert Lewandowski,92.6,31.8,Regular Play,Open Play,Right Foot,Normal,Off T,0.023918275,0
+3938643,Group Stage,Group,2,78,Poland,Robert Lewandowski,108.0,40.0,Other,Penalty,Right Foot,Normal,Goal,0.7835,1
+3938643,Group Stage,Group,2,81,Poland,Robert Lewandowski,108.7,26.8,From Throw In,Open Play,Left Foot,Normal,Off T,0.08196821,0
+3938643,Group Stage,Group,2,83,Poland,Kacper Urbanski,95.5,32.7,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.027794229,0
+3938643,Group Stage,Group,2,84,France,Olivier Giroud,107.7,41.7,Regular Play,Open Play,Right Foot,Normal,Blocked,0.102023974,0
+3938643,Group Stage,Group,2,86,France,Olivier Giroud,110.2,38.3,From Corner,Open Play,Head,Normal,Blocked,0.054901406,0
+3938643,Group Stage,Group,2,86,France,Youssouf Fofana,94.4,28.8,From Corner,Open Play,Right Foot,Normal,Blocked,0.023010036,0
+3938643,Group Stage,Group,2,91,France,Kylian Mbappé Lottin,100.9,29.8,From Corner,Open Play,Right Foot,Normal,Saved,0.044415563,0
+3938641,Group Stage,Group,1,1,Austria,Stefan Posch,81.5,42.0,From Throw In,Open Play,Right Foot,Normal,Saved,0.005845531,0
+3938641,Group Stage,Group,1,8,Austria,Gernot Trauner,115.0,33.0,From Throw In,Open Play,Head,Normal,Goal,0.12611173,1
+3938641,Group Stage,Group,1,9,Austria,Marcel Sabitzer,107.5,45.2,Regular Play,Open Play,Right Foot,Normal,Blocked,0.11302879,0
+3938641,Group Stage,Group,1,16,Austria,Marcel Sabitzer,105.5,38.4,Regular Play,Open Play,Right Foot,Half Volley,Saved,0.066612996,0
+3938641,Group Stage,Group,1,16,Poland,Piotr Zieliński,104.5,43.5,From Keeper,Open Play,Right Foot,Normal,Blocked,0.11300054,0
+3938641,Group Stage,Group,1,17,Poland,Nicola Zalewski,106.7,29.1,From Throw In,Open Play,Right Foot,Normal,Off T,0.09912066,0
+3938641,Group Stage,Group,1,23,Poland,Piotr Zieliński,97.3,46.3,From Free Kick,Open Play,Left Foot,Half Volley,Blocked,0.034465805,0
+3938641,Group Stage,Group,1,26,Poland,Piotr Zieliński,99.4,38.0,From Throw In,Open Play,Right Foot,Normal,Blocked,0.07402389,0
+3938641,Group Stage,Group,1,29,Poland,Jan Bednarek,108.9,40.0,From Corner,Open Play,Right Foot,Normal,Blocked,0.20368662,0
+3938641,Group Stage,Group,1,29,Poland,Krzysztof Piątek,113.8,41.6,From Corner,Open Play,Right Foot,Normal,Goal,0.4451365,1
+3938641,Group Stage,Group,1,38,Austria,Marcel Sabitzer,106.9,32.0,Regular Play,Open Play,Right Foot,Normal,Blocked,0.13583574,0
+3938641,Group Stage,Group,1,41,Austria,Marcel Sabitzer,90.9,36.1,Regular Play,Open Play,Right Foot,Normal,Off T,0.020456407,0
+3938641,Group Stage,Group,1,45,Poland,Piotr Zieliński,91.6,47.5,From Free Kick,Free Kick,Right Foot,Normal,Saved,0.04249511,0
+3938641,Group Stage,Group,1,46,Poland,Jakub Piotrowski,110.1,38.8,From Corner,Open Play,Head,Normal,Blocked,0.04781311,0
+3938641,Group Stage,Group,2,48,Austria,Stefan Posch,94.0,47.8,From Throw In,Open Play,Right Foot,Normal,Blocked,0.027307073,0
+3938641,Group Stage,Group,2,50,Austria,Stefan Posch,111.5,37.6,From Corner,Open Play,Head,Normal,Saved,0.062189415,0
+3938641,Group Stage,Group,2,51,Poland,Krzysztof Piątek,95.3,42.6,From Keeper,Open Play,Right Foot,Normal,Off T,0.04481905,0
+3938641,Group Stage,Group,2,54,Austria,Marcel Sabitzer,103.6,26.7,From Counter,Open Play,Left Foot,Normal,Blocked,0.03803288,0
+3938641,Group Stage,Group,2,56,Poland,Adam Buksa,103.9,42.4,From Free Kick,Open Play,Head,Normal,Blocked,0.01743585,0
+3938641,Group Stage,Group,2,59,Poland,Piotr Zieliński,96.8,24.1,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.04008755,0
+3938641,Group Stage,Group,2,60,Poland,Paweł Dawidowicz,113.0,47.4,From Corner,Open Play,Head,Normal,Off T,0.06839087,0
+3938641,Group Stage,Group,2,65,Austria,Christoph Baumgartner,102.5,36.3,From Throw In,Open Play,Right Foot,Normal,Goal,0.14242558,1
+3938641,Group Stage,Group,2,68,Poland,Karol Świderski,99.6,33.0,From Throw In,Open Play,Left Foot,Normal,Saved,0.07291489,0
+3938641,Group Stage,Group,2,74,Austria,Patrick Wimmer,103.1,44.4,Regular Play,Open Play,Right Foot,Normal,Saved,0.062519945,0
+3938641,Group Stage,Group,2,75,Austria,Nicolas Seiwald,95.9,35.7,From Throw In,Open Play,Right Foot,Half Volley,Saved,0.033934437,0
+3938641,Group Stage,Group,2,77,Austria,Marko Arnautović,108.0,40.0,Other,Penalty,Right Foot,Normal,Goal,0.7835,1
+3938641,Group Stage,Group,2,82,Austria,Stefan Posch,97.6,49.9,Regular Play,Open Play,Left Foot,Normal,Saved,0.040483512,0
+3938641,Group Stage,Group,2,84,Austria,Konrad Laimer,115.2,28.3,Regular Play,Open Play,Left Foot,Normal,Off T,0.16341422,0
+3938641,Group Stage,Group,2,86,Poland,Piotr Zieliński,91.4,48.8,From Corner,Open Play,Left Foot,Normal,Off T,0.014394102,0
+3938641,Group Stage,Group,2,92,Poland,Kamil Grosicki,112.7,32.9,From Throw In,Open Play,Left Foot,Volley,Off T,0.12030749,0
+3938642,Group Stage,Group,1,2,Czech Republic,Adam Hložek,110.7,30.3,From Throw In,Open Play,Left Foot,Half Volley,Saved,0.11786606,0
+3938642,Group Stage,Group,1,2,Czech Republic,Ladislav Krejčí,108.9,32.4,From Throw In,Open Play,Right Foot,Overhead Kick,Blocked,0.03927281,0
+3938642,Group Stage,Group,1,2,Czech Republic,Patrik Schick,112.8,46.4,From Throw In,Open Play,Left Foot,Half Volley,Saved,0.1550353,0
+3938642,Group Stage,Group,1,3,Czech Republic,Patrik Schick,105.6,41.2,From Corner,Open Play,Head,Normal,Saved,0.025926754,0
+3938642,Group Stage,Group,1,7,Czech Republic,Václav Černý,99.6,52.7,Regular Play,Open Play,Right Foot,Normal,Blocked,0.030162912,0
+3938642,Group Stage,Group,1,7,Czech Republic,Patrik Schick,102.2,37.3,Regular Play,Open Play,Left Foot,Normal,Blocked,0.043804016,0
+3938642,Group Stage,Group,1,12,Czech Republic,Lukáš Provod,93.5,44.0,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.029279253,0
+3938642,Group Stage,Group,1,14,Czech Republic,Patrik Schick,112.2,42.3,From Corner,Open Play,Head,Normal,Wayward,0.085338846,0
+3938642,Group Stage,Group,1,22,Czech Republic,Ladislav Krejčí,108.5,42.3,From Throw In,Open Play,Head,Normal,Wayward,0.041940983,0
+3938642,Group Stage,Group,1,22,Czech Republic,Adam Hložek,113.9,35.8,From Throw In,Open Play,Right Foot,Half Volley,Saved,0.29124188,0
+3938642,Group Stage,Group,1,26,Czech Republic,Václav Černý,113.6,43.0,Regular Play,Open Play,Left Foot,Normal,Saved,0.53146774,0
+3938642,Group Stage,Group,1,28,Czech Republic,Adam Hložek,101.1,27.1,From Free Kick,Open Play,Right Foot,Normal,Saved,0.047878973,0
+3938642,Group Stage,Group,1,33,Georgia,Otar Kakabadze,101.1,56.3,Regular Play,Open Play,Left Foot,Normal,Blocked,0.012979693,0
+3938642,Group Stage,Group,1,48,Georgia,Georges Mikautadze,108.1,40.1,Other,Penalty,Right Foot,Normal,Goal,0.7835,1
+3938642,Group Stage,Group,1,49,Czech Republic,Patrik Schick,104.6,39.9,From Kick Off,Open Play,Left Foot,Normal,Saved,0.11700317,0
+3938642,Group Stage,Group,2,50,Czech Republic,Patrik Schick,109.3,41.0,Regular Play,Open Play,Head,Normal,Wayward,0.047342736,0
+3938642,Group Stage,Group,2,56,Czech Republic,Ondřej Lingr,115.5,52.2,Regular Play,Open Play,Right Foot,Normal,Blocked,0.02231607,0
+3938642,Group Stage,Group,2,56,Czech Republic,David Jurásek,99.7,31.4,From Corner,Open Play,Left Foot,Half Volley,Wayward,0.038487274,0
+3938642,Group Stage,Group,2,56,Georgia,Anzor Mekvabishvili,102.9,34.8,From Counter,Open Play,Right Foot,Normal,Off T,0.05346131,0
+3938642,Group Stage,Group,2,58,Czech Republic,Ondřej Lingr,115.1,44.1,From Corner,Open Play,Head,Normal,Post,0.16812286,0
+3938642,Group Stage,Group,2,58,Czech Republic,Patrik Schick,117.7,36.5,From Corner,Open Play,Other,Normal,Goal,0.719015,1
+3938642,Group Stage,Group,2,61,Czech Republic,Ladislav Krejčí,111.4,44.7,From Corner,Open Play,Head,Normal,Off T,0.059734687,0
+3938642,Group Stage,Group,2,65,Czech Republic,Matěj Jurásek,95.4,44.6,Regular Play,Open Play,Left Foot,Normal,Saved,0.03587616,0
+3938642,Group Stage,Group,2,70,Georgia,Khvicha Kvaratskhelia,91.7,36.6,From Throw In,Open Play,Right Foot,Normal,Off T,0.023518495,0
+3938642,Group Stage,Group,2,71,Czech Republic,Ladislav Krejčí,82.5,28.6,From Goal Kick,Open Play,Left Foot,Normal,Blocked,0.005695847,0
+3938642,Group Stage,Group,2,71,Czech Republic,David Jurásek,91.8,35.6,From Corner,Open Play,Right Foot,Normal,Off T,0.02393963,0
+3938642,Group Stage,Group,2,76,Czech Republic,Mojmír Chytil,112.8,32.5,From Goal Kick,Open Play,Head,Normal,Off T,0.066270776,0
+3938642,Group Stage,Group,2,77,Czech Republic,Ondřej Lingr,100.9,45.2,From Counter,Open Play,Right Foot,Normal,Saved,0.06684302,0
+3938642,Group Stage,Group,2,78,Czech Republic,Matěj Jurásek,92.7,59.5,From Throw In,Open Play,Left Foot,Normal,Off T,0.0065820687,0
+3938642,Group Stage,Group,2,93,Czech Republic,Matěj Jurásek,101.0,23.0,Regular Play,Open Play,Right Foot,Normal,Saved,0.029686315,0
+3938642,Group Stage,Group,2,94,Czech Republic,Tomáš Holeš,88.9,41.4,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.01932125,0
+3938642,Group Stage,Group,2,94,Georgia,Saba Lobzhanidze,108.1,49.2,From Counter,Open Play,Right Foot,Normal,Off T,0.30646315,0
+3938639,Group Stage,Group,1,5,Turkey,Kaan Ayhan,113.7,37.4,From Corner,Open Play,Head,Normal,Off T,0.109281614,0
+3938639,Group Stage,Group,1,6,Turkey,Hakan Çalhanoğlu,99.0,59.3,Regular Play,Open Play,Right Foot,Normal,Blocked,0.0104925465,0
+3938639,Group Stage,Group,1,9,Turkey,Abdülkerim Bardakcı,113.4,36.5,From Corner,Open Play,Head,Normal,Off T,0.11773408,0
+3938639,Group Stage,Group,1,9,Turkey,Kaan Ayhan,98.2,32.6,Regular Play,Open Play,Right Foot,Normal,Post,0.047329877,0
+3938639,Group Stage,Group,1,10,Georgia,Anzor Mekvabishvili,92.7,40.9,From Throw In,Open Play,Right Foot,Normal,Saved,0.027525524,0
+3938639,Group Stage,Group,1,11,Georgia,Georges Mikautadze,101.3,25.7,From Corner,Open Play,Right Foot,Normal,Off T,0.030906457,0
+3938639,Group Stage,Group,1,13,Turkey,Kenan Yildiz,111.6,20.7,From Throw In,Open Play,Left Foot,Normal,Saved,0.010085153,0
+3938639,Group Stage,Group,1,20,Turkey,Hakan Çalhanoğlu,103.3,31.0,Regular Play,Open Play,Right Foot,Half Volley,Off T,0.04039659,0
+3938639,Group Stage,Group,1,22,Turkey,Orkun Kökçü,92.6,29.1,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.021431247,0
+3938639,Group Stage,Group,1,24,Turkey,Mert Müldür,102.6,48.7,Regular Play,Open Play,Right Foot,Volley,Goal,0.04871227,1
+3938639,Group Stage,Group,1,26,Turkey,Orkun Kökçü,111.6,45.6,Regular Play,Open Play,Right Foot,Normal,Wayward,0.32288,0
+3938639,Group Stage,Group,1,29,Georgia,Heorhii Tsitaishvili,110.0,20.4,From Free Kick,Open Play,Left Foot,Normal,Saved,0.008763675,0
+3938639,Group Stage,Group,1,31,Georgia,Georges Mikautadze,111.2,49.7,From Throw In,Open Play,Right Foot,Normal,Goal,0.19899806,1
+3938639,Group Stage,Group,1,34,Georgia,Georges Mikautadze,107.1,41.9,From Free Kick,Open Play,Right Foot,Volley,Off T,0.15692246,0
+3938639,Group Stage,Group,1,36,Georgia,Giorgi Kochorashvili,98.4,37.4,Regular Play,Open Play,Right Foot,Normal,Blocked,0.04459064,0
+3938639,Group Stage,Group,1,39,Turkey,Kaan Ayhan,107.1,34.6,From Free Kick,Open Play,Left Foot,Half Volley,Blocked,0.07663289,0
+3938639,Group Stage,Group,1,40,Turkey,Ferdi Erenay Kadıoğlu,73.2,39.2,Regular Play,Open Play,Right Foot,Normal,Off T,0.004520179,0
+3938639,Group Stage,Group,2,45,Turkey,Mert Müldür,111.7,46.2,From Kick Off,Open Play,Left Foot,Normal,Saved,0.39194897,0
+3938639,Group Stage,Group,2,47,Turkey,Barış Alper Yılmaz,107.9,49.7,Regular Play,Open Play,Left Foot,Normal,Blocked,0.08905159,0
+3938639,Group Stage,Group,2,48,Georgia,Heorhii Tsitaishvili,112.5,22.7,From Free Kick,Open Play,Left Foot,Normal,Saved,0.010639418,0
+3938639,Group Stage,Group,2,51,Georgia,Georges Mikautadze,111.1,36.6,Regular Play,Open Play,Right Foot,Half Volley,Blocked,0.071241885,0
+3938639,Group Stage,Group,2,56,Turkey,Hakan Çalhanoğlu,93.2,31.5,From Free Kick,Free Kick,Right Foot,Normal,Saved,0.048409604,0
+3938639,Group Stage,Group,2,59,Turkey,Kenan Yildiz,101.2,24.7,Regular Play,Open Play,Right Foot,Normal,Blocked,0.012807231,0
+3938639,Group Stage,Group,2,59,Turkey,Mert Müldür,96.6,51.5,Regular Play,Open Play,Right Foot,Normal,Blocked,0.026884427,0
+3938639,Group Stage,Group,2,60,Turkey,Hakan Çalhanoğlu,95.8,46.1,Regular Play,Open Play,Right Foot,Normal,Off T,0.02077125,0
+3938639,Group Stage,Group,2,61,Georgia,Khvicha Kvaratskhelia,109.4,30.4,From Keeper,Open Play,Right Foot,Normal,Off T,0.12805878,0
+3938639,Group Stage,Group,2,64,Turkey,Arda Güler,95.5,53.4,Regular Play,Open Play,Left Foot,Normal,Goal,0.018738218,1
+3938639,Group Stage,Group,2,68,Turkey,Orkun Kökçü,108.9,36.5,Regular Play,Open Play,Left Foot,Normal,Wayward,0.35099584,0
+3938639,Group Stage,Group,2,69,Georgia,Giorgi Kochorashvili,107.6,41.5,From Free Kick,Open Play,Right Foot,Normal,Post,0.3773847,0
+3938639,Group Stage,Group,2,71,Turkey,Orkun Kökçü,52.0,38.1,Regular Play,Open Play,Right Foot,Lob,Wayward,0.0030440427,0
+3938639,Group Stage,Group,2,74,Georgia,Luka Lochoshvili,111.2,32.3,From Throw In,Open Play,Head,Normal,Wayward,0.050998244,0
+3938639,Group Stage,Group,2,86,Turkey,Yusuf Yazıcı,111.8,37.6,Regular Play,Open Play,Head,Normal,Saved,0.15887032,0
+3938639,Group Stage,Group,2,92,Georgia,Budu Zivzivadze,114.8,32.5,Regular Play,Open Play,Left Foot,Volley,Blocked,0.057229597,0
+3938639,Group Stage,Group,2,92,Georgia,Giorgi Kochorashvili,111.4,37.4,Regular Play,Open Play,Left Foot,Half Volley,Off T,0.3389554,0
+3938639,Group Stage,Group,2,95,Georgia,Zuriko Davitashvili,108.9,45.6,From Free Kick,Open Play,Right Foot,Half Volley,Blocked,0.07635267,0
+3938639,Group Stage,Group,2,96,Turkey,Muhammed Kerem Aktürkoğlu,96.1,52.9,From Corner,Open Play,Right Foot,Normal,Goal,0.4724009,1
+3938638,Group Stage,Group,1,6,Ukraine,Viktor Tsygankov,97.1,35.4,Regular Play,Open Play,Left Foot,Normal,Blocked,0.046381094,0
+3938638,Group Stage,Group,1,7,Romania,Florinel Teodor Coman,89.9,33.0,Regular Play,Open Play,Right Foot,Normal,Saved,0.024980098,0
+3938638,Group Stage,Group,1,11,Ukraine,Georgiy Sudakov,99.8,30.0,Regular Play,Open Play,Right Foot,Normal,Blocked,0.028104939,0
+3938638,Group Stage,Group,1,21,Ukraine,Artem Dovbyk,93.3,39.3,From Corner,Open Play,Left Foot,Normal,Off T,0.041105933,0
+3938638,Group Stage,Group,1,28,Romania,Nicolae Claudiu Stanciu,96.6,45.0,Regular Play,Open Play,Right Foot,Normal,Goal,0.046266142,1
+3938638,Group Stage,Group,1,37,Ukraine,Viktor Tsygankov,102.6,42.1,From Goal Kick,Open Play,Left Foot,Normal,Blocked,0.06380467,0
+3938638,Group Stage,Group,1,37,Romania,Dennis Man,101.2,58.1,Regular Play,Open Play,Left Foot,Normal,Blocked,0.021797933,0
+3938638,Group Stage,Group,1,38,Romania,Nicolae Claudiu Stanciu,120.1,0.8,From Corner,Corner,Right Foot,Normal,Post,0.00018,0
+3938638,Group Stage,Group,2,45,Romania,Florinel Teodor Coman,104.0,26.5,Regular Play,Open Play,Right Foot,Normal,Off T,0.03314492,0
+3938638,Group Stage,Group,2,49,Ukraine,Georgiy Sudakov,93.6,22.0,Regular Play,Open Play,Right Foot,Normal,Off T,0.008008759,0
+3938638,Group Stage,Group,2,51,Ukraine,Mykhailo Mudryk,108.4,27.6,From Corner,Open Play,Right Foot,Normal,Blocked,0.031143205,0
+3938638,Group Stage,Group,2,52,Romania,Răzvan Gabriel Marin,93.2,49.7,Regular Play,Open Play,Right Foot,Normal,Goal,0.019967925,1
+3938638,Group Stage,Group,2,55,Romania,Nicolae Claudiu Stanciu,98.3,43.3,Regular Play,Open Play,Right Foot,Normal,Blocked,0.07114553,0
+3938638,Group Stage,Group,2,56,Romania,Andrei Florin Ratiu,110.4,56.7,Regular Play,Open Play,Right Foot,Normal,Saved,0.013371198,0
+3938638,Group Stage,Group,2,56,Romania,Denis Mihai Drăguş,116.3,41.2,From Corner,Open Play,Left Foot,Normal,Goal,0.8830415,1
+3938638,Group Stage,Group,2,64,Ukraine,Andriy Yarmolenko,103.5,46.3,From Free Kick,Open Play,Left Foot,Half Volley,Off T,0.05293641,0
+3938638,Group Stage,Group,2,67,Romania,Nicolae Claudiu Stanciu,111.2,5.6,From Free Kick,Free Kick,Right Foot,Normal,Off T,0.007156054,0
+3938638,Group Stage,Group,2,70,Ukraine,Georgiy Sudakov,94.8,24.9,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.038833655,0
+3938638,Group Stage,Group,2,76,Ukraine,Georgiy Sudakov,93.3,40.3,From Free Kick,Open Play,Right Foot,Normal,Saved,0.03194495,0
+3938638,Group Stage,Group,2,77,Ukraine,Roman Yaremchuk,98.6,43.1,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.05042256,0
+3938638,Group Stage,Group,2,83,Ukraine,Mykhailo Mudryk,110.4,27.6,From Counter,Open Play,Left Foot,Normal,Off T,0.11517301,0
+3938638,Group Stage,Group,2,91,Ukraine,Roman Yaremchuk,112.4,55.2,From Throw In,Open Play,Right Foot,Half Volley,Post,0.027714925,0
+3938638,Group Stage,Group,2,93,Ukraine,Mykhailo Mudryk,82.6,30.8,Regular Play,Open Play,Right Foot,Normal,Saved,0.007901854,0
+3938640,Group Stage,Group,1,9,Slovakia,Lukáš Haraslín,108.9,26.0,From Keeper,Open Play,Left Foot,Normal,Saved,0.054630604,0
+3938640,Group Stage,Group,1,10,Slovakia,Ivan Schranz,116.4,47.1,From Keeper,Open Play,Right Foot,Volley,Saved,0.1294898,0
+3938640,Group Stage,Group,1,11,Slovakia,Ondrej Duda,99.9,24.0,From Keeper,Open Play,Right Foot,Normal,Off T,0.02533847,0
+3938640,Group Stage,Group,1,12,Ukraine,Volodymyr Brazhko,92.5,36.0,From Goal Kick,Open Play,Right Foot,Normal,Saved,0.02577948,0
+3938640,Group Stage,Group,1,16,Slovakia,Dávid Hancko,99.7,50.8,From Free Kick,Free Kick,Left Foot,Normal,Saved,0.078277074,0
+3938640,Group Stage,Group,1,16,Slovakia,Ivan Schranz,114.4,45.7,From Throw In,Open Play,Head,Normal,Goal,0.14396761,1
+3938640,Group Stage,Group,1,22,Ukraine,Mykhailo Mudryk,93.2,41.7,From Throw In,Open Play,Right Foot,Normal,Off T,0.03218591,0
+3938640,Group Stage,Group,1,27,Ukraine,Artem Dovbyk,112.5,29.1,Regular Play,Open Play,Left Foot,Normal,Blocked,0.055954177,0
+3938640,Group Stage,Group,1,28,Ukraine,Mykhailo Mudryk,104.4,24.3,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.028492702,0
+3938640,Group Stage,Group,1,28,Ukraine,Andriy Yarmolenko,111.9,45.2,From Corner,Open Play,Left Foot,Volley,Off T,0.3173499,0
+3938640,Group Stage,Group,1,33,Ukraine,Andriy Yarmolenko,109.1,45.7,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.1337551,0
+3938640,Group Stage,Group,1,42,Ukraine,Oleksandr Zinchenko,106.5,65.2,From Free Kick,Free Kick,Left Foot,Normal,Saved,0.0076609575,0
+3938640,Group Stage,Group,1,43,Slovakia,Lukáš Haraslín,100.3,31.4,From Goal Kick,Open Play,Right Foot,Normal,Saved,0.061842117,0
+3938640,Group Stage,Group,1,43,Slovakia,Juraj Kucka,102.8,39.2,From Corner,Open Play,Right Foot,Overhead Kick,Wayward,0.032029018,0
+3938640,Group Stage,Group,2,50,Ukraine,Artem Dovbyk,115.1,43.7,From Free Kick,Open Play,Head,Normal,Wayward,0.319456,0
+3938640,Group Stage,Group,2,53,Ukraine,Mykola Shaparenko,108.8,37.3,Regular Play,Open Play,Left Foot,Normal,Goal,0.23976156,1
+3938640,Group Stage,Group,2,57,Slovakia,Ivan Schranz,97.3,59.2,Other,Open Play,Left Foot,Normal,Blocked,0.008721116,0
+3938640,Group Stage,Group,2,68,Ukraine,Roman Yaremchuk,113.6,32.9,From Corner,Open Play,Head,Normal,Blocked,0.06388939,0
+3938640,Group Stage,Group,2,73,Slovakia,Peter Pekarík,97.8,55.1,Regular Play,Open Play,Left Foot,Normal,Blocked,0.024953041,0
+3938640,Group Stage,Group,2,73,Ukraine,Mykhailo Mudryk,113.7,27.7,From Counter,Open Play,Left Foot,Normal,Saved,0.082766004,0
+3938640,Group Stage,Group,2,76,Ukraine,Georgiy Sudakov,97.8,28.6,From Throw In,Open Play,Left Foot,Normal,Blocked,0.03816442,0
+3938640,Group Stage,Group,2,79,Ukraine,Roman Yaremchuk,114.8,49.2,From Throw In,Open Play,Right Foot,Normal,Goal,0.38643968,1
+3938640,Group Stage,Group,2,80,Slovakia,László Bénes,104.1,45.7,From Throw In,Open Play,Right Foot,Normal,Blocked,0.08046466,0
+3938640,Group Stage,Group,2,81,Slovakia,Juraj Kucka,107.8,43.4,From Throw In,Open Play,Head,Normal,Off T,0.03774482,0
+3938640,Group Stage,Group,2,84,Slovakia,Juraj Kucka,92.1,21.7,From Free Kick,Free Kick,Right Foot,Normal,Off T,0.0087996805,0
+3938640,Group Stage,Group,2,89,Slovakia,Denis Vavro,115.2,29.9,From Corner,Open Play,Head,Normal,Off T,0.041888792,0
+3938640,Group Stage,Group,2,94,Slovakia,Milan Škriniar,85.8,38.5,From Throw In,Open Play,Right Foot,Normal,Blocked,0.01799174,0
+3938637,Group Stage,Group,1,1,Netherlands,Cody Mathès Gakpo,110.1,23.0,From Throw In,Open Play,Right Foot,Normal,Saved,0.010196376,0
+3938637,Group Stage,Group,1,5,Netherlands,Cody Mathès Gakpo,112.3,34.1,Regular Play,Open Play,Head,Normal,Wayward,0.11391678,0
+3938637,Group Stage,Group,1,7,Poland,Bartosz Salamon,54.2,44.2,From Free Kick,Open Play,Right Foot,Lob,Wayward,0.0034011703,0
+3938637,Group Stage,Group,1,8,Netherlands,Tijjani Reijnders,106.1,42.8,From Throw In,Open Play,Right Foot,Normal,Off T,0.114312105,0
+3938637,Group Stage,Group,1,9,Poland,Adam Buksa,107.9,55.5,From Goal Kick,Open Play,Right Foot,Normal,Blocked,0.04367851,0
+3938637,Group Stage,Group,1,13,Netherlands,Xavi Simons,98.4,58.0,From Free Kick,Open Play,Right Foot,Normal,Off T,0.015395193,0
+3938637,Group Stage,Group,1,15,Poland,Adam Buksa,114.6,33.6,From Corner,Open Play,Head,Normal,Goal,0.08721661,1
+3938637,Group Stage,Group,1,19,Netherlands,Virgil van Dijk,107.0,38.9,From Corner,Open Play,Right Foot,Volley,Saved,0.033487294,0
+3938637,Group Stage,Group,1,21,Netherlands,Memphis Depay,104.8,40.8,From Counter,Open Play,Right Foot,Half Volley,Off T,0.11201969,0
+3938637,Group Stage,Group,1,22,Netherlands,Memphis Depay,112.1,53.4,Regular Play,Open Play,Right Foot,Normal,Wayward,0.08160148,0
+3938637,Group Stage,Group,1,26,Netherlands,Denzel Dumfries,110.1,43.1,Regular Play,Open Play,Head,Normal,Wayward,0.110036224,0
+3938637,Group Stage,Group,1,26,Netherlands,Tijjani Reijnders,118.5,33.7,Regular Play,Open Play,Head,Normal,Blocked,0.075011835,0
+3938637,Group Stage,Group,1,27,Netherlands,Cody Mathès Gakpo,101.1,19.6,From Corner,Open Play,Right Foot,Normal,Off T,0.010005396,0
+3938637,Group Stage,Group,1,28,Netherlands,Cody Mathès Gakpo,97.7,34.5,Regular Play,Open Play,Right Foot,Normal,Goal,0.048307355,1
+3938637,Group Stage,Group,1,31,Poland,Jakub Piotr Kiwior,109.5,23.2,From Free Kick,Open Play,Left Foot,Half Volley,Saved,0.018577162,0
+3938637,Group Stage,Group,1,41,Netherlands,Cody Mathès Gakpo,112.6,34.0,From Free Kick,Open Play,Right Foot,Normal,Off T,0.107844956,0
+3938637,Group Stage,Group,1,44,Netherlands,Tijjani Reijnders,92.3,29.7,From Throw In,Open Play,Right Foot,Normal,Off T,0.01554486,0
+3938637,Group Stage,Group,1,45,Netherlands,Memphis Depay,108.0,50.5,Regular Play,Open Play,Right Foot,Half Volley,Off T,0.15418267,0
+3938637,Group Stage,Group,2,47,Netherlands,Xavi Simons,95.3,49.4,From Throw In,Open Play,Right Foot,Normal,Blocked,0.021836616,0
+3938637,Group Stage,Group,2,47,Netherlands,Tijjani Reijnders,98.4,53.0,From Throw In,Open Play,Right Foot,Normal,Blocked,0.031454585,0
+3938637,Group Stage,Group,2,48,Netherlands,Memphis Depay,83.3,34.1,From Throw In,Open Play,Right Foot,Normal,Off T,0.01068202,0
+3938637,Group Stage,Group,2,53,Netherlands,Xavi Simons,106.5,50.7,From Counter,Open Play,Right Foot,Normal,Off T,0.04667762,0
+3938637,Group Stage,Group,2,57,Poland,Jakub Piotr Kiwior,108.2,51.3,From Free Kick,Open Play,Left Foot,Normal,Saved,0.060536034,0
+3938637,Group Stage,Group,2,58,Poland,Piotr Zieliński,95.9,46.5,From Free Kick,Open Play,Left Foot,Normal,Saved,0.036215097,0
+3938637,Group Stage,Group,2,62,Poland,Jakub Moder,108.9,32.4,Regular Play,Open Play,Right Foot,Normal,Wayward,0.17306519,0
+3938637,Group Stage,Group,2,64,Netherlands,Denzel Dumfries,110.0,56.3,From Free Kick,Open Play,Right Foot,Normal,Off T,0.03682928,0
+3938637,Group Stage,Group,2,72,Netherlands,Stefan de Vrij,110.9,41.9,From Corner,Open Play,Head,Normal,Off T,0.06877075,0
+3938637,Group Stage,Group,2,79,Poland,Jakub Moder,115.5,39.4,From Corner,Open Play,Head,Normal,Wayward,0.2948724,0
+3938637,Group Stage,Group,2,82,Netherlands,Wout Weghorst,110.6,36.7,From Free Kick,Open Play,Left Foot,Half Volley,Goal,0.09464203,1
+3938637,Group Stage,Group,2,88,Poland,Karol Świderski,112.0,36.4,Regular Play,Open Play,Left Foot,Normal,Saved,0.13144952,0
+3938637,Group Stage,Group,2,88,Poland,Jakub Piotrowski,119.0,32.0,Regular Play,Open Play,Left Foot,Normal,Off T,0.021284437,0
+3938637,Group Stage,Group,2,91,Poland,Jakub Moder,88.9,45.8,Regular Play,Open Play,Left Foot,Normal,Saved,0.020169877,0
+3938637,Group Stage,Group,2,94,Poland,Nicola Zalewski,90.3,29.2,From Throw In,Open Play,Right Foot,Normal,Saved,0.018691555,0
+3938644,Group Stage,Group,1,1,Georgia,Khvicha Kvaratskhelia,111.4,29.2,From Counter,Open Play,Left Foot,Normal,Goal,0.13665316,1
+3938644,Group Stage,Group,1,11,Georgia,Giorgi Chakvetadze,103.7,19.9,Regular Play,Open Play,Right Foot,Normal,Blocked,0.008420149,0
+3938644,Group Stage,Group,1,16,Portugal,Cristiano Ronaldo dos Santos Aveiro,87.1,41.7,From Free Kick,Free Kick,Right Foot,Normal,Saved,0.022706533,0
+3938644,Group Stage,Group,1,16,Portugal,Gonçalo Bernardo Inácio,109.9,37.3,From Throw In,Open Play,Head,Normal,Blocked,0.049144432,0
+3938644,Group Stage,Group,1,17,Portugal,José Diogo Dalot Teixeira,106.2,46.7,From Throw In,Open Play,Head,Normal,Off T,0.026044907,0
+3938644,Group Stage,Group,1,20,Portugal,António João Pereira Albuquerque Tavares Silva,118.7,34.9,From Free Kick,Open Play,Head,Normal,Off T,0.18730545,0
+3938644,Group Stage,Group,1,22,Portugal,João Maria Lobo Alves Palhinha Gonçalves,92.0,26.5,Regular Play,Open Play,Right Foot,Normal,Saved,0.019303527,0
+3938644,Group Stage,Group,1,23,Portugal,João Neves,100.5,38.1,Regular Play,Open Play,Right Foot,Volley,Blocked,0.044234637,0
+3938644,Group Stage,Group,1,27,Portugal,Francisco Fernandes Conceição,109.5,51.5,From Corner,Open Play,Left Foot,Half Volley,Off T,0.052520916,0
+3938644,Group Stage,Group,1,29,Portugal,João Félix Sequeira,97.4,50.7,Regular Play,Open Play,Left Foot,Normal,Off T,0.03601527,0
+3938644,Group Stage,Group,1,32,Georgia,Khvicha Kvaratskhelia,111.1,57.2,From Free Kick,Open Play,Right Foot,Normal,Off T,0.013807702,0
+3938644,Group Stage,Group,1,34,Portugal,Cristiano Ronaldo dos Santos Aveiro,112.6,28.6,From Goal Kick,Open Play,Left Foot,Half Volley,Blocked,0.058714412,0
+3938644,Group Stage,Group,1,42,Portugal,João Maria Lobo Alves Palhinha Gonçalves,95.6,42.0,From Free Kick,Open Play,Right Foot,Normal,Off T,0.035719465,0
+3938644,Group Stage,Group,1,45,Portugal,João Félix Sequeira,96.9,45.9,From Free Kick,Open Play,Left Foot,Normal,Saved,0.04260302,0
+3938644,Group Stage,Group,2,45,Portugal,Francisco Fernandes Conceição,105.2,50.7,Regular Play,Open Play,Left Foot,Normal,Blocked,0.04607975,0
+3938644,Group Stage,Group,2,46,Portugal,Cristiano Ronaldo dos Santos Aveiro,113.7,42.7,From Corner,Open Play,Left Foot,Normal,Blocked,0.18968906,0
+3938644,Group Stage,Group,2,46,Portugal,Danilo Luís Hélio Pereira,116.6,36.2,From Corner,Open Play,Left Foot,Half Volley,Off T,0.22954655,0
+3938644,Group Stage,Group,2,49,Georgia,Khvicha Kvaratskhelia,106.4,42.1,From Free Kick,Open Play,Right Foot,Normal,Saved,0.24445653,0
+3938644,Group Stage,Group,2,56,Georgia,Georges Mikautadze,108.1,40.1,Other,Penalty,Right Foot,Normal,Goal,0.7835,1
+3938644,Group Stage,Group,2,65,Portugal,Francisco Fernandes Conceição,102.3,45.9,From Free Kick,Open Play,Left Foot,Half Volley,Off T,0.03953764,0
+3938644,Group Stage,Group,2,71,Georgia,Giorgi Chakvetadze,103.4,53.3,Regular Play,Open Play,Right Foot,Normal,Off T,0.06953994,0
+3938644,Group Stage,Group,2,80,Portugal,Nélson Cabral Semedo,92.9,41.1,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.020204514,0
+3938644,Group Stage,Group,2,81,Portugal,Matheus Luiz Nunes,112.4,39.4,From Throw In,Open Play,Head,Normal,Wayward,0.19409223,0
+3938644,Group Stage,Group,2,84,Georgia,Zuriko Davitashvili,113.5,27.4,From Throw In,Open Play,Left Foot,Normal,Off T,0.08911559,0
+3938644,Group Stage,Group,2,90,Portugal,Nélson Cabral Semedo,115.8,45.8,Regular Play,Open Play,Right Foot,Volley,Saved,0.21424782,0
+3938644,Group Stage,Group,2,91,Portugal,João Félix Sequeira,100.1,51.9,From Throw In,Open Play,Left Foot,Normal,Blocked,0.01927459,0
+3938644,Group Stage,Group,2,92,Portugal,Diogo José Teixeira da Silva,113.5,37.5,From Throw In,Open Play,Left Foot,Normal,Off T,0.70389277,0
+3938644,Group Stage,Group,2,93,Portugal,José Diogo Dalot Teixeira,93.5,52.2,Regular Play,Open Play,Right Foot,Normal,Saved,0.023084719,0
+3938644,Group Stage,Group,2,93,Portugal,Gonçalo Matias Ramos,116.2,47.1,From Corner,Open Play,Left Foot,Half Volley,Blocked,0.102168575,0
+3941019,Round of 16,Knockout,1,1,France,Adrien Rabiot,105.3,39.5,From Kick Off,Open Play,Left Foot,Volley,Off T,0.049315576,0
+3941019,Round of 16,Knockout,1,9,France,Antoine Griezmann,95.5,36.4,From Throw In,Open Play,Left Foot,Normal,Saved,0.026957866,0
+3941019,Round of 16,Knockout,1,13,France,Kylian Mbappé Lottin,106.8,26.1,From Corner,Open Play,Right Foot,Normal,Off T,0.06710457,0
+3941019,Round of 16,Knockout,1,17,France,Marcus Thuram,113.0,50.1,From Corner,Open Play,Head,Normal,Off T,0.02893819,0
+3941019,Round of 16,Knockout,1,19,France,Adrien Rabiot,87.2,35.1,Regular Play,Open Play,Left Foot,Normal,Off T,0.021996574,0
+3941019,Round of 16,Knockout,1,26,Belgium,Yannick Ferreira Carrasco,106.5,44.0,From Free Kick,Open Play,Left Foot,Half Volley,Blocked,0.105909355,0
+3941019,Round of 16,Knockout,1,33,France,Marcus Thuram,110.6,41.9,From Free Kick,Open Play,Head,Normal,Off T,0.094443604,0
+3941019,Round of 16,Knockout,1,38,France,Aurélien Djani Tchouaméni,89.2,47.9,From Throw In,Open Play,Right Foot,Normal,Off T,0.022445312,0
+3941019,Round of 16,Knockout,1,40,France,Marcus Thuram,114.2,32.2,Regular Play,Open Play,Right Foot,Half Volley,Wayward,0.16247946,0
+3941019,Round of 16,Knockout,1,45,France,Aurélien Djani Tchouaméni,103.3,32.5,From Corner,Open Play,Right Foot,Normal,Off T,0.055180438,0
+3941019,Round of 16,Knockout,2,48,France,Aurélien Djani Tchouaméni,93.9,33.9,Regular Play,Open Play,Right Foot,Normal,Saved,0.027458923,0
+3941019,Round of 16,Knockout,2,49,France,Kylian Mbappé Lottin,111.5,24.5,From Corner,Open Play,Right Foot,Normal,Blocked,0.023882177,0
+3941019,Round of 16,Knockout,2,49,France,Marcus Thuram,113.4,37.7,From Free Kick,Open Play,Head,Normal,Off T,0.14512838,0
+3941019,Round of 16,Knockout,2,53,France,Kylian Mbappé Lottin,102.3,26.3,Regular Play,Open Play,Right Foot,Normal,Off T,0.037212588,0
+3941019,Round of 16,Knockout,2,55,France,Kylian Mbappé Lottin,107.9,46.3,Regular Play,Open Play,Right Foot,Normal,Wayward,0.18814844,0
+3941019,Round of 16,Knockout,2,60,Belgium,Yannick Ferreira Carrasco,111.0,51.5,From Counter,Open Play,Right Foot,Normal,Blocked,0.13074823,0
+3941019,Round of 16,Knockout,2,64,France,Antoine Griezmann,97.3,43.1,From Free Kick,Open Play,Right Foot,Half Volley,Off T,0.05479053,0
+3941019,Round of 16,Knockout,2,68,France,Aurélien Djani Tchouaméni,94.6,47.3,From Throw In,Open Play,Right Foot,Normal,Off T,0.030925188,0
+3941019,Round of 16,Knockout,2,70,Belgium,Romelu Lukaku Menama,109.8,25.7,Regular Play,Open Play,Left Foot,Normal,Saved,0.0381186,0
+3941019,Round of 16,Knockout,2,73,France,William Saliba,106.1,53.7,From Corner,Open Play,Left Foot,Normal,Off T,0.06782964,0
+3941019,Round of 16,Knockout,2,77,France,Kylian Mbappé Lottin,103.1,48.2,From Throw In,Open Play,Right Foot,Normal,Off T,0.09472088,0
+3941019,Round of 16,Knockout,2,82,Belgium,Kevin De Bruyne,100.8,31.1,From Free Kick,Open Play,Right Foot,Normal,Saved,0.082713604,0
+3941019,Round of 16,Knockout,2,84,France,Randal Kolo Muani,108.7,52.4,Regular Play,Open Play,Right Foot,Normal,Wayward,0.06305356,0
+3941019,Round of 16,Knockout,2,89,Belgium,Arthur Theate,88.7,26.5,From Free Kick,Open Play,Left Foot,Half Volley,Wayward,0.005724137,0
+3942227,Quarter-finals,Knockout,1,9,Switzerland,Breel-Donald Embolo,115.2,59.1,From Throw In,Open Play,Right Foot,Normal,Off T,0.008929583,0
+3942227,Quarter-finals,Knockout,1,13,England,Declan Rice,97.1,38.6,From Goal Kick,Open Play,Right Foot,Normal,Blocked,0.03981024,0
+3942227,Quarter-finals,Knockout,1,15,England,Kobbie Mainoo,97.0,40.0,Regular Play,Open Play,Right Foot,Normal,Blocked,0.041179437,0
+3942227,Quarter-finals,Knockout,1,21,England,Harry Kane,107.6,34.7,From Corner,Open Play,Head,Normal,Wayward,0.024830516,0
+3942227,Quarter-finals,Knockout,1,24,Switzerland,Breel-Donald Embolo,103.5,35.4,From Counter,Open Play,Left Foot,Normal,Blocked,0.050617944,0
+3942227,Quarter-finals,Knockout,1,42,England,Bukayo Saka,94.4,53.3,Regular Play,Open Play,Left Foot,Normal,Blocked,0.022693586,0
+3942227,Quarter-finals,Knockout,1,44,England,Kobbie Mainoo,113.2,49.6,From Throw In,Open Play,Right Foot,Normal,Blocked,0.105490096,0
+3942227,Quarter-finals,Knockout,2,46,England,Bukayo Saka,111.9,52.7,Regular Play,Open Play,Left Foot,Normal,Blocked,0.043717798,0
+3942227,Quarter-finals,Knockout,2,50,Switzerland,Breel-Donald Embolo,112.9,30.4,From Free Kick,Open Play,Right Foot,Normal,Saved,0.052396607,0
+3942227,Quarter-finals,Knockout,2,56,Switzerland,Breel-Donald Embolo,113.4,43.5,Regular Play,Open Play,Head,Normal,Blocked,0.113653235,0
+3942227,Quarter-finals,Knockout,2,65,Switzerland,Michel Aebischer,103.5,36.6,From Goal Kick,Open Play,Right Foot,Volley,Off T,0.054864526,0
+3942227,Quarter-finals,Knockout,2,74,Switzerland,Breel-Donald Embolo,116.9,38.5,From Free Kick,Open Play,Right Foot,Volley,Goal,0.673555,1
+3942227,Quarter-finals,Knockout,2,79,England,Bukayo Saka,100.3,56.6,From Throw In,Open Play,Left Foot,Normal,Goal,0.027096223,1
+3942227,Quarter-finals,Knockout,2,82,England,Harry Kane,107.6,40.4,From Throw In,Open Play,Right Foot,Half Volley,Blocked,0.043730237,0
+3942227,Quarter-finals,Knockout,2,87,England,Eberechi Eze,107.6,21.5,From Throw In,Open Play,Right Foot,Normal,Off T,0.012332749,0
+3942227,Quarter-finals,Knockout,2,89,Switzerland,Dan Ndoye,102.2,22.4,From Counter,Open Play,Right Foot,Normal,Off T,0.02836855,0
+3942227,Quarter-finals,Knockout,2,92,Switzerland,Steven Zuber,110.9,28.0,From Throw In,Open Play,Right Foot,Half Volley,Off T,0.049106847,0
+3942227,Quarter-finals,Knockout,3,94,England,Declan Rice,89.6,32.5,Regular Play,Open Play,Right Foot,Normal,Saved,0.017482303,0
+3942227,Quarter-finals,Knockout,3,100,England,Phil Foden,90.5,44.9,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.02448303,0
+3942227,Quarter-finals,Knockout,3,101,England,Jude Bellingham,103.5,46.6,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.06517577,0
+3942227,Quarter-finals,Knockout,3,101,England,Jude Bellingham,103.8,44.8,From Free Kick,Open Play,Left Foot,Normal,Saved,0.06901925,0
+3942227,Quarter-finals,Knockout,4,112,Switzerland,Fabian Lukas Schär,106.2,58.7,Regular Play,Open Play,Right Foot,Half Volley,Off T,0.012323262,0
+3942227,Quarter-finals,Knockout,4,116,Switzerland,Xherdan Shaqiri,119.3,79.1,From Corner,Corner,Left Foot,Normal,Post,0.00018,0
+3942227,Quarter-finals,Knockout,4,118,Switzerland,Mohamed Zeki Amdouni,101.7,23.7,From Free Kick,Open Play,Left Foot,Normal,Saved,0.039720625,0
+3942227,Quarter-finals,Knockout,4,118,Switzerland,Silvan Widmer,111.7,46.0,From Free Kick,Open Play,Right Foot,Volley,Off T,0.11769032,0
+3930174,Group Stage,Group,1,1,Portugal,Cristiano Ronaldo dos Santos Aveiro,104.7,54.5,From Goal Kick,Open Play,Right Foot,Volley,Saved,0.030822832,0
+3930174,Group Stage,Group,1,3,Portugal,Bruno Miguel Borges Fernandes,92.6,41.8,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.041098516,0
+3930174,Group Stage,Group,1,4,Turkey,Muhammed Kerem Aktürkoğlu,107.8,44.4,From Throw In,Open Play,Right Foot,Volley,Off T,0.048342027,0
+3930174,Group Stage,Group,1,5,Turkey,Muhammed Kerem Aktürkoğlu,116.2,36.6,Regular Play,Open Play,Right Foot,Half Volley,Wayward,0.45019928,0
+3930174,Group Stage,Group,1,7,Portugal,Cristiano Ronaldo dos Santos Aveiro,113.1,34.1,Regular Play,Open Play,Head,Normal,Off T,0.06344055,0
+3930174,Group Stage,Group,1,14,Portugal,Rafael Alexandre Conceição Leão,108.6,34.2,From Keeper,Open Play,Head,Normal,Wayward,0.04168335,0
+3930174,Group Stage,Group,1,20,Portugal,Bernardo Mota Veiga de Carvalho e Silva,108.8,44.0,Regular Play,Open Play,Left Foot,Normal,Goal,0.3171335,1
+3930174,Group Stage,Group,1,23,Portugal,Bruno Miguel Borges Fernandes,103.2,29.7,From Throw In,Open Play,Right Foot,Volley,Off T,0.0370126,0
+3930174,Group Stage,Group,1,30,Turkey,Muhammed Kerem Aktürkoğlu,110.9,27.4,Regular Play,Open Play,Right Foot,Normal,Saved,0.09970065,0
+3930174,Group Stage,Group,1,31,Turkey,Orkun Kökçü,108.6,51.3,From Corner,Open Play,Right Foot,Normal,Blocked,0.06214549,0
+3930174,Group Stage,Group,1,31,Turkey,Hakan Çalhanoğlu,99.0,60.0,From Corner,Open Play,Right Foot,Volley,Blocked,0.008017924,0
+3930174,Group Stage,Group,1,34,Portugal,Bruno Miguel Borges Fernandes,104.7,54.4,Regular Play,Open Play,Right Foot,Normal,Off T,0.07170779,0
+3930174,Group Stage,Group,1,36,Portugal,Cristiano Ronaldo dos Santos Aveiro,101.7,30.6,From Throw In,Open Play,Right Foot,Normal,Off T,0.056781985,0
+3930174,Group Stage,Group,1,40,Turkey,Orkun Kökçü,94.9,32.7,From Counter,Open Play,Right Foot,Normal,Saved,0.039146766,0
+3930174,Group Stage,Group,2,52,Turkey,Yusuf Yazıcı,89.4,55.2,Regular Play,Open Play,Left Foot,Normal,Saved,0.006459761,0
+3930174,Group Stage,Group,2,55,Portugal,Bruno Miguel Borges Fernandes,111.5,36.3,From Free Kick,Open Play,Right Foot,Normal,Goal,0.85188305,1
+3930174,Group Stage,Group,2,59,Turkey,Yusuf Yazıcı,99.9,27.2,Regular Play,Open Play,Left Foot,Normal,Blocked,0.019997858,0
+3930174,Group Stage,Group,2,62,Turkey,Kenan Yildiz,97.1,24.9,Regular Play,Open Play,Right Foot,Normal,Off T,0.025981167,0
+3930174,Group Stage,Group,2,65,Portugal,Cristiano Ronaldo dos Santos Aveiro,113.1,37.7,Regular Play,Open Play,Head,Normal,Wayward,0.19733512,0
+3930174,Group Stage,Group,2,80,Turkey,Arda Güler,91.0,51.3,Regular Play,Open Play,Left Foot,Normal,Blocked,0.014791918,0
+3930174,Group Stage,Group,2,89,Portugal,Bernardo Mota Veiga de Carvalho e Silva,107.0,35.5,Regular Play,Open Play,Left Foot,Normal,Blocked,0.16763084,0
+3930174,Group Stage,Group,2,90,Turkey,Arda Güler,60.9,25.6,From Free Kick,Open Play,Left Foot,Lob,Wayward,0.004203976,0
+3930174,Group Stage,Group,2,94,Portugal,Rúben Diogo Da Silva Neves,93.8,50.2,Regular Play,Open Play,Right Foot,Normal,Off T,0.024696983,0
+3930162,Group Stage,Group,1,10,Denmark,Andreas Christensen,105.6,39.0,From Free Kick,Open Play,Head,Normal,Off T,0.023670547,0
+3930162,Group Stage,Group,1,14,Denmark,Victor Bernth Kristansen,101.6,37.8,From Throw In,Open Play,Right Foot,Volley,Blocked,0.05016356,0
+3930162,Group Stage,Group,1,15,Slovenia,Benjamin Šeško,89.6,43.4,Regular Play,Open Play,Right Foot,Normal,Off T,0.022961853,0
+3930162,Group Stage,Group,1,16,Denmark,Christian Dannemann Eriksen,109.7,46.4,From Throw In,Open Play,Right Foot,Half Volley,Goal,0.2766666,1
+3930162,Group Stage,Group,1,20,Slovenia,Erik Janža,94.8,34.0,From Corner,Open Play,Left Foot,Volley,Blocked,0.02282429,0
+3930162,Group Stage,Group,1,20,Slovenia,Erik Janža,92.1,32.2,From Corner,Open Play,Left Foot,Half Volley,Wayward,0.02002185,0
+3930162,Group Stage,Group,1,28,Denmark,Jannik Vestergaard,113.5,42.3,From Corner,Open Play,Head,Normal,Off T,0.10208895,0
+3930162,Group Stage,Group,1,34,Denmark,Joachim Andersen,111.2,42.9,From Corner,Open Play,Head,Normal,Wayward,0.07210865,0
+3930162,Group Stage,Group,1,39,Denmark,Christian Dannemann Eriksen,110.8,54.5,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.033157267,0
+3930162,Group Stage,Group,1,41,Denmark,Christian Dannemann Eriksen,89.0,35.6,Regular Play,Open Play,Right Foot,Normal,Blocked,0.03012717,0
+3930162,Group Stage,Group,1,42,Denmark,Christian Dannemann Eriksen,105.1,30.6,From Counter,Open Play,Left Foot,Normal,Off T,0.10017875,0
+3930162,Group Stage,Group,2,54,Denmark,Andreas Christensen,106.4,37.5,From Free Kick,Open Play,Head,Normal,Blocked,0.028868087,0
+3930162,Group Stage,Group,2,55,Denmark,Pierre-Emile Højbjerg,111.1,43.8,From Free Kick,Open Play,Right Foot,Volley,Blocked,0.06811079,0
+3930162,Group Stage,Group,2,64,Denmark,Rasmus Winther Højlund,116.7,41.6,From Free Kick,Open Play,Right Foot,Normal,Saved,0.44749036,0
+3930162,Group Stage,Group,2,64,Denmark,Alexander Hartmann Bah,100.7,49.3,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.05694469,0
+3930162,Group Stage,Group,2,65,Slovenia,Adam Gnezda Čerin,113.1,39.6,From Free Kick,Open Play,Head,Normal,Off T,0.19572966,0
+3930162,Group Stage,Group,2,67,Denmark,Christian Dannemann Eriksen,114.6,27.9,From Throw In,Open Play,Left Foot,Half Volley,Off T,0.030444594,0
+3930162,Group Stage,Group,2,70,Denmark,Jonas Older Wind,114.5,43.6,From Corner,Open Play,Head,Normal,Off T,0.13023244,0
+3930162,Group Stage,Group,2,73,Slovenia,Andraž Šporar,114.0,39.1,From Free Kick,Open Play,Right Foot,Volley,Off T,0.33457097,0
+3930162,Group Stage,Group,2,75,Slovenia,Benjamin Šeško,94.7,44.0,From Throw In,Open Play,Right Foot,Half Volley,Post,0.032746676,0
+3930162,Group Stage,Group,2,76,Slovenia,Erik Janža,98.1,22.6,From Corner,Open Play,Left Foot,Half Volley,Goal,0.012828235,1
+3930162,Group Stage,Group,2,78,Slovenia,Andraž Šporar,112.5,40.9,Regular Play,Open Play,Left Foot,Half Volley,Blocked,0.18183897,0
+3930162,Group Stage,Group,2,78,Slovenia,Andraž Šporar,111.1,39.6,Regular Play,Open Play,Left Foot,Volley,Off T,0.10890295,0
+3930162,Group Stage,Group,2,80,Denmark,Jannik Vestergaard,112.1,27.8,From Corner,Open Play,Head,Normal,Saved,0.01490126,0
+3930162,Group Stage,Group,2,80,Slovenia,Andraž Šporar,114.6,54.5,Regular Play,Open Play,Right Foot,Normal,Saved,0.026201004,0
+3930162,Group Stage,Group,2,85,Denmark,Morten Hjulmand,95.3,39.1,From Throw In,Open Play,Left Foot,Normal,Saved,0.046085708,0
+3930162,Group Stage,Group,2,90,Slovenia,Žan Karničnik,90.2,57.0,From Throw In,Open Play,Right Foot,Normal,Off T,0.0077642933,0
+3930176,Group Stage,Group,1,2,Germany,Kai Havertz,113.5,44.4,From Corner,Open Play,Head,Normal,Saved,0.08929836,0
+3930176,Group Stage,Group,1,10,Germany,İlkay Gündoğan,96.5,38.1,From Free Kick,Open Play,Right Foot,Half Volley,Blocked,0.037393745,0
+3930176,Group Stage,Group,1,11,Germany,Kai Havertz,108.1,35.2,From Throw In,Open Play,Left Foot,Normal,Blocked,0.087086074,0
+3930176,Group Stage,Group,1,27,Switzerland,Dan Ndoye,113.7,35.0,Regular Play,Open Play,Right Foot,Volley,Goal,0.18121041,1
+3930176,Group Stage,Group,1,30,Switzerland,Dan Ndoye,101.6,26.3,From Throw In,Open Play,Left Foot,Normal,Off T,0.046368696,0
+3930176,Group Stage,Group,1,32,Germany,Robert Andrich,89.8,32.6,Regular Play,Open Play,Right Foot,Normal,Blocked,0.021470767,0
+3930176,Group Stage,Group,1,40,Germany,Antonio Rüdiger,114.5,47.4,From Corner,Open Play,Head,Normal,Off T,0.07583652,0
+3930176,Group Stage,Group,1,41,Germany,Kai Havertz,107.1,49.6,From Counter,Open Play,Left Foot,Half Volley,Off T,0.074331574,0
+3930176,Group Stage,Group,1,42,Germany,Robert Andrich,95.2,40.1,From Free Kick,Open Play,Right Foot,Volley,Off T,0.024752146,0
+3930176,Group Stage,Group,2,49,Germany,Jamal Musiala,101.0,49.4,Regular Play,Open Play,Right Foot,Normal,Saved,0.10492643,0
+3930176,Group Stage,Group,2,49,Germany,İlkay Gündoğan,103.1,41.9,Regular Play,Open Play,Left Foot,Half Volley,Off T,0.13064142,0
+3930176,Group Stage,Group,2,54,Germany,Toni Kroos,95.3,38.1,Regular Play,Open Play,Right Foot,Normal,Off T,0.04210514,0
+3930176,Group Stage,Group,2,62,Germany,David Raum,94.6,26.2,From Corner,Open Play,Left Foot,Normal,Off T,0.024444293,0
+3930176,Group Stage,Group,2,63,Germany,İlkay Gündoğan,110.0,40.4,Regular Play,Open Play,Head,Normal,Blocked,0.06176375,0
+3930176,Group Stage,Group,2,63,Germany,Kai Havertz,110.4,38.4,From Corner,Open Play,Head,Normal,Off T,0.06201411,0
+3930176,Group Stage,Group,2,67,Germany,Kai Havertz,115.1,42.0,From Free Kick,Open Play,Head,Normal,Off T,0.22987874,0
+3930176,Group Stage,Group,2,69,Germany,Joshua Kimmich,114.2,47.9,Regular Play,Open Play,Left Foot,Normal,Blocked,0.09524317,0
+3930176,Group Stage,Group,2,73,Switzerland,Kwadwo Duah,93.6,51.6,Regular Play,Open Play,Right Foot,Normal,Saved,0.024068562,0
+3930176,Group Stage,Group,2,81,Germany,Leroy Sané,104.6,53.2,From Free Kick,Open Play,Left Foot,Half Volley,Off T,0.037312206,0
+3930176,Group Stage,Group,2,84,Germany,Kai Havertz,114.0,42.8,From Corner,Open Play,Head,Normal,Post,0.18030311,0
+3930176,Group Stage,Group,2,87,Switzerland,Granit Xhaka,93.4,33.9,Regular Play,Open Play,Left Foot,Normal,Saved,0.028437931,0
+3930176,Group Stage,Group,2,91,Germany,Niclas Füllkrug,113.6,41.4,From Free Kick,Open Play,Head,Normal,Goal,0.16287667,1
+3930169,Group Stage,Group,1,12,Scotland,Scott McTominay,103.8,32.8,Regular Play,Open Play,Left Foot,Normal,Goal,0.06252074,1
+3930169,Group Stage,Group,1,15,Switzerland,Ricardo Iván Rodríguez Araya,100.6,38.0,From Corner,Open Play,Left Foot,Volley,Off T,0.03573002,0
+3930169,Group Stage,Group,1,25,Switzerland,Xherdan Shaqiri,98.1,32.5,Regular Play,Open Play,Left Foot,Normal,Goal,0.08584379,1
+3930169,Group Stage,Group,1,27,Switzerland,Silvan Widmer,104.0,52.2,From Throw In,Open Play,Right Foot,Normal,Off T,0.04224507,0
+3930169,Group Stage,Group,1,29,Switzerland,Dan Ndoye,110.8,33.1,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.05182667,0
+3930169,Group Stage,Group,1,31,Switzerland,Dan Ndoye,111.7,31.1,Regular Play,Open Play,Right Foot,Normal,Saved,0.22225732,0
+3930169,Group Stage,Group,1,37,Scotland,Jack Hendry,107.7,38.9,From Free Kick,Open Play,Head,Normal,Wayward,0.066154584,0
+3930169,Group Stage,Group,1,40,Scotland,Che Adams,116.8,47.4,From Corner,Open Play,Right Foot,Volley,Saved,0.10378359,0
+3930169,Group Stage,Group,1,41,Switzerland,Granit Xhaka,103.8,25.1,From Keeper,Open Play,Left Foot,Normal,Saved,0.039015256,0
+3930169,Group Stage,Group,2,55,Switzerland,Ruben Vargas,104.0,23.4,From Corner,Open Play,Right Foot,Normal,Saved,0.026921839,0
+3930169,Group Stage,Group,2,57,Switzerland,Dan Ndoye,102.8,37.7,From Counter,Open Play,Right Foot,Normal,Saved,0.293888,0
+3930169,Group Stage,Group,2,63,Switzerland,Ruben Vargas,107.2,25.6,From Throw In,Open Play,Right Foot,Normal,Off T,0.04814583,0
+3930169,Group Stage,Group,2,64,Scotland,Billy Gilmour,89.4,44.5,Regular Play,Open Play,Right Foot,Normal,Blocked,0.025520865,0
+3930169,Group Stage,Group,2,66,Scotland,Grant Campbell Hanley,114.8,36.6,From Free Kick,Open Play,Head,Normal,Post,0.19868778,0
+3930169,Group Stage,Group,2,73,Scotland,Scott McKenna,106.4,38.2,From Free Kick,Open Play,Head,Normal,Off T,0.025902173,0
+3930169,Group Stage,Group,2,75,Scotland,Billy Gilmour,112.3,34.2,From Corner,Open Play,Head,Normal,Blocked,0.062246423,0
+3930169,Group Stage,Group,2,77,Switzerland,Dan Ndoye,108.3,23.4,From Free Kick,Open Play,Right Foot,Normal,Off T,0.034561172,0
+3930169,Group Stage,Group,2,80,Scotland,Scott McTominay,109.4,43.5,Regular Play,Open Play,Head,Normal,Wayward,0.049823087,0
+3930169,Group Stage,Group,2,80,Scotland,Scott McTominay,107.3,44.8,Regular Play,Open Play,Right Foot,Volley,Blocked,0.06748764,0
+3930169,Group Stage,Group,2,80,Scotland,Scott McTominay,107.7,42.7,Regular Play,Open Play,Right Foot,Half Volley,Blocked,0.065750904,0
+3930169,Group Stage,Group,2,86,Scotland,Kenneth McLean,98.5,60.6,From Free Kick,Open Play,Left Foot,Normal,Saved,0.011382165,0
+3930169,Group Stage,Group,2,89,Switzerland,Mohamed Zeki Amdouni,112.3,34.8,From Free Kick,Open Play,Head,Normal,Off T,0.10971865,0
+3930169,Group Stage,Group,2,90,Scotland,Callum McGregor,100.0,32.0,From Goal Kick,Open Play,Left Foot,Half Volley,Off T,0.032622617,0
+3942819,Semi-finals,Knockout,1,6,Netherlands,Xavi Simons,99.6,51.2,Regular Play,Open Play,Right Foot,Normal,Goal,0.04893475,1
+3942819,Semi-finals,Knockout,1,12,England,Harry Kane,88.2,36.6,Regular Play,Open Play,Right Foot,Normal,Saved,0.028932061,0
+3942819,Semi-finals,Knockout,1,13,England,Bukayo Saka,104.5,41.6,From Throw In,Open Play,Left Foot,Normal,Blocked,0.07174964,0
+3942819,Semi-finals,Knockout,1,17,England,Harry Kane,108.1,40.0,Other,Penalty,Right Foot,Normal,Goal,0.7835,1
+3942819,Semi-finals,Knockout,1,22,England,Phil Foden,117.0,47.6,Regular Play,Open Play,Right Foot,Normal,Saved,0.17228934,0
+3942819,Semi-finals,Knockout,1,28,Netherlands,Donyell Malen,102.9,45.1,From Counter,Open Play,Left Foot,Normal,Blocked,0.039829366,0
+3942819,Semi-finals,Knockout,1,29,Netherlands,Denzel Dumfries,111.3,43.4,From Corner,Open Play,Head,Normal,Post,0.0631593,0
+3942819,Semi-finals,Knockout,1,31,England,Phil Foden,95.8,51.6,From Goal Kick,Open Play,Left Foot,Normal,Post,0.028710563,0
+3942819,Semi-finals,Knockout,1,38,England,Phil Foden,98.4,50.6,Regular Play,Open Play,Left Foot,Normal,Saved,0.03463848,0
+3942819,Semi-finals,Knockout,1,40,England,Kobbie Mainoo,98.8,52.9,Regular Play,Open Play,Right Foot,Normal,Blocked,0.029809527,0
+3942819,Semi-finals,Knockout,2,64,Netherlands,Virgil van Dijk,109.5,33.3,From Free Kick,Open Play,Left Foot,Half Volley,Saved,0.08157874,0
+3942819,Semi-finals,Knockout,2,64,Netherlands,Denzel Dumfries,111.1,44.6,From Corner,Open Play,Head,Normal,Off T,0.058512155,0
+3942819,Semi-finals,Knockout,2,76,Netherlands,Wout Weghorst,110.4,38.9,From Throw In,Open Play,Head,Normal,Blocked,0.057835978,0
+3942819,Semi-finals,Knockout,2,76,Netherlands,Xavi Simons,103.5,45.0,From Throw In,Open Play,Right Foot,Volley,Saved,0.06232192,0
+3942819,Semi-finals,Knockout,2,87,England,Cole Palmer,104.8,50.4,From Goal Kick,Open Play,Left Foot,Normal,Off T,0.051446717,0
+3942819,Semi-finals,Knockout,2,90,England,Ollie Watkins,110.4,53.5,From Free Kick,Open Play,Right Foot,Normal,Goal,0.035494413,1
+3943043,Final,Knockout,1,11,Spain,Nicholas Williams Arthuer,115.6,28.4,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.06802966,0
+3943043,Final,Knockout,1,12,Spain,Robin Aime Robert Le Normand,112.9,36.2,From Corner,Open Play,Right Foot,Overhead Kick,Off T,0.11746518,0
+3943043,Final,Knockout,1,16,England,Declan Rice,96.2,40.8,From Corner,Open Play,Right Foot,Normal,Blocked,0.0489952,0
+3943043,Final,Knockout,1,27,Spain,Fabián Ruiz Peña,101.2,49.8,From Throw In,Open Play,Right Foot,Normal,Saved,0.048117142,0
+3943043,Final,Knockout,1,34,Spain,Daniel Olmo Carvajal,95.0,31.2,From Corner,Open Play,Right Foot,Normal,Blocked,0.02654902,0
+3943043,Final,Knockout,1,42,Spain,Álvaro Borja Morata Martín,113.9,30.2,Regular Play,Open Play,Right Foot,Normal,Blocked,0.07835983,0
+3943043,Final,Knockout,1,44,England,Harry Kane,102.6,36.7,Regular Play,Open Play,Right Foot,Half Volley,Blocked,0.048372418,0
+3943043,Final,Knockout,1,45,England,Phil Foden,114.4,29.9,From Free Kick,Open Play,Left Foot,Volley,Saved,0.1796937,0
+3943043,Final,Knockout,2,46,Spain,Nicholas Williams Arthuer,109.9,28.0,From Throw In,Open Play,Left Foot,Normal,Goal,0.1124816,1
+3943043,Final,Knockout,2,48,Spain,Daniel Olmo Carvajal,108.8,32.1,Regular Play,Open Play,Left Foot,Half Volley,Off T,0.2455793,0
+3943043,Final,Knockout,2,54,Spain,Álvaro Borja Morata Martín,95.8,46.1,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.02528921,0
+3943043,Final,Knockout,2,54,Spain,Álvaro Borja Morata Martín,110.9,51.0,From Throw In,Open Play,Right Foot,Normal,Wayward,0.24310583,0
+3943043,Final,Knockout,2,55,Spain,Nicholas Williams Arthuer,97.2,43.4,From Throw In,Open Play,Right Foot,Normal,Off T,0.04913289,0
+3943043,Final,Knockout,2,63,England,Jude Bellingham,99.0,37.2,From Free Kick,Open Play,Left Foot,Normal,Off T,0.05628593,0
+3943043,Final,Knockout,2,65,Spain,Lamine Yamal Nasraoui Ebana,103.5,49.7,From Counter,Open Play,Left Foot,Normal,Saved,0.16213313,0
+3943043,Final,Knockout,2,66,Spain,Aymeric Laporte,111.9,43.8,From Corner,Open Play,Head,Normal,Blocked,0.097933225,0
+3943043,Final,Knockout,2,69,Spain,Fabián Ruiz Peña,93.3,35.9,From Corner,Open Play,Left Foot,Normal,Off T,0.03257165,0
+3943043,Final,Knockout,2,69,England,Ollie Watkins,91.0,40.1,From Goal Kick,Open Play,Right Foot,Lob,Blocked,0.07470869,0
+3943043,Final,Knockout,2,71,Spain,Mikel Oyarzabal Ugarte,112.0,24.9,From Counter,Open Play,Left Foot,Normal,Saved,0.037707567,0
+3943043,Final,Knockout,2,72,England,Cole Palmer,98.4,49.0,From Keeper,Open Play,Left Foot,Normal,Goal,0.03794335,1
+3943043,Final,Knockout,2,81,Spain,Lamine Yamal Nasraoui Ebana,107.2,50.2,Regular Play,Open Play,Left Foot,Normal,Saved,0.16392969,0
+3943043,Final,Knockout,2,85,Spain,Mikel Oyarzabal Ugarte,111.2,36.3,From Throw In,Open Play,Right Foot,Normal,Goal,0.2833282,1
+3943043,Final,Knockout,2,89,England,Declan Rice,109.5,44.1,From Corner,Open Play,Head,Normal,Saved,0.057442125,0
+3943043,Final,Knockout,2,89,England,Marc Guehi,114.8,35.5,From Corner,Open Play,Head,Normal,Blocked,0.117154144,0
+3943043,Final,Knockout,2,89,England,Declan Rice,113.1,41.4,From Corner,Open Play,Head,Normal,Off T,0.10578214,0
+3942752,Semi-finals,Knockout,1,4,Spain,Fabián Ruiz Peña,115.4,35.9,Regular Play,Open Play,Head,Normal,Off T,0.19328672,0
+3942752,Semi-finals,Knockout,1,8,France,Randal Kolo Muani,114.9,43.7,From Free Kick,Open Play,Head,Normal,Goal,0.27131972,1
+3942752,Semi-finals,Knockout,1,15,France,Kylian Mbappé Lottin,88.6,45.1,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.030292137,0
+3942752,Semi-finals,Knockout,1,18,France,Kylian Mbappé Lottin,102.9,30.2,Regular Play,Open Play,Right Foot,Normal,Blocked,0.08122322,0
+3942752,Semi-finals,Knockout,1,20,Spain,Lamine Yamal Nasraoui Ebana,93.2,47.1,From Goal Kick,Open Play,Left Foot,Normal,Goal,0.02681241,1
+3942752,Semi-finals,Knockout,1,24,Spain,Daniel Olmo Carvajal,111.6,50.8,From Throw In,Open Play,Right Foot,Normal,Goal,0.07387237,1
+3942752,Semi-finals,Knockout,1,35,Spain,Fabián Ruiz Peña,99.7,39.5,From Free Kick,Open Play,Left Foot,Half Volley,Blocked,0.04887295,0
+3942752,Semi-finals,Knockout,1,39,Spain,Lamine Yamal Nasraoui Ebana,97.7,49.9,Regular Play,Open Play,Left Foot,Normal,Blocked,0.024287114,0
+3942752,Semi-finals,Knockout,2,52,France,Aurélien Djani Tchouaméni,111.9,37.4,From Corner,Open Play,Head,Normal,Saved,0.08108944,0
+3942752,Semi-finals,Knockout,2,55,France,Kylian Mbappé Lottin,111.3,24.4,Regular Play,Open Play,Right Foot,Normal,Saved,0.037130367,0
+3942752,Semi-finals,Knockout,2,62,France,Dayotchanculle Upamecano,115.4,46.4,From Corner,Open Play,Head,Normal,Off T,0.09654521,0
+3942752,Semi-finals,Knockout,2,75,France,Theo Bernard François Hernández,103.1,34.5,Regular Play,Open Play,Right Foot,Normal,Off T,0.12171783,0
+3942752,Semi-finals,Knockout,2,80,Spain,Lamine Yamal Nasraoui Ebana,100.4,51.7,Regular Play,Open Play,Left Foot,Normal,Off T,0.05438437,0
+3942752,Semi-finals,Knockout,2,85,France,Kylian Mbappé Lottin,104.1,29.6,From Goal Kick,Open Play,Right Foot,Normal,Off T,0.09963949,0
+3942752,Semi-finals,Knockout,2,94,France,Antoine Griezmann,109.8,46.9,From Throw In,Open Play,Head,Normal,Blocked,0.03180728,0
+3942382,Quarter-finals,Knockout,1,0,Netherlands,Memphis Depay,103.7,33.2,From Throw In,Open Play,Right Foot,Normal,Off T,0.1305271,0
+3942382,Quarter-finals,Knockout,1,6,Netherlands,Memphis Depay,108.3,42.5,Regular Play,Open Play,Left Foot,Half Volley,Blocked,0.064000264,0
+3942382,Quarter-finals,Knockout,1,10,Turkey,Salih Özcan,94.1,49.4,Regular Play,Open Play,Right Foot,Normal,Off T,0.025876114,0
+3942382,Quarter-finals,Knockout,1,11,Netherlands,Xavi Simons,95.1,32.8,Regular Play,Open Play,Right Foot,Normal,Off T,0.03922345,0
+3942382,Quarter-finals,Knockout,1,20,Turkey,Hakan Çalhanoğlu,98.9,57.7,From Throw In,Open Play,Right Foot,Normal,Blocked,0.018811692,0
+3942382,Quarter-finals,Knockout,1,28,Turkey,Abdülkerim Bardakcı,110.5,34.8,From Free Kick,Open Play,Right Foot,Volley,Off T,0.103276074,0
+3942382,Quarter-finals,Knockout,1,31,Turkey,Arda Güler,99.3,66.6,From Throw In,Open Play,Left Foot,Normal,Off T,0.006275559,0
+3942382,Quarter-finals,Knockout,1,33,Turkey,Kenan Yildiz,105.0,22.8,From Corner,Open Play,Right Foot,Normal,Off T,0.019850902,0
+3942382,Quarter-finals,Knockout,1,34,Turkey,Samet Akaydin,117.9,35.1,From Corner,Open Play,Head,Normal,Goal,0.24565445,1
+3942382,Quarter-finals,Knockout,1,41,Netherlands,Steven Bergwijn,93.2,50.5,Regular Play,Open Play,Right Foot,Normal,Off T,0.025480429,0
+3942382,Quarter-finals,Knockout,2,55,Turkey,Arda Güler,90.2,45.9,From Free Kick,Free Kick,Left Foot,Normal,Saved to Post,0.042380717,0
+3942382,Quarter-finals,Knockout,2,56,Netherlands,Memphis Depay,95.0,31.7,From Goal Kick,Open Play,Right Foot,Normal,Saved,0.02907499,0
+3942382,Quarter-finals,Knockout,2,62,Netherlands,Memphis Depay,102.6,24.6,Regular Play,Open Play,Right Foot,Normal,Blocked,0.03874837,0
+3942382,Quarter-finals,Knockout,2,64,Turkey,Kenan Yildiz,97.4,42.2,From Free Kick,Open Play,Right Foot,Normal,Saved,0.038447194,0
+3942382,Quarter-finals,Knockout,2,69,Netherlands,Cody Mathès Gakpo,110.5,37.0,Regular Play,Open Play,Right Foot,Overhead Kick,Blocked,0.07885103,0
+3942382,Quarter-finals,Knockout,2,69,Netherlands,Wout Weghorst,114.1,47.8,Regular Play,Open Play,Right Foot,Volley,Saved,0.15561853,0
+3942382,Quarter-finals,Knockout,2,69,Netherlands,Stefan de Vrij,110.1,39.1,From Corner,Open Play,Head,Normal,Goal,0.061265625,1
+3942382,Quarter-finals,Knockout,2,74,Netherlands,Joey Veerman,95.1,28.0,From Corner,Open Play,Right Foot,Normal,Blocked,0.024245147,0
+3942382,Quarter-finals,Knockout,2,83,Turkey,Cenk Tosun,108.2,46.5,Regular Play,Open Play,Head,Normal,Off T,0.041926187,0
+3942382,Quarter-finals,Knockout,2,84,Turkey,Mehmet Zeki Çelik,110.5,50.7,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.24236712,0
+3942382,Quarter-finals,Knockout,2,84,Turkey,Muhammed Kerem Aktürkoğlu,110.2,29.0,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.08011716,0
+3942382,Quarter-finals,Knockout,2,87,Turkey,Cenk Tosun,111.3,34.1,From Throw In,Open Play,Head,Normal,Off T,0.07797563,0
+3942382,Quarter-finals,Knockout,2,88,Netherlands,Cody Mathès Gakpo,106.9,25.8,From Goal Kick,Open Play,Left Foot,Half Volley,Saved,0.07189418,0
+3942382,Quarter-finals,Knockout,2,89,Turkey,Muhammed Kerem Aktürkoğlu,115.1,30.4,From Free Kick,Open Play,Head,Normal,Off T,0.095398486,0
+3942382,Quarter-finals,Knockout,2,91,Turkey,Semih Kılıçsoy,111.3,41.6,Regular Play,Open Play,Other,Normal,Saved,0.113987,0
+3942382,Quarter-finals,Knockout,2,92,Turkey,Hakan Çalhanoğlu,101.2,29.4,Regular Play,Open Play,Left Foot,Normal,Blocked,0.030088589,0
+3942349,Quarter-finals,Knockout,1,15,Portugal,Bruno Miguel Borges Fernandes,92.5,32.9,Regular Play,Open Play,Right Foot,Normal,Blocked,0.02740746,0
+3942349,Quarter-finals,Knockout,1,19,France,Theo Bernard François Hernández,91.4,26.7,Regular Play,Open Play,Left Foot,Normal,Saved,0.017666074,0
+3942349,Quarter-finals,Knockout,1,27,France,Antoine Griezmann,98.0,59.1,Regular Play,Open Play,Left Foot,Normal,Blocked,0.009978434,0
+3942349,Quarter-finals,Knockout,1,27,France,Eduardo Camavinga,94.9,25.6,Regular Play,Open Play,Left Foot,Normal,Off T,0.021160081,0
+3942349,Quarter-finals,Knockout,1,41,Portugal,Bruno Miguel Borges Fernandes,93.9,26.0,From Free Kick,Free Kick,Right Foot,Normal,Off T,0.03952836,0
+3942349,Quarter-finals,Knockout,2,49,France,Kylian Mbappé Lottin,99.5,28.3,From Throw In,Open Play,Right Foot,Normal,Saved,0.033553086,0
+3942349,Quarter-finals,Knockout,2,50,France,Aurélien Djani Tchouaméni,89.5,30.2,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.019283272,0
+3942349,Quarter-finals,Knockout,2,53,Portugal,Bernardo Mota Veiga de Carvalho e Silva,111.7,47.2,From Corner,Open Play,Head,Normal,Blocked,0.04770692,0
+3942349,Quarter-finals,Knockout,2,60,Portugal,Bruno Miguel Borges Fernandes,109.3,52.1,From Free Kick,Open Play,Right Foot,Normal,Saved,0.13447225,0
+3942349,Quarter-finals,Knockout,2,60,Portugal,João Pedro Cavaco Cancelo,105.7,52.8,From Free Kick,Open Play,Left Foot,Normal,Off T,0.052601743,0
+3942349,Quarter-finals,Knockout,2,62,France,Aurélien Djani Tchouaméni,91.6,23.0,From Goal Kick,Open Play,Right Foot,Normal,Wayward,0.006239464,0
+3942349,Quarter-finals,Knockout,2,62,Portugal,Vitor Machado Ferreira,110.4,32.9,From Goal Kick,Open Play,Right Foot,Normal,Saved,0.264942,0
+3942349,Quarter-finals,Knockout,2,62,Portugal,Cristiano Ronaldo dos Santos Aveiro,118.7,45.1,From Goal Kick,Open Play,Right Foot,Backheel,Saved,0.1352057,0
+3942349,Quarter-finals,Knockout,2,65,France,Randal Kolo Muani,107.2,49.3,Regular Play,Open Play,Right Foot,Half Volley,Blocked,0.116558924,0
+3942349,Quarter-finals,Knockout,2,66,France,Kylian Mbappé Lottin,108.1,54.2,From Corner,Open Play,Right Foot,Normal,Blocked,0.022234876,0
+3942349,Quarter-finals,Knockout,2,69,France,Ousmane Dembélé,113.7,56.4,Regular Play,Open Play,Right Foot,Normal,Blocked,0.010713111,0
+3942349,Quarter-finals,Knockout,2,69,France,Eduardo Camavinga,114.8,50.0,Regular Play,Open Play,Right Foot,Normal,Post,0.23683809,0
+3942349,Quarter-finals,Knockout,2,73,France,Ousmane Dembélé,99.1,57.0,From Throw In,Open Play,Left Foot,Normal,Post,0.02501046,0
+3942349,Quarter-finals,Knockout,2,84,Portugal,Cristiano Ronaldo dos Santos Aveiro,99.5,61.1,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.010742701,0
+3942349,Quarter-finals,Knockout,2,85,Portugal,Vitor Machado Ferreira,88.0,22.7,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.00655848,0
+3942349,Quarter-finals,Knockout,2,87,France,N'Golo Kanté,93.9,33.2,Regular Play,Open Play,Right Foot,Normal,Saved,0.02393025,0
+3942349,Quarter-finals,Knockout,2,88,France,N'Golo Kanté,96.4,33.1,From Free Kick,Open Play,Right Foot,Normal,Saved,0.052443802,0
+3942349,Quarter-finals,Knockout,2,89,Portugal,Bernardo Mota Veiga de Carvalho e Silva,107.5,53.3,From Keeper,Open Play,Left Foot,Half Volley,Blocked,0.050959174,0
+3942349,Quarter-finals,Knockout,2,91,France,Kylian Mbappé Lottin,96.1,25.4,From Corner,Open Play,Right Foot,Normal,Off T,0.019525701,0
+3942349,Quarter-finals,Knockout,2,92,France,Kylian Mbappé Lottin,99.9,39.0,Regular Play,Open Play,Right Foot,Normal,Saved,0.04812045,0
+3942349,Quarter-finals,Knockout,3,92,Portugal,Cristiano Ronaldo dos Santos Aveiro,111.4,42.7,Regular Play,Open Play,Right Foot,Half Volley,Off T,0.2695404,0
+3942349,Quarter-finals,Knockout,3,96,France,Kylian Mbappé Lottin,106.6,32.5,Regular Play,Open Play,Right Foot,Normal,Blocked,0.06612929,0
+3942349,Quarter-finals,Knockout,3,96,France,Marcus Thuram,101.2,43.9,From Throw In,Open Play,Left Foot,Normal,Off T,0.18562049,0
+3942349,Quarter-finals,Knockout,3,101,Portugal,Rafael Alexandre Conceição Leão,109.9,35.7,From Free Kick,Open Play,Right Foot,Half Volley,Blocked,0.13186198,0
+3942349,Quarter-finals,Knockout,3,104,Portugal,Francisco Fernandes Conceição,103.0,56.4,From Throw In,Open Play,Left Foot,Normal,Off T,0.021586083,0
+3942349,Quarter-finals,Knockout,4,107,Portugal,João Félix Sequeira,116.0,30.8,From Throw In,Open Play,Head,Normal,Off T,0.08330991,0
+3942349,Quarter-finals,Knockout,4,111,France,Ousmane Dembélé,100.5,47.5,Regular Play,Open Play,Left Foot,Normal,Off T,0.0539449,0
+3942349,Quarter-finals,Knockout,4,113,France,Bradley Barcola,114.4,28.4,From Goal Kick,Open Play,Left Foot,Normal,Off T,0.059450485,0
+3942349,Quarter-finals,Knockout,4,117,France,Dayotchanculle Upamecano,109.6,37.4,From Corner,Open Play,Head,Normal,Wayward,0.039004326,0
+3942349,Quarter-finals,Knockout,4,119,Portugal,Nuno Mendes,103.1,38.3,Regular Play,Open Play,Right Foot,Normal,Saved,0.1323755,0
+3930180,Group Stage,Group,1,13,Netherlands,Tijjani Reijnders,106.5,38.9,Regular Play,Open Play,Right Foot,Normal,Off T,0.14255726,0
+3930180,Group Stage,Group,1,22,Netherlands,Donyell Malen,105.6,32.9,From Free Kick,Open Play,Left Foot,Normal,Off T,0.35075784,0
+3930180,Group Stage,Group,1,29,Austria,Marcel Sabitzer,102.9,33.1,From Throw In,Open Play,Right Foot,Half Volley,Blocked,0.055332307,0
+3930180,Group Stage,Group,1,29,Austria,Florian Grillitsch,94.8,24.0,From Throw In,Open Play,Right Foot,Volley,Saved,0.012392985,0
+3930180,Group Stage,Group,1,33,Netherlands,Tijjani Reijnders,95.2,44.7,From Free Kick,Open Play,Right Foot,Normal,Off T,0.044637516,0
+3930180,Group Stage,Group,1,36,Austria,Marcel Sabitzer,97.9,25.3,From Corner,Open Play,Right Foot,Normal,Saved,0.02351871,0
+3930180,Group Stage,Group,1,37,Austria,Florian Grillitsch,101.1,31.8,From Corner,Open Play,Right Foot,Normal,Blocked,0.035556145,0
+3930180,Group Stage,Group,1,37,Austria,Marko Arnautović,112.7,41.3,From Corner,Open Play,Right Foot,Volley,Saved,0.46128318,0
+3930180,Group Stage,Group,1,39,Austria,Patrick Wimmer,94.7,40.5,From Counter,Open Play,Right Foot,Normal,Blocked,0.057999488,0
+3930180,Group Stage,Group,1,40,Netherlands,Jerdy Schouten,107.5,50.1,From Throw In,Open Play,Right Foot,Normal,Blocked,0.07204104,0
+3930180,Group Stage,Group,1,40,Netherlands,Memphis Depay,114.9,35.9,Regular Play,Open Play,Head,Normal,Post,0.37566358,0
+3930180,Group Stage,Group,1,46,Austria,Florian Grillitsch,111.8,41.6,From Corner,Open Play,Head,Normal,Off T,0.09956471,0
+3930180,Group Stage,Group,2,46,Netherlands,Cody Mathès Gakpo,107.4,30.2,From Counter,Open Play,Right Foot,Normal,Goal,0.12614554,1
+3930180,Group Stage,Group,2,53,Netherlands,Virgil van Dijk,114.4,37.3,From Corner,Open Play,Head,Normal,Blocked,0.14079262,0
+3930180,Group Stage,Group,2,58,Austria,Romano Schmid,110.2,40.7,Regular Play,Open Play,Head,Normal,Goal,0.17982809,1
+3930180,Group Stage,Group,2,72,Netherlands,Xavi Simons,74.0,47.8,From Free Kick,Open Play,Right Foot,Half Volley,Off T,0.020448573,0
+3930180,Group Stage,Group,2,74,Netherlands,Memphis Depay,109.7,37.5,From Free Kick,Open Play,Right Foot,Half Volley,Goal,0.121777005,1
+3930180,Group Stage,Group,2,79,Austria,Marcel Sabitzer,114.9,29.1,From Keeper,Open Play,Left Foot,Normal,Goal,0.1324231,1
+3930180,Group Stage,Group,2,85,Netherlands,Wout Weghorst,107.3,41.3,From Free Kick,Open Play,Head,Diving Header,Off T,0.080460265,0
+3930180,Group Stage,Group,2,94,Netherlands,Memphis Depay,111.2,25.1,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.03492738,0
+3930171,Group Stage,Group,1,0,Denmark,Pierre-Emile Højbjerg,97.1,27.4,Regular Play,Open Play,Right Foot,Half Volley,Saved,0.025765574,0
+3930171,Group Stage,Group,1,12,England,Phil Foden,104.5,51.4,From Free Kick,Open Play,Left Foot,Normal,Off T,0.10147241,0
+3930171,Group Stage,Group,1,16,England,Harry Kane,97.3,38.5,Regular Play,Open Play,Left Foot,Normal,Blocked,0.052686803,0
+3930171,Group Stage,Group,1,17,England,Harry Kane,112.9,40.4,From Counter,Open Play,Left Foot,Normal,Goal,0.45489097,1
+3930171,Group Stage,Group,1,22,Denmark,Christian Dannemann Eriksen,108.4,56.6,From Throw In,Open Play,Right Foot,Normal,Blocked,0.01892699,0
+3930171,Group Stage,Group,1,24,Denmark,Jonas Older Wind,112.3,34.5,Regular Play,Open Play,Head,Normal,Saved,0.06100823,0
+3930171,Group Stage,Group,1,25,Denmark,Christian Dannemann Eriksen,102.6,49.8,From Keeper,Open Play,Right Foot,Normal,Blocked,0.039681155,0
+3930171,Group Stage,Group,1,27,England,Marc Guehi,115.3,53.4,From Free Kick,Open Play,Right Foot,Volley,Off T,0.021727161,0
+3930171,Group Stage,Group,1,31,Denmark,Jonas Older Wind,108.2,50.4,Regular Play,Open Play,Right Foot,Normal,Blocked,0.03800949,0
+3930171,Group Stage,Group,1,33,Denmark,Morten Hjulmand,88.6,40.7,Regular Play,Open Play,Right Foot,Normal,Goal,0.019366447,1
+3930171,Group Stage,Group,1,37,Denmark,Morten Hjulmand,97.2,49.3,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.037683774,0
+3930171,Group Stage,Group,1,38,Denmark,Joachim Andersen,117.7,28.2,From Corner,Open Play,Head,Normal,Off T,0.011467024,0
+3930171,Group Stage,Group,1,40,England,Phil Foden,94.2,31.4,From Goal Kick,Open Play,Left Foot,Normal,Saved,0.025206389,0
+3930171,Group Stage,Group,1,43,Denmark,Pierre-Emile Højbjerg,93.1,54.1,Regular Play,Open Play,Right Foot,Normal,Saved,0.021093283,0
+3930171,Group Stage,Group,1,46,England,Phil Foden,95.5,54.6,From Keeper,Open Play,Left Foot,Normal,Off T,0.01993659,0
+3930171,Group Stage,Group,2,46,Denmark,Jonas Older Wind,101.3,49.5,From Throw In,Open Play,Left Foot,Normal,Blocked,0.0451295,0
+3930171,Group Stage,Group,2,50,England,Declan Rice,93.7,26.4,Regular Play,Open Play,Right Foot,Normal,Saved,0.021318365,0
+3930171,Group Stage,Group,2,52,England,Bukayo Saka,115.1,49.3,Regular Play,Open Play,Head,Normal,Off T,0.06160539,0
+3930171,Group Stage,Group,2,55,England,Phil Foden,96.8,51.3,From Throw In,Open Play,Left Foot,Normal,Post,0.035421107,0
+3930171,Group Stage,Group,2,55,England,Bukayo Saka,110.1,50.4,From Throw In,Open Play,Right Foot,Normal,Off T,0.22372523,0
+3930171,Group Stage,Group,2,58,England,Bukayo Saka,103.9,55.8,Regular Play,Open Play,Left Foot,Normal,Off T,0.04036888,0
+3930171,Group Stage,Group,2,63,Denmark,Christian Dannemann Eriksen,93.3,45.6,Regular Play,Open Play,Left Foot,Normal,Off T,0.02688801,0
+3930171,Group Stage,Group,2,66,Denmark,Mikkel Damsgaard,96.1,28.0,From Corner,Open Play,Right Foot,Half Volley,Saved,0.017544413,0
+3930171,Group Stage,Group,2,70,England,Ollie Watkins,115.0,51.1,From Throw In,Open Play,Right Foot,Normal,Saved,0.114346,0
+3930171,Group Stage,Group,2,72,Denmark,Pierre-Emile Højbjerg,89.7,32.2,Regular Play,Open Play,Right Foot,Normal,Saved,0.022561343,0
+3930171,Group Stage,Group,2,76,Denmark,Pierre-Emile Højbjerg,85.4,47.2,From Free Kick,Open Play,Right Foot,Normal,Saved,0.01088163,0
+3930171,Group Stage,Group,2,83,Denmark,Andreas Christensen,113.5,39.7,From Corner,Open Play,Right Foot,Half Volley,Off T,0.2926257,0
+3930171,Group Stage,Group,2,84,Denmark,Pierre-Emile Højbjerg,100.5,30.8,From Goal Kick,Open Play,Right Foot,Normal,Off T,0.04469684,0
+3942226,Quarter-finals,Knockout,1,0,Spain,Pedro González López,101.5,39.7,Regular Play,Open Play,Left Foot,Normal,Saved,0.11743693,0
+3942226,Quarter-finals,Knockout,1,11,Spain,Nicholas Williams Arthuer,91.9,28.7,From Throw In,Open Play,Right Foot,Normal,Off T,0.021921165,0
+3942226,Quarter-finals,Knockout,1,14,Spain,Lamine Yamal Nasraoui Ebana,98.9,48.6,From Free Kick,Free Kick,Left Foot,Normal,Off T,0.084460065,0
+3942226,Quarter-finals,Knockout,1,15,Spain,Álvaro Borja Morata Martín,100.2,21.9,Regular Play,Open Play,Right Foot,Normal,Blocked,0.013587153,0
+3942226,Quarter-finals,Knockout,1,16,Spain,Fabián Ruiz Peña,98.6,41.5,Regular Play,Open Play,Left Foot,Normal,Off T,0.06860946,0
+3942226,Quarter-finals,Knockout,1,20,Germany,Kai Havertz,110.4,40.0,Regular Play,Open Play,Head,Normal,Saved,0.07551446,0
+3942226,Quarter-finals,Knockout,1,22,Spain,Aymeric Laporte,95.6,23.8,Regular Play,Open Play,Left Foot,Normal,Saved,0.020855846,0
+3942226,Quarter-finals,Knockout,1,24,Germany,Jonathan Tah,109.2,32.9,From Free Kick,Open Play,Head,Normal,Blocked,0.021546038,0
+3942226,Quarter-finals,Knockout,1,34,Germany,Kai Havertz,102.7,39.0,Regular Play,Open Play,Right Foot,Half Volley,Saved,0.154297,0
+3942226,Quarter-finals,Knockout,1,38,Spain,Daniel Olmo Carvajal,92.1,45.5,From Throw In,Open Play,Right Foot,Normal,Saved,0.029002221,0
+3942226,Quarter-finals,Knockout,1,44,Spain,Lamine Yamal Nasraoui Ebana,89.1,49.3,Regular Play,Open Play,Left Foot,Normal,Saved,0.027097616,0
+3942226,Quarter-finals,Knockout,2,46,Spain,Álvaro Borja Morata Martín,112.2,43.8,From Free Kick,Open Play,Right Foot,Normal,Off T,0.15766257,0
+3942226,Quarter-finals,Knockout,2,47,Germany,Robert Andrich,96.7,56.2,From Goal Kick,Open Play,Right Foot,Normal,Off T,0.020109814,0
+3942226,Quarter-finals,Knockout,2,51,Spain,Daniel Olmo Carvajal,103.6,42.7,From Free Kick,Open Play,Right Foot,Normal,Goal,0.16316466,1
+3942226,Quarter-finals,Knockout,2,54,Germany,Jamal Musiala,98.6,44.9,Regular Play,Open Play,Right Foot,Half Volley,Blocked,0.040737197,0
+3942226,Quarter-finals,Knockout,2,54,Spain,Nicholas Williams Arthuer,107.4,52.1,Regular Play,Open Play,Left Foot,Normal,Wayward,0.12471274,0
+3942226,Quarter-finals,Knockout,2,59,Germany,Florian Wirtz,93.1,39.8,From Throw In,Open Play,Right Foot,Normal,Blocked,0.028129423,0
+3942226,Quarter-finals,Knockout,2,63,Germany,Niclas Füllkrug,111.8,47.0,From Corner,Open Play,Head,Normal,Off T,0.046607595,0
+3942226,Quarter-finals,Knockout,2,69,Germany,Robert Andrich,99.8,43.6,Regular Play,Open Play,Right Foot,Normal,Saved,0.06904092,0
+3942226,Quarter-finals,Knockout,2,71,Germany,Kai Havertz,108.8,33.1,Regular Play,Open Play,Left Foot,Normal,Blocked,0.08557191,0
+3942226,Quarter-finals,Knockout,2,71,Germany,Niclas Füllkrug,110.7,39.3,Regular Play,Open Play,Head,Normal,Off T,0.078394026,0
+3942226,Quarter-finals,Knockout,2,76,Germany,Niclas Füllkrug,109.2,42.6,From Throw In,Open Play,Right Foot,Normal,Post,0.10089645,0
+3942226,Quarter-finals,Knockout,2,80,Germany,Jamal Musiala,111.0,25.7,From Throw In,Open Play,Left Foot,Normal,Off T,0.06056656,0
+3942226,Quarter-finals,Knockout,2,81,Germany,Kai Havertz,93.1,21.7,From Goal Kick,Open Play,Left Foot,Lob,Off T,0.037947286,0
+3942226,Quarter-finals,Knockout,2,83,Spain,Fabián Ruiz Peña,96.6,34.4,From Free Kick,Open Play,Left Foot,Normal,Off T,0.04979181,0
+3942226,Quarter-finals,Knockout,2,87,Germany,Maximilian Mittelstädt,97.2,39.1,From Corner,Open Play,Left Foot,Normal,Blocked,0.040309463,0
+3942226,Quarter-finals,Knockout,2,88,Germany,Florian Wirtz,111.8,45.5,From Throw In,Open Play,Right Foot,Half Volley,Goal,0.119556814,1
+3942226,Quarter-finals,Knockout,2,93,Germany,Thomas Müller,113.2,43.6,From Free Kick,Open Play,Right Foot,Volley,Off T,0.23735376,0
+3942226,Quarter-finals,Knockout,3,90,Spain,Ferrán Torres García,106.6,43.2,From Kick Off,Open Play,Head,Normal,Wayward,0.051860645,0
+3942226,Quarter-finals,Knockout,3,94,Spain,Mikel Oyarzabal Ugarte,98.2,43.0,From Counter,Open Play,Left Foot,Normal,Blocked,0.026732832,0
+3942226,Quarter-finals,Knockout,3,96,Spain,Daniel Olmo Carvajal,103.5,24.3,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.018918002,0
+3942226,Quarter-finals,Knockout,3,100,Germany,Robert Andrich,100.7,50.7,From Free Kick,Open Play,Right Foot,Volley,Off T,0.0269288,0
+3942226,Quarter-finals,Knockout,3,103,Spain,Mikel Oyarzabal Ugarte,96.8,54.8,From Throw In,Open Play,Left Foot,Normal,Off T,0.022105819,0
+3942226,Quarter-finals,Knockout,3,105,Germany,Florian Wirtz,102.4,36.0,Regular Play,Open Play,Left Foot,Normal,Off T,0.1075199,0
+3942226,Quarter-finals,Knockout,4,105,Germany,Jamal Musiala,100.3,44.6,Regular Play,Open Play,Right Foot,Normal,Blocked,0.0490711,0
+3942226,Quarter-finals,Knockout,4,108,Germany,Niclas Füllkrug,104.6,29.1,From Counter,Open Play,Left Foot,Normal,Off T,0.045802347,0
+3942226,Quarter-finals,Knockout,4,111,Spain,Mikel Oyarzabal Ugarte,97.5,44.3,Regular Play,Open Play,Left Foot,Normal,Off T,0.04228213,0
+3942226,Quarter-finals,Knockout,4,116,Germany,Niclas Füllkrug,108.4,43.4,Regular Play,Open Play,Head,Normal,Saved,0.052276906,0
+3942226,Quarter-finals,Knockout,4,118,Spain,Mikel Merino Zazón,112.6,39.2,From Throw In,Open Play,Head,Normal,Goal,0.20066643,1
+3942226,Quarter-finals,Knockout,4,121,Germany,Joshua Kimmich,98.8,45.3,From Throw In,Open Play,Right Foot,Normal,Blocked,0.044950247,0
+3942226,Quarter-finals,Knockout,4,121,Spain,Ferrán Torres García,111.5,50.9,From Counter,Open Play,Right Foot,Normal,Wayward,0.29318613,0
+3942226,Quarter-finals,Knockout,4,122,Germany,Niclas Füllkrug,110.1,42.4,From Keeper,Open Play,Head,Normal,Off T,0.08594657,0
+3938645,Group Stage,Group,1,6,Belgium,Romelu Lukaku Menama,110.8,30.7,Regular Play,Open Play,Left Foot,Normal,Saved,0.27452216,0
+3938645,Group Stage,Group,1,19,Ukraine,Roman Yaremchuk,91.1,43.1,Regular Play,Open Play,Right Foot,Normal,Saved,0.030924592,0
+3938645,Group Stage,Group,1,20,Ukraine,Artem Dovbyk,94.9,34.0,Regular Play,Open Play,Left Foot,Normal,Off T,0.040268533,0
+3938645,Group Stage,Group,1,22,Belgium,Arthur Theate,94.4,19.7,Regular Play,Open Play,Left Foot,Normal,Off T,0.008175447,0
+3938645,Group Stage,Group,1,25,Ukraine,Volodymyr Brazhko,91.9,51.3,From Goal Kick,Open Play,Right Foot,Normal,Blocked,0.018024947,0
+3938645,Group Stage,Group,1,26,Ukraine,Georgiy Sudakov,95.9,37.0,Regular Play,Open Play,Right Foot,Normal,Off T,0.046265554,0
+3938645,Group Stage,Group,1,28,Ukraine,Roman Yaremchuk,111.3,37.0,Regular Play,Open Play,Head,Normal,Off T,0.10216147,0
+3938645,Group Stage,Group,1,32,Belgium,Kevin De Bruyne,88.1,69.5,From Free Kick,Free Kick,Right Foot,Normal,Off T,0.005830124,0
+3938645,Group Stage,Group,1,33,Ukraine,Georgiy Sudakov,104.2,29.9,From Throw In,Open Play,Right Foot,Half Volley,Saved,0.04998817,0
+3938645,Group Stage,Group,1,43,Ukraine,Georgiy Sudakov,89.8,17.6,From Free Kick,Free Kick,Right Foot,Normal,Saved,0.0074785133,0
+3938645,Group Stage,Group,1,45,Belgium,Kevin De Bruyne,100.3,24.5,Regular Play,Open Play,Right Foot,Normal,Saved,0.027014952,0
+3938645,Group Stage,Group,2,51,Belgium,Youri Tielemans,96.3,25.6,Regular Play,Open Play,Right Foot,Normal,Blocked,0.02085355,0
+3938645,Group Stage,Group,2,51,Belgium,Youri Tielemans,98.2,46.6,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.03379251,0
+3938645,Group Stage,Group,2,54,Belgium,Jeremy Doku,100.3,45.7,From Corner,Open Play,Left Foot,Normal,Blocked,0.04610922,0
+3938645,Group Stage,Group,2,64,Belgium,Romelu Lukaku Menama,105.3,54.2,From Counter,Open Play,Left Foot,Normal,Saved,0.032758437,0
+3938645,Group Stage,Group,2,72,Belgium,Yannick Ferreira Carrasco,102.0,34.5,Regular Play,Open Play,Right Foot,Normal,Saved,0.06505812,0
+3938645,Group Stage,Group,2,72,Belgium,Jeremy Doku,101.9,39.2,Regular Play,Open Play,Right Foot,Normal,Blocked,0.049519155,0
+3938645,Group Stage,Group,2,74,Ukraine,Artem Dovbyk,116.1,30.6,From Throw In,Open Play,Left Foot,Half Volley,Blocked,0.054199155,0
+3938645,Group Stage,Group,2,78,Ukraine,Artem Dovbyk,108.5,53.2,From Throw In,Open Play,Right Foot,Normal,Off T,0.0340628,0
+3938645,Group Stage,Group,2,82,Ukraine,Ruslan Malinovskiy,119.0,79.3,From Corner,Corner,Left Foot,Normal,Saved,0.00018,0
+3938645,Group Stage,Group,2,82,Ukraine,Taras Stepanenko,112.4,45.3,From Corner,Open Play,Head,Normal,Off T,0.06703938,0
+3938645,Group Stage,Group,2,84,Ukraine,Andriy Yarmolenko,94.1,50.8,Regular Play,Open Play,Right Foot,Normal,Blocked,0.015305686,0
+3938645,Group Stage,Group,2,86,Belgium,Johan Bakayoko,103.2,48.4,From Counter,Open Play,Left Foot,Normal,Off T,0.06330791,0
+3938645,Group Stage,Group,2,87,Ukraine,Ruslan Malinovskiy,97.8,42.7,From Goal Kick,Open Play,Left Foot,Normal,Blocked,0.06252074,0
+3938645,Group Stage,Group,2,90,Ukraine,Georgiy Sudakov,104.4,44.6,From Counter,Open Play,Right Foot,Normal,Saved,0.18075049,0
+3938645,Group Stage,Group,2,92,Belgium,Yannick Ferreira Carrasco,108.7,18.4,Regular Play,Open Play,Right Foot,Normal,Blocked,0.007042983,0
+3930184,Group Stage,Group,1,1,Czech Republic,Lukáš Provod,99.4,27.2,Regular Play,Open Play,Left Foot,Normal,Saved,0.031836256,0
+3930184,Group Stage,Group,1,6,Turkey,Kenan Yildiz,112.6,21.5,Regular Play,Open Play,Right Foot,Normal,Blocked,0.008673587,0
+3930184,Group Stage,Group,1,12,Turkey,Arda Güler,90.5,37.1,Regular Play,Open Play,Left Foot,Normal,Off T,0.026633171,0
+3930184,Group Stage,Group,1,14,Czech Republic,David Jurásek,80.6,30.1,From Throw In,Open Play,Left Foot,Normal,Saved,0.0066083334,0
+3930184,Group Stage,Group,1,16,Czech Republic,Robin Hranáč,113.5,37.1,From Throw In,Open Play,Head,Normal,Off T,0.2578839,0
+3930184,Group Stage,Group,1,22,Czech Republic,Robin Hranáč,112.5,35.8,From Free Kick,Open Play,Right Foot,Half Volley,Blocked,0.07917333,0
+3930184,Group Stage,Group,1,26,Turkey,Kenan Yildiz,111.7,25.6,Regular Play,Open Play,Left Foot,Normal,Blocked,0.033986952,0
+3930184,Group Stage,Group,1,26,Turkey,Arda Güler,112.9,36.9,Regular Play,Open Play,Left Foot,Volley,Blocked,0.17483498,0
+3930184,Group Stage,Group,1,27,Turkey,Samet Akaydin,113.2,33.9,From Corner,Open Play,Head,Normal,Off T,0.07527008,0
+3930184,Group Stage,Group,1,41,Turkey,Hakan Çalhanoğlu,114.8,55.0,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.011782922,0
+3930184,Group Stage,Group,1,42,Turkey,Hakan Çalhanoğlu,98.6,58.7,From Free Kick,Open Play,Right Foot,Normal,Off T,0.0105593875,0
+3930184,Group Stage,Group,1,44,Czech Republic,David Jurásek,110.3,23.8,From Counter,Open Play,Left Foot,Normal,Saved,0.07308208,0
+3930184,Group Stage,Group,1,48,Turkey,Arda Güler,98.0,49.4,From Throw In,Open Play,Right Foot,Normal,Off T,0.03921402,0
+3930184,Group Stage,Group,2,45,Turkey,Barış Alper Yılmaz,115.1,50.8,From Throw In,Open Play,Head,Normal,Saved,0.048628997,0
+3930184,Group Stage,Group,2,46,Turkey,Kenan Yildiz,99.6,29.5,From Corner,Open Play,Right Foot,Half Volley,Off T,0.039678648,0
+3930184,Group Stage,Group,2,49,Czech Republic,Adam Hložek,99.0,48.6,From Free Kick,Open Play,Left Foot,Normal,Saved,0.03270364,0
+3930184,Group Stage,Group,2,50,Turkey,Kenan Yildiz,106.4,37.9,From Keeper,Open Play,Right Foot,Normal,Blocked,0.103175014,0
+3930184,Group Stage,Group,2,50,Turkey,Kenan Yildiz,109.4,42.3,From Keeper,Open Play,Right Foot,Normal,Saved,0.12868324,0
+3930184,Group Stage,Group,2,50,Turkey,İsmail Yüksek,98.8,38.1,From Keeper,Open Play,Right Foot,Normal,Blocked,0.04587865,0
+3930184,Group Stage,Group,2,50,Turkey,Hakan Çalhanoğlu,109.2,26.0,From Keeper,Open Play,Right Foot,Normal,Goal,0.07116598,1
+3930184,Group Stage,Group,2,63,Czech Republic,Ladislav Krejčí,114.8,49.8,From Free Kick,Open Play,Head,Normal,Saved,0.050790045,0
+3930184,Group Stage,Group,2,65,Czech Republic,Tomáš Chorý,116.0,44.0,From Throw In,Open Play,Right Foot,Half Volley,Blocked,0.55123883,0
+3930184,Group Stage,Group,2,65,Czech Republic,Tomáš Souček,113.6,46.4,From Throw In,Open Play,Right Foot,Half Volley,Goal,0.1198459,1
+3930184,Group Stage,Group,2,72,Turkey,Kenan Yildiz,111.8,34.4,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.1691182,0
+3930184,Group Stage,Group,2,79,Czech Republic,Ondřej Lingr,111.9,32.5,From Throw In,Open Play,Right Foot,Normal,Wayward,0.10603972,0
+3930184,Group Stage,Group,2,79,Czech Republic,Ondřej Lingr,112.7,34.1,From Throw In,Open Play,Head,Normal,Off T,0.07450897,0
+3930184,Group Stage,Group,2,86,Turkey,Okay Yokuşlu,95.4,36.3,From Goal Kick,Open Play,Right Foot,Normal,Off T,0.040461615,0
+3930184,Group Stage,Group,2,90,Czech Republic,Matěj Jurásek,98.5,28.7,From Goal Kick,Open Play,Right Foot,Normal,Blocked,0.026611561,0
+3930184,Group Stage,Group,2,91,Turkey,Barış Alper Yılmaz,99.1,45.5,From Free Kick,Open Play,Left Foot,Normal,Saved,0.103810854,0
+3930184,Group Stage,Group,2,93,Turkey,Cenk Tosun,105.3,34.5,From Counter,Open Play,Right Foot,Normal,Goal,0.08598739,1
+3941022,Round of 16,Knockout,1,0,Turkey,Merih Demiral,115.8,39.0,From Corner,Open Play,Left Foot,Normal,Goal,0.4581151,1
+3941022,Round of 16,Knockout,1,2,Austria,Christoph Baumgartner,101.4,51.9,From Kick Off,Open Play,Right Foot,Normal,Off T,0.043312646,0
+3941022,Round of 16,Knockout,1,6,Austria,Philipp Lienhart,115.8,47.4,From Corner,Open Play,Head,Normal,Off T,0.12085788,0
+3941022,Round of 16,Knockout,1,11,Austria,Marcel Sabitzer,89.9,35.2,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.042849332,0
+3941022,Round of 16,Knockout,1,11,Austria,Philipp Lienhart,103.8,36.1,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.060313236,0
+3941022,Round of 16,Knockout,1,18,Turkey,Arda Güler,59.0,42.3,Regular Play,Open Play,Left Foot,Lob,Off T,0.0070581385,0
+3941022,Round of 16,Knockout,1,24,Turkey,Merih Demiral,115.8,45.8,From Corner,Open Play,Other,Normal,Off T,0.10399367,0
+3941022,Round of 16,Knockout,1,32,Austria,Marcel Sabitzer,93.9,22.4,Regular Play,Open Play,Right Foot,Normal,Blocked,0.00823542,0
+3941022,Round of 16,Knockout,1,45,Austria,Christoph Baumgartner,111.4,45.6,Regular Play,Open Play,Left Foot,Normal,Off T,0.16866307,0
+3941022,Round of 16,Knockout,2,49,Austria,Michael Gregoritsch,107.7,35.0,Regular Play,Open Play,Head,Normal,Off T,0.0427339,0
+3941022,Round of 16,Knockout,2,50,Austria,Marko Arnautović,110.1,44.6,Regular Play,Open Play,Right Foot,Normal,Saved,0.29855767,0
+3941022,Round of 16,Knockout,2,52,Austria,Konrad Laimer,103.9,38.4,From Throw In,Open Play,Left Foot,Normal,Off T,0.10591905,0
+3941022,Round of 16,Knockout,2,53,Austria,Stefan Posch,108.2,50.3,From Throw In,Open Play,Right Foot,Half Volley,Blocked,0.06528039,0
+3941022,Round of 16,Knockout,2,56,Turkey,Ferdi Erenay Kadıoğlu,109.5,25.2,Regular Play,Open Play,Right Foot,Normal,Blocked,0.050657645,0
+3941022,Round of 16,Knockout,2,58,Turkey,Merih Demiral,116.9,44.8,From Corner,Open Play,Head,Normal,Goal,0.1547648,1
+3941022,Round of 16,Knockout,2,65,Austria,Stefan Posch,113.1,41.9,From Corner,Open Play,Head,Normal,Wayward,0.11622289,0
+3941022,Round of 16,Knockout,2,65,Austria,Michael Gregoritsch,116.2,36.5,From Corner,Open Play,Left Foot,Half Volley,Goal,0.5777065,1
+3941022,Round of 16,Knockout,2,68,Austria,Michael Gregoritsch,109.4,39.1,Regular Play,Open Play,Head,Normal,Saved,0.098569036,0
+3941022,Round of 16,Knockout,2,73,Austria,Florian Grillitsch,96.4,47.7,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.024146283,0
+3941022,Round of 16,Knockout,2,74,Austria,Florian Grillitsch,94.4,51.1,From Throw In,Open Play,Right Foot,Normal,Saved,0.024710217,0
+3941022,Round of 16,Knockout,2,74,Austria,Marko Arnautović,96.7,38.5,From Counter,Open Play,Right Foot,Normal,Blocked,0.030356593,0
+3941022,Round of 16,Knockout,2,83,Austria,Marcel Sabitzer,99.8,52.9,Regular Play,Open Play,Left Foot,Half Volley,Wayward,0.02972567,0
+3941022,Round of 16,Knockout,2,83,Austria,Christoph Baumgartner,114.1,37.5,Regular Play,Open Play,Head,Normal,Off T,0.24289556,0
+3941022,Round of 16,Knockout,2,85,Austria,Christoph Baumgartner,110.5,43.6,From Corner,Open Play,Head,Normal,Off T,0.0522076,0
+3941022,Round of 16,Knockout,2,90,Austria,Michael Gregoritsch,112.6,42.5,From Throw In,Open Play,Head,Normal,Blocked,0.101370536,0
+3941022,Round of 16,Knockout,2,93,Turkey,Barış Alper Yılmaz,102.8,35.9,From Counter,Open Play,Right Foot,Normal,Saved,0.10791902,0
+3941022,Round of 16,Knockout,2,94,Austria,Christoph Baumgartner,113.9,42.7,Regular Play,Open Play,Head,Normal,Saved,0.23239474,0
+3941021,Round of 16,Knockout,1,5,Netherlands,Xavi Simons,95.3,18.1,From Throw In,Open Play,Right Foot,Normal,Saved,0.008267852,0
+3941021,Round of 16,Knockout,1,13,Romania,Dennis Man,99.0,48.2,Regular Play,Open Play,Left Foot,Normal,Off T,0.03920482,0
+3941021,Round of 16,Knockout,1,16,Netherlands,Stefan de Vrij,111.8,40.0,From Corner,Open Play,Head,Normal,Blocked,0.07967252,0
+3941021,Round of 16,Knockout,1,17,Netherlands,Nathan Aké,108.7,35.3,From Corner,Open Play,Head,Normal,Wayward,0.033201255,0
+3941021,Round of 16,Knockout,1,19,Netherlands,Cody Mathès Gakpo,107.5,24.9,From Corner,Open Play,Right Foot,Normal,Goal,0.046985872,1
+3941021,Round of 16,Knockout,1,20,Romania,Ianis Hagi,96.2,17.6,From Kick Off,Open Play,Right Foot,Normal,Off T,0.007178938,0
+3941021,Round of 16,Knockout,1,23,Romania,Dennis Man,107.9,38.5,Regular Play,Open Play,Left Foot,Normal,Off T,0.10886951,0
+3941021,Round of 16,Knockout,1,25,Netherlands,Tijjani Reijnders,101.2,41.1,From Goal Kick,Open Play,Right Foot,Half Volley,Blocked,0.052920066,0
+3941021,Round of 16,Knockout,1,25,Netherlands,Stefan de Vrij,112.9,46.5,From Corner,Open Play,Head,Normal,Off T,0.0656883,0
+3941021,Round of 16,Knockout,1,42,Netherlands,Memphis Depay,119.2,79.2,From Corner,Corner,Right Foot,Normal,Off T,0.00018,0
+3941021,Round of 16,Knockout,1,43,Netherlands,Xavi Simons,110.1,39.2,Regular Play,Open Play,Right Foot,Normal,Off T,0.14239058,0
+3941021,Round of 16,Knockout,1,46,Romania,Denis Mihai Drăguş,99.5,38.3,Regular Play,Open Play,Right Foot,Normal,Saved,0.056796633,0
+3941021,Round of 16,Knockout,2,49,Netherlands,Tijjani Reijnders,101.2,41.0,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.09582185,0
+3941021,Round of 16,Knockout,2,49,Netherlands,Donyell Malen,113.0,42.2,From Free Kick,Open Play,Head,Normal,Off T,0.14581987,0
+3941021,Round of 16,Knockout,2,53,Netherlands,Donyell Malen,110.6,49.7,From Throw In,Open Play,Right Foot,Normal,Wayward,0.22304013,0
+3941021,Round of 16,Knockout,2,53,Netherlands,Memphis Depay,114.0,38.3,From Throw In,Open Play,Right Foot,Half Volley,Blocked,0.3079616,0
+3941021,Round of 16,Knockout,2,56,Netherlands,Tijjani Reijnders,96.4,38.6,Regular Play,Open Play,Right Foot,Normal,Off T,0.03629456,0
+3941021,Round of 16,Knockout,2,57,Netherlands,Virgil van Dijk,109.6,39.8,From Corner,Open Play,Head,Normal,Post,0.06589584,0
+3941021,Round of 16,Knockout,2,58,Netherlands,Cody Mathès Gakpo,112.5,27.9,Regular Play,Open Play,Right Foot,Half Volley,Saved,0.11165685,0
+3941021,Round of 16,Knockout,2,59,Romania,Denis Mihai Drăguş,104.2,47.5,From Keeper,Open Play,Right Foot,Normal,Blocked,0.05565119,0
+3941021,Round of 16,Knockout,2,61,Netherlands,Cody Mathès Gakpo,97.1,47.3,From Counter,Open Play,Right Foot,Normal,Saved,0.0472151,0
+3941021,Round of 16,Knockout,2,62,Netherlands,Nathan Aké,111.4,47.2,From Corner,Open Play,Head,Normal,Wayward,0.07373578,0
+3941021,Round of 16,Knockout,2,67,Netherlands,Memphis Depay,94.3,33.1,From Free Kick,Free Kick,Right Foot,Normal,Off T,0.061553013,0
+3941021,Round of 16,Knockout,2,72,Netherlands,Joey Veerman,114.2,28.3,Regular Play,Open Play,Right Foot,Normal,Off T,0.11710371,0
+3941021,Round of 16,Knockout,2,78,Netherlands,Memphis Depay,108.3,25.7,Regular Play,Open Play,Right Foot,Normal,Blocked,0.028539894,0
+3941021,Round of 16,Knockout,2,79,Netherlands,Cody Mathès Gakpo,106.1,51.7,From Counter,Open Play,Right Foot,Normal,Blocked,0.062258154,0
+3941021,Round of 16,Knockout,2,82,Netherlands,Donyell Malen,115.6,36.0,From Throw In,Open Play,Right Foot,Normal,Goal,0.39829126,1
+3941021,Round of 16,Knockout,2,84,Netherlands,Memphis Depay,112.2,27.4,Regular Play,Open Play,Right Foot,Normal,Off T,0.070296794,0
+3941021,Round of 16,Knockout,2,92,Netherlands,Donyell Malen,104.2,33.2,From Counter,Open Play,Right Foot,Normal,Goal,0.35144565,1
+3941020,Round of 16,Knockout,1,4,Portugal,Rúben Santos Gato Alves Dias,114.4,52.5,From Corner,Open Play,Left Foot,Half Volley,Off T,0.048859816,0
+3941020,Round of 16,Knockout,1,30,Portugal,Cristiano Ronaldo dos Santos Aveiro,111.7,41.6,From Throw In,Open Play,Head,Normal,Saved,0.07103491,0
+3941020,Round of 16,Knockout,1,33,Portugal,Cristiano Ronaldo dos Santos Aveiro,96.9,35.6,From Free Kick,Free Kick,Right Foot,Normal,Off T,0.08345447,0
+3941020,Round of 16,Knockout,1,38,Portugal,Cristiano Ronaldo dos Santos Aveiro,105.0,10.5,From Free Kick,Free Kick,Right Foot,Normal,Off T,0.0067048697,0
+3941020,Round of 16,Knockout,1,43,Slovenia,Benjamin Šeško,89.8,31.3,Regular Play,Open Play,Right Foot,Normal,Saved,0.03214056,0
+3941020,Round of 16,Knockout,1,44,Slovenia,Jaka Bijol,116.0,29.4,From Corner,Open Play,Head,Normal,Off T,0.036003575,0
+3941020,Round of 16,Knockout,1,47,Portugal,João Maria Lobo Alves Palhinha Gonçalves,98.7,40.3,Regular Play,Open Play,Right Foot,Normal,Off T,0.06763536,0
+3941020,Round of 16,Knockout,2,46,Portugal,Bernardo Mota Veiga de Carvalho e Silva,105.5,48.4,From Free Kick,Open Play,Left Foot,Half Volley,Off T,0.061536763,0
+3941020,Round of 16,Knockout,2,48,Slovenia,Timi Elšnik,111.7,25.4,From Corner,Open Play,Left Foot,Volley,Saved Off Target,0.030757122,0
+3941020,Round of 16,Knockout,2,51,Portugal,Vitor Machado Ferreira,91.9,22.4,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.00635036,0
+3941020,Round of 16,Knockout,2,54,Portugal,Cristiano Ronaldo dos Santos Aveiro,95.8,44.3,From Free Kick,Free Kick,Right Foot,Normal,Saved,0.07588849,0
+3941020,Round of 16,Knockout,2,56,Portugal,Vitor Machado Ferreira,106.5,42.7,Regular Play,Open Play,Right Foot,Normal,Blocked,0.0891514,0
+3941020,Round of 16,Knockout,2,57,Portugal,Vitor Machado Ferreira,100.8,38.4,From Corner,Open Play,Left Foot,Half Volley,Blocked,0.052142147,0
+3941020,Round of 16,Knockout,2,58,Portugal,João Maria Lobo Alves Palhinha Gonçalves,107.5,45.5,From Corner,Open Play,Head,Normal,Wayward,0.037417345,0
+3941020,Round of 16,Knockout,2,58,Slovenia,Adam Gnezda Čerin,99.4,27.1,From Throw In,Open Play,Right Foot,Half Volley,Off T,0.020967843,0
+3941020,Round of 16,Knockout,2,60,Slovenia,Benjamin Šeško,104.4,30.4,From Counter,Open Play,Left Foot,Normal,Off T,0.25142625,0
+3941020,Round of 16,Knockout,2,71,Portugal,Cristiano Ronaldo dos Santos Aveiro,88.9,37.9,From Free Kick,Free Kick,Right Foot,Normal,Off T,0.029365536,0
+3941020,Round of 16,Knockout,2,88,Portugal,Cristiano Ronaldo dos Santos Aveiro,108.9,27.4,Regular Play,Open Play,Left Foot,Normal,Saved,0.093401864,0
+3941020,Round of 16,Knockout,3,91,Portugal,Bruno Miguel Borges Fernandes,86.6,24.3,From Throw In,Open Play,Right Foot,Normal,Blocked,0.0052186823,0
+3941020,Round of 16,Knockout,3,94,Slovenia,Benjamin Verbič,96.9,33.5,From Goal Kick,Open Play,Right Foot,Normal,Blocked,0.04497154,0
+3941020,Round of 16,Knockout,3,95,Slovenia,Jon Gorenc Stankovič,101.4,50.6,From Corner,Open Play,Left Foot,Half Volley,Off T,0.039114628,0
+3941020,Round of 16,Knockout,3,99,Portugal,Diogo José Teixeira da Silva,112.9,46.6,From Corner,Open Play,Head,Normal,Saved,0.07446987,0
+3941020,Round of 16,Knockout,3,104,Portugal,Cristiano Ronaldo dos Santos Aveiro,108.1,40.1,Other,Penalty,Right Foot,Normal,Saved to Post,0.7835,0
+3941020,Round of 16,Knockout,4,107,Portugal,João Maria Lobo Alves Palhinha Gonçalves,107.5,47.3,From Free Kick,Open Play,Head,Normal,Saved,0.050350625,0
+3941020,Round of 16,Knockout,4,107,Portugal,Kléper Laveran Lima Ferreira,111.3,45.2,From Corner,Open Play,Head,Normal,Blocked,0.050621446,0
+3941020,Round of 16,Knockout,4,111,Slovenia,Josip Iličić,95.3,28.0,From Free Kick,Free Kick,Left Foot,Normal,Blocked,0.045270752,0
+3941020,Round of 16,Knockout,4,114,Slovenia,Benjamin Šeško,98.6,32.8,From Counter,Open Play,Right Foot,Normal,Saved,0.17587057,0
+3941020,Round of 16,Knockout,4,114,Slovenia,Žan Celar,93.7,32.8,Regular Play,Open Play,Right Foot,Volley,Wayward,0.039013498,0
+3941020,Round of 16,Knockout,4,119,Portugal,Cristiano Ronaldo dos Santos Aveiro,107.5,34.4,From Corner,Open Play,Head,Normal,Blocked,0.022550302,0
+3941020,Round of 16,Knockout,4,119,Portugal,Rúben Diogo Da Silva Neves,86.6,41.9,From Corner,Open Play,Right Foot,Volley,Off T,0.01152262,0
+3941018,Round of 16,Knockout,1,1,Spain,Fabián Ruiz Peña,95.1,40.3,Regular Play,Open Play,Left Foot,Normal,Blocked,0.03403919,0
+3941018,Round of 16,Knockout,1,4,Spain,Pedro González López,109.5,47.0,Regular Play,Open Play,Left Foot,Normal,Saved,0.2088165,0
+3941018,Round of 16,Knockout,1,5,Spain,Fabián Ruiz Peña,110.9,32.9,Regular Play,Open Play,Head,Normal,Blocked,0.0355224,0
+3941018,Round of 16,Knockout,1,9,Spain,Daniel Carvajal Ramos,113.4,30.1,From Corner,Open Play,Head,Normal,Saved,0.047663942,0
+3941018,Round of 16,Knockout,1,10,Spain,Nicholas Williams Arthuer,100.2,33.1,From Throw In,Open Play,Right Foot,Normal,Blocked,0.04628006,0
+3941018,Round of 16,Knockout,1,12,Spain,Fabián Ruiz Peña,103.6,48.1,From Corner,Open Play,Left Foot,Normal,Blocked,0.068191275,0
+3941018,Round of 16,Knockout,1,12,Spain,Nicholas Williams Arthuer,109.8,23.8,From Corner,Open Play,Right Foot,Normal,Blocked,0.02863869,0
+3941018,Round of 16,Knockout,1,15,Spain,Aymeric Laporte,111.8,34.6,From Corner,Open Play,Head,Normal,Blocked,0.05098217,0
+3941018,Round of 16,Knockout,1,21,Spain,Fabián Ruiz Peña,103.7,54.8,Regular Play,Open Play,Left Foot,Half Volley,Saved,0.030612372,0
+3941018,Round of 16,Knockout,1,25,Spain,Rodrigo Hernández Cascante,87.6,30.5,From Throw In,Open Play,Right Foot,Normal,Blocked,0.016834991,0
+3941018,Round of 16,Knockout,1,26,Spain,Pedro González López,102.1,31.3,Regular Play,Open Play,Left Foot,Half Volley,Off T,0.06233343,0
+3941018,Round of 16,Knockout,1,28,Spain,Aymeric Laporte,86.4,29.1,From Throw In,Open Play,Left Foot,Normal,Off T,0.006787614,0
+3941018,Round of 16,Knockout,1,29,Georgia,Giorgi Kochorashvili,99.6,43.4,Regular Play,Open Play,Right Foot,Normal,Blocked,0.050696027,0
+3941018,Round of 16,Knockout,1,30,Spain,Lamine Yamal Nasraoui Ebana,94.3,48.5,Regular Play,Open Play,Left Foot,Normal,Blocked,0.031005034,0
+3941018,Round of 16,Knockout,1,34,Spain,Marc Cucurella Saseta,96.3,28.4,From Goal Kick,Open Play,Left Foot,Normal,Saved,0.015615603,0
+3941018,Round of 16,Knockout,1,37,Spain,Nicholas Williams Arthuer,113.4,27.4,Regular Play,Open Play,Right Foot,Normal,Saved,0.042119805,0
+3941018,Round of 16,Knockout,1,38,Spain,Rodrigo Hernández Cascante,102.1,36.2,Regular Play,Open Play,Left Foot,Normal,Goal,0.06652527,1
+3941018,Round of 16,Knockout,1,40,Georgia,Giorgi Kochorashvili,53.8,38.5,From Kick Off,Open Play,Right Foot,Lob,Off T,0.0040819473,0
+3941018,Round of 16,Knockout,1,46,Spain,Lamine Yamal Nasraoui Ebana,92.7,49.6,From Throw In,Open Play,Left Foot,Normal,Blocked,0.015696,0
+3941018,Round of 16,Knockout,2,45,Spain,Fabián Ruiz Peña,96.2,46.3,From Counter,Open Play,Right Foot,Normal,Off T,0.059734892,0
+3941018,Round of 16,Knockout,2,47,Georgia,Khvicha Kvaratskhelia,57.4,28.1,From Counter,Open Play,Left Foot,Normal,Off T,0.0055915527,0
+3941018,Round of 16,Knockout,2,50,Spain,Lamine Yamal Nasraoui Ebana,99.6,43.0,From Free Kick,Free Kick,Left Foot,Normal,Saved,0.08360341,0
+3941018,Round of 16,Knockout,2,50,Spain,Fabián Ruiz Peña,115.6,35.6,From Free Kick,Open Play,Head,Normal,Goal,0.29910773,1
+3941018,Round of 16,Knockout,2,52,Spain,Lamine Yamal Nasraoui Ebana,101.0,47.7,Regular Play,Open Play,Left Foot,Normal,Off T,0.07618404,0
+3941018,Round of 16,Knockout,2,54,Spain,Álvaro Borja Morata Martín,94.8,37.3,Regular Play,Open Play,Right Foot,Normal,Off T,0.046154205,0
+3941018,Round of 16,Knockout,2,59,Spain,Daniel Olmo Carvajal,95.6,45.7,From Corner,Open Play,Right Foot,Normal,Blocked,0.030945767,0
+3941018,Round of 16,Knockout,2,60,Spain,Daniel Olmo Carvajal,101.6,49.4,Regular Play,Open Play,Right Foot,Normal,Wayward,0.071499854,0
+3941018,Round of 16,Knockout,2,62,Spain,Lamine Yamal Nasraoui Ebana,104.9,41.5,Regular Play,Open Play,Left Foot,Normal,Off T,0.075688556,0
+3941018,Round of 16,Knockout,2,67,Georgia,Heorhii Tsitaishvili,108.4,23.4,Regular Play,Open Play,Left Foot,Normal,Off T,0.052708115,0
+3941018,Round of 16,Knockout,2,69,Spain,Fabián Ruiz Peña,93.3,30.5,From Goal Kick,Open Play,Left Foot,Normal,Off T,0.024543561,0
+3941018,Round of 16,Knockout,2,74,Spain,Nicholas Williams Arthuer,111.2,29.5,From Counter,Open Play,Right Foot,Normal,Goal,0.21495746,1
+3941018,Round of 16,Knockout,2,76,Spain,Daniel Olmo Carvajal,108.3,38.6,Regular Play,Open Play,Right Foot,Normal,Saved,0.26680577,0
+3941018,Round of 16,Knockout,2,79,Spain,Lamine Yamal Nasraoui Ebana,114.8,47.3,From Keeper,Open Play,Left Foot,Normal,Saved,0.2859731,0
+3941018,Round of 16,Knockout,2,81,Spain,Lamine Yamal Nasraoui Ebana,107.6,49.0,Regular Play,Open Play,Left Foot,Normal,Off T,0.08169625,0
+3941018,Round of 16,Knockout,2,82,Spain,Daniel Olmo Carvajal,102.3,38.5,Regular Play,Open Play,Left Foot,Normal,Goal,0.1281342,1
+3941018,Round of 16,Knockout,2,89,Spain,Nicholas Williams Arthuer,104.8,29.5,From Keeper,Open Play,Right Foot,Normal,Blocked,0.06438794,0
+3941018,Round of 16,Knockout,2,89,Spain,Daniel Olmo Carvajal,99.5,41.3,From Keeper,Open Play,Right Foot,Normal,Saved,0.053031437,0
+3941018,Round of 16,Knockout,2,91,Spain,Daniel Olmo Carvajal,114.6,50.7,Regular Play,Open Play,Right Foot,Half Volley,Blocked,0.061232504,0
+3941018,Round of 16,Knockout,2,92,Spain,Rodrigo Hernández Cascante,106.0,40.5,From Free Kick,Open Play,Head,Normal,Off T,0.033381354,0
+3941017,Round of 16,Knockout,1,3,Slovakia,David Strelec,107.3,35.8,From Free Kick,Open Play,Right Foot,Volley,Wayward,0.092393875,0
+3941017,Round of 16,Knockout,1,7,Slovakia,Lukáš Haraslín,101.0,34.2,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.053368397,0
+3941017,Round of 16,Knockout,1,8,England,Kieran Trippier,102.8,29.9,From Goal Kick,Open Play,Right Foot,Normal,Off T,0.08902558,0
+3941017,Round of 16,Knockout,1,11,Slovakia,Lukáš Haraslín,107.1,32.1,From Goal Kick,Open Play,Right Foot,Normal,Blocked,0.079396516,0
+3941017,Round of 16,Knockout,1,22,England,Harry Kane,111.7,46.4,Regular Play,Open Play,Head,Normal,Blocked,0.051736627,0
+3941017,Round of 16,Knockout,1,23,England,Kobbie Mainoo,97.3,46.8,From Corner,Open Play,Right Foot,Volley,Off T,0.030446114,0
+3941017,Round of 16,Knockout,1,24,Slovakia,Ivan Schranz,113.3,44.7,From Goal Kick,Open Play,Right Foot,Normal,Goal,0.52801526,1
+3941017,Round of 16,Knockout,1,38,England,Declan Rice,111.3,46.9,From Free Kick,Open Play,Head,Normal,Blocked,0.04069054,0
+3941017,Round of 16,Knockout,1,47,England,Kobbie Mainoo,97.4,34.3,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.043453604,0
+3941017,Round of 16,Knockout,1,47,England,Bukayo Saka,92.1,46.0,From Corner,Open Play,Left Foot,Normal,Blocked,0.026043994,0
+3941017,Round of 16,Knockout,2,51,England,Harry Kane,104.9,32.5,From Counter,Open Play,Right Foot,Normal,Blocked,0.10859543,0
+3941017,Round of 16,Knockout,2,53,Slovakia,David Strelec,62.7,30.6,Regular Play,Open Play,Left Foot,Lob,Off T,0.028537394,0
+3941017,Round of 16,Knockout,2,58,England,Jude Bellingham,111.7,40.2,Regular Play,Open Play,Head,Normal,Blocked,0.08132238,0
+3941017,Round of 16,Knockout,2,60,England,Phil Foden,99.1,25.5,From Free Kick,Free Kick,Left Foot,Normal,Blocked,0.054180622,0
+3941017,Round of 16,Knockout,2,77,England,Harry Kane,111.7,39.5,From Free Kick,Open Play,Head,Normal,Off T,0.16138653,0
+3941017,Round of 16,Knockout,2,80,England,Declan Rice,93.5,36.7,Regular Play,Open Play,Right Foot,Normal,Post,0.026050739,0
+3941017,Round of 16,Knockout,2,80,England,Harry Kane,107.4,40.0,Regular Play,Open Play,Right Foot,Volley,Off T,0.12184181,0
+3941017,Round of 16,Knockout,2,86,Slovakia,Stanislav Lobotka,89.4,45.1,Regular Play,Open Play,Right Foot,Normal,Saved,0.021908578,0
+3941017,Round of 16,Knockout,2,94,England,Jude Bellingham,110.1,40.9,From Throw In,Open Play,Right Foot,Overhead Kick,Goal,0.103242844,1
+3941017,Round of 16,Knockout,3,90,England,Eberechi Eze,96.5,37.6,From Free Kick,Open Play,Right Foot,Volley,Wayward,0.028122703,0
+3941017,Round of 16,Knockout,3,90,England,Harry Kane,116.2,42.1,From Free Kick,Open Play,Head,Normal,Goal,0.49724415,1
+3941017,Round of 16,Knockout,3,104,Slovakia,Peter Pekarík,114.9,42.3,From Free Kick,Open Play,Other,Normal,Off T,0.5063636,0
+3941017,Round of 16,Knockout,4,106,Slovakia,Matúš Bero,94.0,56.4,From Throw In,Open Play,Right Foot,Half Volley,Wayward,0.014195163,0
+3941017,Round of 16,Knockout,4,110,Slovakia,Ľubomír Tupta,88.8,47.2,From Free Kick,Free Kick,Right Foot,Normal,Off T,0.02863606,0
+3941017,Round of 16,Knockout,4,116,Slovakia,Róbert Boženík,115.1,57.3,From Throw In,Open Play,Right Foot,Normal,Off T,0.008433037,0
+3941017,Round of 16,Knockout,4,118,Slovakia,Dávid Hancko,112.1,35.7,Regular Play,Open Play,Head,Normal,Off T,0.0678651,0
+3941017,Round of 16,Knockout,4,119,Slovakia,Milan Škriniar,111.9,36.3,Regular Play,Open Play,Head,Normal,Blocked,0.07292546,0
+3941017,Round of 16,Knockout,4,120,England,Ivan Toney,99.9,42.1,Regular Play,Open Play,Right Foot,Normal,Off T,0.123356834,0
+3941017,Round of 16,Knockout,4,120,Slovakia,Dávid Hancko,107.2,40.3,From Goal Kick,Open Play,Head,Normal,Saved,0.045808684,0
+3930182,Group Stage,Group,1,15,Denmark,Alexander Hartmann Bah,112.0,43.3,Regular Play,Open Play,Head,Normal,Off T,0.18430655,0
+3930182,Group Stage,Group,1,20,Denmark,Christian Dannemann Eriksen,94.6,37.4,Regular Play,Open Play,Right Foot,Normal,Saved,0.05411584,0
+3930182,Group Stage,Group,1,21,Denmark,Christian Dannemann Eriksen,108.8,22.8,From Corner,Open Play,Right Foot,Normal,Blocked,0.012576064,0
+3930182,Group Stage,Group,1,28,Serbia,Aleksandar Mitrović,110.4,40.1,From Throw In,Open Play,Head,Normal,Blocked,0.061910562,0
+3930182,Group Stage,Group,1,31,Denmark,Rasmus Winther Højlund,104.1,55.1,From Corner,Open Play,Left Foot,Normal,Saved,0.04584343,0
+3930182,Group Stage,Group,1,38,Denmark,Jonas Older Wind,103.5,39.6,From Free Kick,Open Play,Right Foot,Half Volley,Off T,0.10859825,0
+3930182,Group Stage,Group,2,50,Denmark,Andreas Skov Olsen,105.4,55.7,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.03971446,0
+3930182,Group Stage,Group,2,59,Denmark,Andreas Christensen,91.2,33.8,Regular Play,Open Play,Right Foot,Normal,Off T,0.020697463,0
+3930182,Group Stage,Group,2,61,Denmark,Morten Hjulmand,91.8,48.8,Regular Play,Open Play,Right Foot,Normal,Off T,0.021786047,0
+3930182,Group Stage,Group,2,64,Denmark,Jannik Vestergaard,110.1,37.1,From Corner,Open Play,Head,Normal,Saved,0.045023,0
+3930182,Group Stage,Group,2,66,Denmark,Morten Hjulmand,89.0,29.3,Regular Play,Open Play,Right Foot,Normal,Off T,0.01887132,0
+3930182,Group Stage,Group,2,80,Serbia,Aleksandar Mitrović,107.4,23.8,From Throw In,Open Play,Right Foot,Normal,Off T,0.031952977,0
+3930182,Group Stage,Group,2,82,Serbia,Aleksandar Mitrović,110.9,34.6,Regular Play,Open Play,Head,Normal,Wayward,0.06519839,0
+3930182,Group Stage,Group,2,88,Serbia,Dušan Vlahović,106.9,46.4,From Free Kick,Open Play,Head,Normal,Off T,0.060776833,0
+3930182,Group Stage,Group,2,91,Serbia,Sergej Milinković-Savić,101.3,42.6,From Throw In,Open Play,Right Foot,Normal,Saved,0.10460368,0
+3930179,Group Stage,Group,1,11,Spain,Mikel Merino Zazón,107.3,33.1,Regular Play,Open Play,Head,Normal,Saved,0.025040166,0
+3930179,Group Stage,Group,1,11,Spain,José Luis Sanmartín Mato,107.6,38.7,From Corner,Open Play,Head,Normal,Off T,0.060585164,0
+3930179,Group Stage,Group,1,12,Spain,Ferrán Torres García,107.5,53.5,Regular Play,Open Play,Left Foot,Normal,Goal,0.10358183,1
+3930179,Group Stage,Group,1,20,Spain,Daniel Olmo Carvajal,96.3,57.9,Regular Play,Open Play,Right Foot,Normal,Off T,0.0103651,0
+3930179,Group Stage,Group,1,25,Spain,Daniel Vivian Moreno,109.7,40.6,From Corner,Open Play,Head,Normal,Wayward,0.046571102,0
+3930179,Group Stage,Group,1,35,Spain,Daniel Olmo Carvajal,113.0,47.4,From Corner,Open Play,Right Foot,Normal,Blocked,0.10403911,0
+3930179,Group Stage,Group,1,40,Spain,Ferrán Torres García,109.6,50.2,From Throw In,Open Play,Head,Normal,Off T,0.030360926,0
+3930179,Group Stage,Group,1,43,Spain,Mikel Merino Zazón,107.1,33.1,From Corner,Open Play,Left Foot,Normal,Off T,0.100341134,0
+3930179,Group Stage,Group,1,44,Albania,Kristjan Asllani,95.6,37.2,From Goal Kick,Open Play,Right Foot,Normal,Saved,0.027896741,0
+3930179,Group Stage,Group,1,45,Spain,José Luis Sanmartín Mato,104.0,24.3,From Keeper,Open Play,Right Foot,Normal,Off T,0.014968767,0
+3930179,Group Stage,Group,2,46,Spain,José Luis Sanmartín Mato,110.4,36.2,From Kick Off,Open Play,Left Foot,Volley,Off T,0.06717369,0
+3930179,Group Stage,Group,2,47,Spain,Mikel Oyarzabal Ugarte,108.6,44.8,From Counter,Open Play,Left Foot,Normal,Saved,0.18723619,0
+3930179,Group Stage,Group,2,49,Albania,Kristjan Asllani,96.6,33.2,Regular Play,Open Play,Right Foot,Normal,Blocked,0.044980317,0
+3930179,Group Stage,Group,2,49,Spain,Daniel Olmo Carvajal,61.0,43.8,Regular Play,Open Play,Right Foot,Lob,Off T,0.006101164,0
+3930179,Group Stage,Group,2,63,Albania,Armando Broja,105.7,48.1,From Free Kick,Open Play,Right Foot,Half Volley,Saved,0.117052965,0
+3930179,Group Stage,Group,2,64,Albania,Kristjan Asllani,95.7,31.3,From Throw In,Open Play,Left Foot,Normal,Blocked,0.030892402,0
+3930179,Group Stage,Group,2,68,Albania,Jasir Asani,96.6,62.0,Regular Play,Open Play,Left Foot,Normal,Saved,0.008626999,0
+3930179,Group Stage,Group,2,75,Spain,Fermin Lopez Marin,95.9,60.5,Regular Play,Open Play,Right Foot,Normal,Wayward,0.008684722,0
+3930179,Group Stage,Group,2,76,Spain,Fermin Lopez Marin,97.4,48.1,Regular Play,Open Play,Left Foot,Normal,Blocked,0.02939205,0
+3930179,Group Stage,Group,2,76,Albania,Kristjan Asllani,98.4,23.9,Regular Play,Open Play,Left Foot,Normal,Off T,0.025797911,0
+3930179,Group Stage,Group,2,77,Albania,Medon Berisha,94.4,46.8,Regular Play,Open Play,Right Foot,Normal,Blocked,0.03180046,0
+3930179,Group Stage,Group,2,78,Spain,Daniel Olmo Carvajal,107.7,27.1,Regular Play,Open Play,Right Foot,Normal,Blocked,0.06142092,0
+3930179,Group Stage,Group,2,79,Spain,Álvaro Borja Morata Martín,113.8,35.1,From Corner,Open Play,Head,Normal,Off T,0.09585059,0
+3930179,Group Stage,Group,2,83,Albania,Arbër Hoxha,111.0,26.6,Regular Play,Open Play,Right Foot,Normal,Off T,0.05797654,0
+3930179,Group Stage,Group,2,91,Albania,Berat Djimsiti,109.2,44.2,From Free Kick,Open Play,Head,Normal,Wayward,0.04627785,0
+3930179,Group Stage,Group,2,91,Albania,Armando Broja,108.8,40.8,From Free Kick,Open Play,Right Foot,Normal,Saved,0.111852095,0
+3940983,Round of 16,Knockout,1,6,Germany,Joshua Kimmich,91.2,49.7,Regular Play,Open Play,Right Foot,Normal,Saved,0.024539126,0
+3940983,Round of 16,Knockout,1,6,Germany,Nico Schlotterbeck,110.3,32.0,From Corner,Open Play,Head,Normal,Saved,0.029666193,0
+3940983,Round of 16,Knockout,1,9,Germany,Kai Havertz,107.1,28.1,From Throw In,Open Play,Left Foot,Volley,Saved,0.07374886,0
+3940983,Round of 16,Knockout,1,10,Germany,Robert Andrich,110.5,37.7,From Corner,Open Play,Head,Normal,Saved,0.054684527,0
+3940983,Round of 16,Knockout,1,12,Germany,Jamal Musiala,90.2,42.2,From Throw In,Open Play,Right Foot,Normal,Off T,0.024523731,0
+3940983,Round of 16,Knockout,1,15,Germany,Toni Kroos,92.3,36.2,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.056089107,0
+3940983,Round of 16,Knockout,1,20,Denmark,Christian Dannemann Eriksen,101.0,40.2,Regular Play,Open Play,Right Foot,Normal,Blocked,0.12234442,0
+3940983,Round of 16,Knockout,1,23,Denmark,Joakim Mæhle,112.5,27.4,From Free Kick,Open Play,Left Foot,Normal,Off T,0.092478566,0
+3940983,Round of 16,Knockout,1,30,Denmark,Christian Dannemann Eriksen,100.8,38.0,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.08993592,0
+3940983,Round of 16,Knockout,1,32,Denmark,Rasmus Winther Højlund,105.9,20.0,Regular Play,Open Play,Left Foot,Normal,Blocked,0.008721689,0
+3940983,Round of 16,Knockout,1,41,Germany,Kai Havertz,111.5,39.7,From Free Kick,Open Play,Head,Normal,Saved,0.13610949,0
+3940983,Round of 16,Knockout,1,41,Germany,Nico Schlotterbeck,112.3,31.4,From Free Kick,Open Play,Head,Normal,Off T,0.039883997,0
+3940983,Round of 16,Knockout,1,46,Denmark,Rasmus Winther Højlund,115.0,51.7,From Throw In,Open Play,Right Foot,Normal,Off T,0.061353974,0
+3940983,Round of 16,Knockout,1,49,Denmark,Rasmus Winther Højlund,108.2,37.4,Regular Play,Open Play,Left Foot,Normal,Saved,0.48120555,0
+3940983,Round of 16,Knockout,2,52,Germany,Kai Havertz,108.0,40.0,Other,Penalty,Left Foot,Normal,Goal,0.7835,1
+3940983,Round of 16,Knockout,2,58,Germany,Kai Havertz,108.9,31.0,Regular Play,Open Play,Left Foot,Lob,Off T,0.42521873,0
+3940983,Round of 16,Knockout,2,65,Denmark,Rasmus Winther Højlund,105.6,30.8,Regular Play,Open Play,Left Foot,Normal,Saved,0.059370115,0
+3940983,Round of 16,Knockout,2,67,Germany,Jamal Musiala,110.2,28.9,Regular Play,Open Play,Right Foot,Normal,Goal,0.25639373,1
+3940983,Round of 16,Knockout,2,76,Denmark,Joachim Andersen,114.2,33.2,From Corner,Open Play,Head,Normal,Wayward,0.0607214,0
+3940983,Round of 16,Knockout,2,78,Germany,Joshua Kimmich,48.1,47.9,Regular Play,Open Play,Right Foot,Normal,Wayward,0.0027235784,0
+3940983,Round of 16,Knockout,2,82,Denmark,Pierre-Emile Højbjerg,94.3,43.0,Regular Play,Open Play,Right Foot,Normal,Blocked,0.03581329,0
+3940983,Round of 16,Knockout,2,88,Germany,Benjamin Henrichs,97.7,22.4,Regular Play,Open Play,Right Foot,Normal,Off T,0.018572439,0
+3940983,Round of 16,Knockout,2,89,Germany,Florian Wirtz,101.4,45.0,Regular Play,Open Play,Left Foot,Normal,Saved,0.11136572,0
+3940983,Round of 16,Knockout,2,93,Denmark,Jannik Vestergaard,106.8,42.2,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.061550424,0
+3940983,Round of 16,Knockout,2,94,Germany,Kai Havertz,106.6,29.6,From Counter,Open Play,Left Foot,Normal,Saved,0.18960205,0
+3940878,Round of 16,Knockout,1,11,Switzerland,Dan Ndoye,108.4,51.9,Regular Play,Open Play,Right Foot,Volley,Wayward,0.04959083,0
+3940878,Round of 16,Knockout,1,23,Switzerland,Breel-Donald Embolo,106.4,30.3,Regular Play,Open Play,Right Foot,Half Volley,Saved,0.19980636,0
+3940878,Round of 16,Knockout,1,23,Switzerland,Dan Ndoye,108.0,50.3,Regular Play,Open Play,Left Foot,Normal,Blocked,0.037947614,0
+3940878,Round of 16,Knockout,1,23,Switzerland,Remo Freuler,94.4,42.5,Regular Play,Open Play,Right Foot,Normal,Blocked,0.029872663,0
+3940878,Round of 16,Knockout,1,25,Switzerland,Breel-Donald Embolo,93.7,36.4,Regular Play,Open Play,Left Foot,Normal,Blocked,0.028032592,0
+3940878,Round of 16,Knockout,1,25,Italy,Federico Chiesa,109.2,27.3,Regular Play,Open Play,Right Foot,Normal,Blocked,0.060102012,0
+3940878,Round of 16,Knockout,1,27,Switzerland,Dan Ndoye,108.7,53.7,Regular Play,Open Play,Right Foot,Normal,Blocked,0.03514188,0
+3940878,Round of 16,Knockout,1,30,Switzerland,Fabian Lukas Schär,108.1,55.0,Regular Play,Open Play,Left Foot,Normal,Blocked,0.017792227,0
+3940878,Round of 16,Knockout,1,31,Switzerland,Ricardo Iván Rodríguez Araya,91.6,25.6,Regular Play,Open Play,Left Foot,Normal,Off T,0.014435371,0
+3940878,Round of 16,Knockout,1,36,Switzerland,Remo Freuler,111.1,34.4,From Free Kick,Open Play,Left Foot,Half Volley,Goal,0.14406602,1
+3940878,Round of 16,Knockout,1,45,Switzerland,Fabian Rieder,100.0,66.4,From Free Kick,Free Kick,Left Foot,Normal,Saved to Post,0.008087687,0
+3940878,Round of 16,Knockout,2,45,Switzerland,Ruben Vargas,103.5,25.6,Regular Play,Open Play,Right Foot,Normal,Goal,0.044832002,1
+3940878,Round of 16,Knockout,2,51,Italy,Federico Chiesa,116.2,51.2,Regular Play,Open Play,Right Foot,Half Volley,Wayward,0.046473652,0
+3940878,Round of 16,Knockout,2,52,Italy,Federico Chiesa,95.3,39.3,From Corner,Open Play,Left Foot,Half Volley,Blocked,0.026729954,0
+3940878,Round of 16,Knockout,2,54,Switzerland,Ricardo Iván Rodríguez Araya,91.6,28.4,Regular Play,Open Play,Left Foot,Normal,Blocked,0.023338681,0
+3940878,Round of 16,Knockout,2,55,Italy,Bryan Cristante,90.0,45.3,Regular Play,Open Play,Right Foot,Normal,Blocked,0.021880716,0
+3940878,Round of 16,Knockout,2,58,Switzerland,Dan Ndoye,94.9,52.6,From Free Kick,Open Play,Left Foot,Normal,Off T,0.026606286,0
+3940878,Round of 16,Knockout,2,64,Switzerland,Granit Xhaka,100.3,30.0,Regular Play,Open Play,Left Foot,Normal,Blocked,0.0407081,0
+3940878,Round of 16,Knockout,2,72,Italy,Mateo Retegui,99.1,44.7,From Throw In,Open Play,Left Foot,Normal,Saved,0.0671122,0
+3940878,Round of 16,Knockout,2,73,Italy,Mattia Zaccagni,109.4,41.6,From Throw In,Open Play,Head,Normal,Wayward,0.11148876,0
+3940878,Round of 16,Knockout,2,73,Italy,Gianluca Scamacca,116.9,34.1,From Throw In,Open Play,Right Foot,Half Volley,Post,0.3101263,0
+3940878,Round of 16,Knockout,2,73,Italy,Nicolò Fagioli,91.4,28.3,Regular Play,Open Play,Right Foot,Normal,Off T,0.018499942,0
+3940878,Round of 16,Knockout,2,75,Italy,Gianluca Scamacca,97.5,43.0,From Free Kick,Open Play,Right Foot,Half Volley,Off T,0.032929283,0
+3940878,Round of 16,Knockout,2,78,Switzerland,Remo Freuler,98.7,40.3,From Corner,Open Play,Left Foot,Half Volley,Off T,0.037396807,0
+3940878,Round of 16,Knockout,2,82,Switzerland,Steven Zuber,114.8,26.8,Regular Play,Open Play,Left Foot,Normal,Wayward,0.044701636,0
+3940878,Round of 16,Knockout,2,84,Italy,Lorenzo Pellegrini,93.0,29.9,From Goal Kick,Open Play,Right Foot,Normal,Off T,0.021618782,0
+3940878,Round of 16,Knockout,2,90,Italy,Federico Chiesa,103.4,63.1,Regular Play,Open Play,Left Foot,Normal,Wayward,0.008696314,0
+3930177,Group Stage,Group,1,7,Hungary,Bendegúz Bolla,89.7,52.3,Regular Play,Open Play,Right Foot,Normal,Saved,0.015725836,0
+3930177,Group Stage,Group,1,31,Hungary,Dominik Szoboszlai,88.7,42.2,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.025828812,0
+3930177,Group Stage,Group,1,34,Hungary,Roland Sallai,94.0,53.7,From Throw In,Open Play,Right Foot,Normal,Off T,0.019044949,0
+3930177,Group Stage,Group,1,40,Hungary,Willi Orban,116.5,32.3,From Free Kick,Open Play,Head,Normal,Post,0.14024208,0
+3930177,Group Stage,Group,1,45,Hungary,Dominik Szoboszlai,94.9,41.6,From Counter,Open Play,Left Foot,Normal,Off T,0.043323457,0
+3930177,Group Stage,Group,2,48,Hungary,Roland Sallai,104.9,32.0,From Throw In,Open Play,Left Foot,Half Volley,Saved,0.05792367,0
+3930177,Group Stage,Group,2,52,Scotland,Che Adams,96.1,25.7,From Throw In,Open Play,Right Foot,Normal,Off T,0.020522645,0
+3930177,Group Stage,Group,2,55,Hungary,Roland Sallai,104.1,28.3,From Counter,Open Play,Right Foot,Normal,Blocked,0.038458098,0
+3930177,Group Stage,Group,2,63,Hungary,Márton Dárdai,110.5,43.0,From Corner,Open Play,Head,Normal,Off T,0.05713405,0
+3930177,Group Stage,Group,2,89,Hungary,András Schäfer,103.9,55.7,From Free Kick,Open Play,Right Foot,Normal,Saved,0.0365714,0
+3930177,Group Stage,Group,2,89,Hungary,András Schäfer,97.0,44.5,From Corner,Open Play,Left Foot,Half Volley,Off T,0.029436294,0
+3930177,Group Stage,Group,2,90,Hungary,Dominik Szoboszlai,111.0,54.9,Regular Play,Open Play,Right Foot,Normal,Saved,0.06067144,0
+3930177,Group Stage,Group,2,91,Hungary,Kevin Csoboth,113.8,51.1,From Throw In,Open Play,Right Foot,Normal,Post,0.18480031,0
+3930177,Group Stage,Group,2,93,Scotland,Callum McGregor,95.1,32.3,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.026212929,0
+3930177,Group Stage,Group,2,96,Hungary,Ádám Nagy,93.3,29.7,From Free Kick,Open Play,Left Foot,Normal,Off T,0.028947517,0
+3930177,Group Stage,Group,2,97,Scotland,Lewis Morgan,105.4,30.9,From Goal Kick,Open Play,Left Foot,Normal,Blocked,0.05578008,0
+3930177,Group Stage,Group,2,99,Scotland,Callum McGregor,110.3,39.8,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.0810196,0
+3930177,Group Stage,Group,2,99,Hungary,Kevin Csoboth,107.2,36.6,Regular Play,Open Play,Right Foot,Normal,Goal,0.26290518,1
+3930173,Group Stage,Group,1,0,Netherlands,Jeremie Frimpong,108.6,53.7,From Kick Off,Open Play,Right Foot,Normal,Saved,0.09676152,0
+3930173,Group Stage,Group,1,3,France,Antoine Griezmann,95.1,22.1,Regular Play,Open Play,Left Foot,Normal,Saved,0.0084621785,0
+3930173,Group Stage,Group,1,13,France,Antoine Griezmann,107.7,37.5,Regular Play,Open Play,Left Foot,Normal,Off T,0.09589434,0
+3930173,Group Stage,Group,1,15,Netherlands,Cody Mathès Gakpo,99.8,29.6,From Throw In,Open Play,Right Foot,Normal,Saved,0.049663115,0
+3930173,Group Stage,Group,1,27,Netherlands,Tijjani Reijnders,92.8,30.8,Regular Play,Open Play,Right Foot,Normal,Blocked,0.024566133,0
+3930173,Group Stage,Group,1,27,France,Marcus Thuram,109.8,55.4,From Keeper,Open Play,Right Foot,Normal,Off T,0.057095893,0
+3930173,Group Stage,Group,1,34,Netherlands,Jeremie Frimpong,105.9,50.3,From Keeper,Open Play,Right Foot,Normal,Blocked,0.07304683,0
+3930173,Group Stage,Group,1,35,Netherlands,Xavi Simons,94.8,31.5,From Keeper,Open Play,Right Foot,Normal,Saved,0.033340927,0
+3930173,Group Stage,Group,1,40,France,Antoine Griezmann,99.3,55.2,From Free Kick,Free Kick,Left Foot,Normal,Blocked,0.043873254,0
+3930173,Group Stage,Group,1,42,France,Antoine Griezmann,107.6,35.3,From Throw In,Open Play,Head,Normal,Saved,0.067954645,0
+3930173,Group Stage,Group,2,50,France,Ousmane Dembélé,98.5,45.2,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.048582327,0
+3930173,Group Stage,Group,2,51,France,N'Golo Kanté,94.8,56.3,From Throw In,Open Play,Right Foot,Normal,Off T,0.020307582,0
+3930173,Group Stage,Group,2,54,Netherlands,Memphis Depay,92.3,33.5,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.053838786,0
+3930173,Group Stage,Group,2,56,France,Adrien Rabiot,110.5,38.1,From Free Kick,Open Play,Right Foot,Half Volley,Off T,0.19072829,0
+3930173,Group Stage,Group,2,58,France,Aurélien Djani Tchouaméni,91.3,33.0,Regular Play,Open Play,Right Foot,Normal,Blocked,0.020245472,0
+3930173,Group Stage,Group,2,59,France,Marcus Thuram,98.8,41.7,From Throw In,Open Play,Right Foot,Normal,Off T,0.07412944,0
+3930173,Group Stage,Group,2,62,France,Aurélien Djani Tchouaméni,109.8,41.1,From Corner,Open Play,Head,Normal,Off T,0.06818111,0
+3930173,Group Stage,Group,2,64,France,Antoine Griezmann,113.8,43.8,Regular Play,Open Play,Left Foot,Half Volley,Saved,0.38357785,0
+3930173,Group Stage,Group,2,65,France,Aurélien Djani Tchouaméni,96.6,20.8,From Corner,Open Play,Right Foot,Normal,Blocked,0.009652127,0
+3930173,Group Stage,Group,2,67,France,Ousmane Dembélé,102.5,50.5,Regular Play,Open Play,Left Foot,Normal,Off T,0.05260031,0
+3930173,Group Stage,Group,2,68,Netherlands,Memphis Depay,110.3,32.8,From Goal Kick,Open Play,Left Foot,Half Volley,Saved,0.27552643,0
+3930173,Group Stage,Group,2,68,Netherlands,Xavi Simons,103.9,36.2,From Goal Kick,Open Play,Right Foot,Half Volley,Wayward,0.106497265,0
+3930173,Group Stage,Group,2,78,Netherlands,Virgil van Dijk,106.8,38.5,From Corner,Open Play,Head,Normal,Blocked,0.024942296,0
+3930173,Group Stage,Group,2,90,France,N'Golo Kanté,107.0,50.6,From Throw In,Open Play,Right Foot,Normal,Blocked,0.07711755,0
+3930172,Group Stage,Group,1,1,Spain,Pedro González López,113.1,39.3,From Goal Kick,Open Play,Head,Normal,Saved,0.20873496,0
+3930172,Group Stage,Group,1,9,Spain,Nicholas Williams Arthuer,112.6,43.2,From Free Kick,Open Play,Head,Normal,Off T,0.16577838,0
+3930172,Group Stage,Group,1,14,Spain,Álvaro Borja Morata Martín,101.1,29.8,Regular Play,Open Play,Right Foot,Normal,Blocked,0.045866285,0
+3930172,Group Stage,Group,1,23,Spain,Álvaro Borja Morata Martín,115.3,49.5,From Throw In,Open Play,Right Foot,Normal,Saved,0.0889132,0
+3930172,Group Stage,Group,1,24,Spain,Fabián Ruiz Peña,88.6,42.3,Regular Play,Open Play,Left Foot,Normal,Saved,0.020980582,0
+3930172,Group Stage,Group,1,26,Spain,Rodrigo Hernández Cascante,83.3,37.9,From Goal Kick,Open Play,Right Foot,Normal,Off T,0.0063212407,0
+3930172,Group Stage,Group,1,27,Spain,Rodrigo Hernández Cascante,99.7,38.8,Regular Play,Open Play,Right Foot,Normal,Blocked,0.06796482,0
+3930172,Group Stage,Group,1,36,Spain,Fabián Ruiz Peña,93.4,47.8,From Free Kick,Open Play,Left Foot,Half Volley,Off T,0.018837484,0
+3930172,Group Stage,Group,1,40,Spain,Fabián Ruiz Peña,94.8,46.2,From Throw In,Open Play,Left Foot,Normal,Saved,0.05605037,0
+3930172,Group Stage,Group,1,45,Italy,Federico Chiesa,103.2,57.2,Regular Play,Open Play,Right Foot,Normal,Off T,0.028738793,0
+3930172,Group Stage,Group,2,51,Spain,Pedro González López,110.9,35.1,From Keeper,Open Play,Right Foot,Normal,Off T,0.22276898,0
+3930172,Group Stage,Group,2,52,Spain,Pedro González López,92.3,35.6,Regular Play,Open Play,Right Foot,Normal,Saved,0.031200469,0
+3930172,Group Stage,Group,2,54,Spain,Álvaro Borja Morata Martín,113.8,27.3,Regular Play,Open Play,Head,Normal,Saved Off Target,0.043265585,0
+3930172,Group Stage,Group,2,57,Spain,Álvaro Borja Morata Martín,93.0,33.9,From Throw In,Open Play,Right Foot,Normal,Saved,0.039537966,0
+3930172,Group Stage,Group,2,57,Spain,Robin Aime Robert Le Normand,113.0,44.1,From Corner,Open Play,Head,Normal,Blocked,0.07005949,0
+3930172,Group Stage,Group,2,59,Spain,Lamine Yamal Nasraoui Ebana,97.3,55.7,From Free Kick,Open Play,Left Foot,Normal,Off T,0.022184672,0
+3930172,Group Stage,Group,2,69,Spain,Nicholas Williams Arthuer,103.5,21.2,Regular Play,Open Play,Right Foot,Normal,Post,0.0101199495,0
+3930172,Group Stage,Group,2,73,Italy,Lorenzo Pellegrini,94.5,25.7,From Free Kick,Free Kick,Right Foot,Normal,Off T,0.041307483,0
+3930172,Group Stage,Group,2,80,Spain,Ayoze Pérez Gutiérrez,109.9,29.1,Regular Play,Open Play,Left Foot,Normal,Blocked,0.081019565,0
+3930172,Group Stage,Group,2,80,Spain,Aymeric Laporte,113.5,46.0,From Corner,Open Play,Head,Normal,Off T,0.09134299,0
+3930172,Group Stage,Group,2,85,Italy,Bryan Cristante,115.1,31.7,From Corner,Open Play,Right Foot,Backheel,Saved,0.04522397,0
+3930172,Group Stage,Group,2,90,Spain,Ayoze Pérez Gutiérrez,112.0,24.5,From Goal Kick,Open Play,Right Foot,Normal,Saved,0.030097554,0
+3930172,Group Stage,Group,2,91,Spain,Ayoze Pérez Gutiérrez,106.6,29.2,From Free Kick,Open Play,Right Foot,Normal,Saved,0.21283588,0
+3930172,Group Stage,Group,2,96,Italy,Riccardo Calafiori,102.5,30.0,From Corner,Open Play,Left Foot,Volley,Off T,0.028129116,0
+3930167,Group Stage,Group,1,10,Albania,Qazim Laçi,111.4,42.7,Regular Play,Open Play,Head,Normal,Goal,0.15271324,1
+3930167,Group Stage,Group,1,14,Albania,Nedim Bajrami,106.7,25.1,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.042951755,0
+3930167,Group Stage,Group,1,15,Albania,Elseid Hysaj,97.8,46.2,From Corner,Open Play,Left Foot,Volley,Blocked,0.026227653,0
+3930167,Group Stage,Group,1,19,Croatia,Mateo Kovačić,94.7,32.2,Regular Play,Open Play,Right Foot,Normal,Blocked,0.02367818,0
+3930167,Group Stage,Group,1,19,Croatia,Marcelo Brozović,101.7,54.2,Regular Play,Open Play,Right Foot,Normal,Off T,0.037039116,0
+3930167,Group Stage,Group,1,25,Croatia,Bruno Petković,111.9,40.4,From Free Kick,Open Play,Head,Normal,Off T,0.15187249,0
+3930167,Group Stage,Group,1,28,Albania,Elseid Hysaj,102.8,44.5,Regular Play,Open Play,Left Foot,Half Volley,Off T,0.07158221,0
+3930167,Group Stage,Group,1,30,Albania,Kristjan Asllani,106.4,34.7,From Counter,Open Play,Right Foot,Normal,Saved,0.4143787,0
+3930167,Group Stage,Group,1,37,Croatia,Marcelo Brozović,87.8,29.0,From Keeper,Open Play,Right Foot,Normal,Saved,0.012439796,0
+3930167,Group Stage,Group,1,42,Croatia,Lovro Majer,109.1,43.0,From Throw In,Open Play,Head,Normal,Blocked,0.053446807,0
+3930167,Group Stage,Group,1,45,Albania,Jasir Asani,92.7,55.5,Regular Play,Open Play,Left Foot,Normal,Blocked,0.013309195,0
+3930167,Group Stage,Group,1,45,Albania,Rey Manaj,109.1,39.2,Regular Play,Open Play,Head,Normal,Saved,0.11167682,0
+3930167,Group Stage,Group,2,46,Croatia,Bruno Petković,111.9,35.4,From Throw In,Open Play,Head,Normal,Blocked,0.053682253,0
+3930167,Group Stage,Group,2,49,Croatia,Luka Sučić,106.9,52.1,From Free Kick,Open Play,Left Foot,Normal,Saved,0.05831094,0
+3930167,Group Stage,Group,2,50,Croatia,Mario Pašalić,114.6,45.6,From Free Kick,Open Play,Head,Normal,Off T,0.09518195,0
+3930167,Group Stage,Group,2,52,Croatia,Mateo Kovačić,96.8,31.1,Regular Play,Open Play,Right Foot,Normal,Saved,0.034642614,0
+3930167,Group Stage,Group,2,53,Croatia,Mario Pašalić,111.2,47.0,Regular Play,Open Play,Head,Normal,Off T,0.08055008,0
+3930167,Group Stage,Group,2,56,Croatia,Bruno Petković,112.5,39.2,From Throw In,Open Play,Head,Normal,Blocked,0.14854461,0
+3930167,Group Stage,Group,2,57,Croatia,Josip Šutalo,117.2,36.5,From Corner,Open Play,Head,Normal,Off T,0.27776286,0
+3930167,Group Stage,Group,2,58,Croatia,Luka Modrić,95.5,50.4,Regular Play,Open Play,Right Foot,Normal,Blocked,0.027270537,0
+3930167,Group Stage,Group,2,60,Croatia,Ivan Perišić,93.8,28.3,Regular Play,Open Play,Left Foot,Normal,Saved,0.019084653,0
+3930167,Group Stage,Group,2,62,Albania,Kristjan Asllani,97.9,33.3,From Free Kick,Open Play,Right Foot,Normal,Saved,0.047146343,0
+3930167,Group Stage,Group,2,66,Albania,Nedim Bajrami,102.5,50.5,From Counter,Open Play,Right Foot,Normal,Off T,0.067161754,0
+3930167,Group Stage,Group,2,68,Croatia,Mario Pašalić,113.6,43.1,Regular Play,Open Play,Head,Normal,Off T,0.103066094,0
+3930167,Group Stage,Group,2,72,Albania,Taulant Sulejmanov,92.4,34.4,Regular Play,Open Play,Right Foot,Normal,Saved,0.03424818,0
+3930167,Group Stage,Group,2,73,Croatia,Andrej Kramarić,107.3,33.5,From Keeper,Open Play,Right Foot,Normal,Goal,0.17964375,1
+3930167,Group Stage,Group,2,75,Croatia,Luka Sučić,111.7,38.8,Regular Play,Open Play,Left Foot,Normal,Blocked,0.23861712,0
+3930167,Group Stage,Group,2,79,Croatia,Ante Budimir,105.9,35.7,From Free Kick,Open Play,Left Foot,Normal,Saved,0.11424082,0
+3930167,Group Stage,Group,2,87,Croatia,Luka Modrić,95.3,47.0,From Free Kick,Open Play,Right Foot,Normal,Off T,0.047361944,0
+3930167,Group Stage,Group,2,88,Croatia,Martin Baturina,112.1,23.1,From Goal Kick,Open Play,Right Foot,Normal,Saved,0.018151348,0
+3930167,Group Stage,Group,2,89,Albania,Arbër Hoxha,96.3,46.2,From Keeper,Open Play,Right Foot,Normal,Saved,0.03468018,0
+3930167,Group Stage,Group,2,92,Albania,Mirlind Daku,110.2,36.4,Regular Play,Open Play,Right Foot,Normal,Blocked,0.13273408,0
+3930167,Group Stage,Group,2,94,Albania,Klaus Gjasula,108.0,40.2,From Throw In,Open Play,Left Foot,Normal,Goal,0.11446814,1
+3930167,Group Stage,Group,2,96,Albania,Klaus Gjasula,99.3,39.6,Regular Play,Open Play,Right Foot,Normal,Blocked,0.062581755,0
+3930167,Group Stage,Group,2,98,Croatia,Mateo Kovačić,103.2,30.4,Regular Play,Open Play,Left Foot,Normal,Saved,0.08401197,0
+3930168,Group Stage,Group,1,0,Hungary,Roland Sallai,113.3,35.8,Regular Play,Open Play,Right Foot,Half Volley,Saved,0.43428022,0
+3930168,Group Stage,Group,1,4,Germany,Kai Havertz,101.1,50.7,Regular Play,Open Play,Left Foot,Normal,Saved,0.0723028,0
+3930168,Group Stage,Group,1,5,Hungary,Bendegúz Bolla,109.3,54.7,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.042028096,0
+3930168,Group Stage,Group,1,10,Germany,Kai Havertz,114.9,48.7,From Throw In,Open Play,Left Foot,Half Volley,Saved,0.17632313,0
+3930168,Group Stage,Group,1,11,Germany,Robert Andrich,109.2,48.8,From Corner,Open Play,Right Foot,Volley,Blocked,0.058733784,0
+3930168,Group Stage,Group,1,14,Hungary,Roland Sallai,101.3,38.3,Regular Play,Open Play,Right Foot,Normal,Blocked,0.060010985,0
+3930168,Group Stage,Group,1,21,Germany,Jamal Musiala,111.1,36.9,Regular Play,Open Play,Right Foot,Normal,Goal,0.17679916,1
+3930168,Group Stage,Group,1,25,Hungary,Dominik Szoboszlai,95.7,21.5,From Free Kick,Free Kick,Right Foot,Normal,Saved,0.011125852,0
+3930168,Group Stage,Group,1,25,Hungary,Barnabás Varga,120.0,34.2,From Free Kick,Open Play,Left Foot,Half Volley,Wayward,0.016573403,0
+3930168,Group Stage,Group,1,26,Germany,İlkay Gündoğan,103.4,42.8,From Free Kick,Open Play,Left Foot,Half Volley,Blocked,0.07659019,0
+3930168,Group Stage,Group,1,28,Hungary,Dominik Szoboszlai,107.1,32.0,Regular Play,Open Play,Left Foot,Half Volley,Blocked,0.062200293,0
+3930168,Group Stage,Group,1,29,Hungary,Bendegúz Bolla,99.3,51.3,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.02690711,0
+3930168,Group Stage,Group,1,36,Germany,Maximilian Mittelstädt,98.4,43.3,From Corner,Open Play,Right Foot,Volley,Blocked,0.035652474,0
+3930168,Group Stage,Group,1,41,Germany,Florian Wirtz,97.9,58.4,From Corner,Open Play,Right Foot,Normal,Off T,0.009146902,0
+3930168,Group Stage,Group,1,43,Germany,Jamal Musiala,102.8,49.0,Regular Play,Open Play,Right Foot,Normal,Off T,0.057380453,0
+3930168,Group Stage,Group,2,45,Germany,Antonio Rüdiger,90.2,56.9,Regular Play,Open Play,Right Foot,Normal,Blocked,0.007015708,0
+3930168,Group Stage,Group,2,54,Germany,Toni Kroos,99.5,44.2,Regular Play,Open Play,Right Foot,Half Volley,Saved,0.05673947,0
+3930168,Group Stage,Group,2,57,Hungary,Dominik Szoboszlai,100.1,56.9,From Throw In,Open Play,Right Foot,Half Volley,Wayward,0.016451184,0
+3930168,Group Stage,Group,2,57,Hungary,Roland Sallai,107.7,39.4,From Throw In,Open Play,Right Foot,Half Volley,Off T,0.08636546,0
+3930168,Group Stage,Group,2,59,Hungary,Barnabás Varga,113.5,42.2,Regular Play,Open Play,Head,Normal,Off T,0.18803331,0
+3930168,Group Stage,Group,2,61,Germany,Jamal Musiala,96.7,35.8,Regular Play,Open Play,Right Foot,Normal,Off T,0.0370909,0
+3930168,Group Stage,Group,2,66,Germany,İlkay Gündoğan,107.9,35.3,From Free Kick,Open Play,Left Foot,Normal,Goal,0.2238691,1
+3930168,Group Stage,Group,2,68,Germany,Joshua Kimmich,112.0,56.5,Regular Play,Open Play,Right Foot,Normal,Off T,0.015231439,0
+3930168,Group Stage,Group,2,73,Germany,Joshua Kimmich,107.3,48.4,Regular Play,Open Play,Left Foot,Normal,Saved,0.11168318,0
+3930168,Group Stage,Group,2,74,Germany,Leroy Sané,98.8,47.3,Regular Play,Open Play,Right Foot,Normal,Saved,0.03144114,0
+3930168,Group Stage,Group,2,76,Germany,Leroy Sané,88.7,42.1,From Free Kick,Free Kick,Left Foot,Normal,Off T,0.02867941,0
+3930168,Group Stage,Group,2,80,Germany,Chris Führich,111.4,24.3,Regular Play,Open Play,Right Foot,Normal,Off T,0.027013024,0
+3930168,Group Stage,Group,2,86,Germany,Niclas Füllkrug,113.5,40.6,From Throw In,Open Play,Head,Normal,Off T,0.2278667,0
+3930168,Group Stage,Group,2,87,Germany,Leroy Sané,106.4,51.1,From Counter,Open Play,Left Foot,Normal,Blocked,0.05413388,0
+3930168,Group Stage,Group,2,89,Hungary,Willi Orban,112.1,38.3,From Free Kick,Open Play,Right Foot,Half Volley,Blocked,0.2840574,0
+3930165,Group Stage,Group,1,7,France,Kylian Mbappé Lottin,109.4,25.8,From Throw In,Open Play,Right Foot,Normal,Saved,0.08037747,0
+3930165,Group Stage,Group,1,12,France,Theo Bernard François Hernández,115.5,26.8,From Free Kick,Open Play,Left Foot,Normal,Wayward,0.020863526,0
+3930165,Group Stage,Group,1,18,France,Antoine Griezmann,103.8,52.8,From Counter,Open Play,Left Foot,Normal,Blocked,0.054649312,0
+3930165,Group Stage,Group,1,18,France,Marcus Thuram,115.3,47.9,From Corner,Open Play,Head,Normal,Wayward,0.06899431,0
+3930165,Group Stage,Group,1,32,France,Kylian Mbappé Lottin,103.5,28.8,Regular Play,Open Play,Right Foot,Normal,Blocked,0.048833035,0
+3930165,Group Stage,Group,1,35,Austria,Christoph Baumgartner,111.3,38.4,Regular Play,Open Play,Right Foot,Half Volley,Saved,0.47129205,0
+3930165,Group Stage,Group,1,41,Austria,Kevin Danso,108.8,36.7,From Corner,Open Play,Head,Normal,Wayward,0.037411693,0
+3930165,Group Stage,Group,2,47,Austria,Stefan Posch,95.2,54.1,From Throw In,Open Play,Right Foot,Normal,Off T,0.021681927,0
+3930165,Group Stage,Group,2,54,France,Kylian Mbappé Lottin,103.9,37.9,From Counter,Open Play,Right Foot,Normal,Off T,0.40426746,0
+3930165,Group Stage,Group,2,63,France,Ousmane Dembélé,101.6,58.4,From Throw In,Open Play,Left Foot,Normal,Off T,0.01604397,0
+3930165,Group Stage,Group,2,65,France,Antoine Griezmann,114.1,41.1,Regular Play,Open Play,Right Foot,Half Volley,Wayward,0.6972375,0
+3930165,Group Stage,Group,2,65,France,Jules Koundé,106.4,48.3,Regular Play,Open Play,Right Foot,Normal,Blocked,0.07075118,0
+3930165,Group Stage,Group,2,66,France,Marcus Thuram,111.7,52.9,Regular Play,Open Play,Right Foot,Normal,Saved,0.07894939,0
+3930165,Group Stage,Group,2,72,France,Marcus Thuram,103.4,28.8,From Throw In,Open Play,Right Foot,Normal,Off T,0.04839009,0
+3930165,Group Stage,Group,2,77,Austria,Christoph Baumgartner,113.9,50.8,From Free Kick,Open Play,Right Foot,Normal,Saved,0.1976641,0
+3930165,Group Stage,Group,2,82,France,Marcus Thuram,108.1,33.2,Regular Play,Open Play,Left Foot,Normal,Saved,0.19990508,0
+3930165,Group Stage,Group,2,84,France,Kylian Mbappé Lottin,111.9,40.2,From Free Kick,Open Play,Head,Normal,Blocked,0.080690145,0
+3930165,Group Stage,Group,2,91,Austria,Patrick Wimmer,111.8,53.1,From Throw In,Open Play,Head,Normal,Saved,0.020267555,0
+3930165,Group Stage,Group,2,94,France,Marcus Thuram,101.2,26.4,From Free Kick,Open Play,Right Foot,Normal,Blocked,0.034579307,0
+3930164,Group Stage,Group,1,2,Belgium,Kevin De Bruyne,107.4,41.5,Regular Play,Open Play,Left Foot,Half Volley,Wayward,0.14977165,0
+3930164,Group Stage,Group,1,2,Belgium,Romelu Lukaku Menama,114.4,38.1,Regular Play,Open Play,Right Foot,Half Volley,Saved,0.54738164,0
+3930164,Group Stage,Group,1,6,Slovakia,Juraj Kucka,105.4,32.4,Regular Play,Open Play,Right Foot,Normal,Saved,0.16258486,0
+3930164,Group Stage,Group,1,6,Slovakia,Ivan Schranz,116.3,28.9,Regular Play,Open Play,Right Foot,Volley,Goal,0.06667144,1
+3930164,Group Stage,Group,1,15,Belgium,Jeremy Doku,106.4,57.6,From Keeper,Open Play,Left Foot,Normal,Blocked,0.027797548,0
+3930164,Group Stage,Group,1,20,Belgium,Leandro Trossard,91.7,24.9,Regular Play,Open Play,Right Foot,Half Volley,Off T,0.028659014,0
+3930164,Group Stage,Group,1,22,Slovakia,Róbert Boženík,102.7,49.3,Regular Play,Open Play,Right Foot,Half Volley,Blocked,0.04691546,0
+3930164,Group Stage,Group,1,30,Slovakia,Róbert Boženík,99.8,38.5,From Throw In,Open Play,Right Foot,Normal,Saved,0.064620696,0
+3930164,Group Stage,Group,1,31,Belgium,Leandro Trossard,99.4,31.0,From Keeper,Open Play,Right Foot,Normal,Blocked,0.039659355,0
+3930164,Group Stage,Group,1,35,Belgium,Amadou Onana,112.7,41.8,From Corner,Open Play,Head,Normal,Saved,0.11087667,0
+3930164,Group Stage,Group,1,39,Slovakia,Lukáš Haraslín,103.8,38.0,Regular Play,Open Play,Right Foot,Volley,Saved,0.100932,0
+3930164,Group Stage,Group,1,47,Slovakia,Juraj Kucka,115.7,49.2,From Corner,Open Play,Head,Normal,Off T,0.06432098,0
+3930164,Group Stage,Group,2,46,Slovakia,Lukáš Haraslín,100.0,24.7,Regular Play,Open Play,Right Foot,Normal,Off T,0.02820586,0
+3930164,Group Stage,Group,2,51,Slovakia,Denis Vavro,79.8,40.3,From Throw In,Open Play,Right Foot,Normal,Off T,0.0061508114,0
+3930164,Group Stage,Group,2,54,Belgium,Romelu Lukaku Menama,110.7,53.2,From Throw In,Open Play,Right Foot,Normal,Saved,0.09231648,0
+3930164,Group Stage,Group,2,58,Belgium,Leandro Trossard,99.9,47.5,Regular Play,Open Play,Right Foot,Normal,Saved,0.09907409,0
+3930164,Group Stage,Group,2,60,Belgium,Yannick Ferreira Carrasco,109.8,39.3,From Corner,Open Play,Left Foot,Volley,Blocked,0.10049267,0
+3930164,Group Stage,Group,2,60,Belgium,Romelu Lukaku Menama,114.8,49.2,Regular Play,Open Play,Right Foot,Volley,Off T,0.08940556,0
+3930164,Group Stage,Group,2,61,Belgium,Johan Bakayoko,110.9,40.0,Regular Play,Open Play,Left Foot,Half Volley,Blocked,0.195297,0
+3930164,Group Stage,Group,2,66,Belgium,Kevin De Bruyne,99.7,51.7,Regular Play,Open Play,Right Foot,Normal,Blocked,0.03400005,0
+3930164,Group Stage,Group,2,75,Slovakia,David Strelec,111.6,44.8,From Free Kick,Open Play,Right Foot,Backheel,Blocked,0.12313379,0
+3930164,Group Stage,Group,2,77,Slovakia,Juraj Kucka,97.5,49.6,From Throw In,Open Play,Left Foot,Normal,Off T,0.047570586,0
+3930164,Group Stage,Group,2,79,Belgium,Yannick Ferreira Carrasco,98.6,35.1,From Throw In,Open Play,Right Foot,Normal,Blocked,0.046634816,0
+3930164,Group Stage,Group,2,79,Belgium,Amadou Onana,108.7,35.8,From Corner,Open Play,Head,Normal,Off T,0.034820676,0
+3930164,Group Stage,Group,2,90,Belgium,Johan Bakayoko,100.3,47.6,From Corner,Open Play,Left Foot,Half Volley,Off T,0.030715866,0
+3930164,Group Stage,Group,2,92,Belgium,Kevin De Bruyne,109.4,52.0,Regular Play,Open Play,Right Foot,Normal,Saved,0.123351954,0
+3930161,Group Stage,Group,1,0,Albania,Nedim Bajrami,111.8,51.9,From Throw In,Open Play,Right Foot,Normal,Goal,0.08619496,1
+3930161,Group Stage,Group,1,1,Italy,Lorenzo Pellegrini,105.9,42.6,From Kick Off,Open Play,Right Foot,Normal,Off T,0.20114782,0
+3930161,Group Stage,Group,1,5,Italy,Federico Chiesa,111.0,57.1,From Throw In,Open Play,Left Foot,Normal,Blocked,0.015626727,0
+3930161,Group Stage,Group,1,7,Albania,Jasir Asani,106.8,57.6,From Goal Kick,Open Play,Left Foot,Normal,Blocked,0.014936902,0
+3930161,Group Stage,Group,1,8,Albania,Berat Djimsiti,103.5,35.1,From Corner,Open Play,Left Foot,Half Volley,Wayward,0.05804902,0
+3930161,Group Stage,Group,1,9,Italy,Federico Dimarco,105.2,23.6,From Free Kick,Open Play,Left Foot,Normal,Blocked,0.015797285,0
+3930161,Group Stage,Group,1,10,Italy,Alessandro Bastoni,117.6,45.7,From Corner,Open Play,Head,Normal,Goal,0.1377708,1
+3930161,Group Stage,Group,1,15,Italy,Gianluca Scamacca,104.8,50.9,From Throw In,Open Play,Right Foot,Normal,Blocked,0.05321112,0
+3930161,Group Stage,Group,1,15,Italy,Nicolò Barella,100.8,36.7,From Throw In,Open Play,Right Foot,Half Volley,Goal,0.0846303,1
+3930161,Group Stage,Group,1,20,Italy,Riccardo Calafiori,115.6,39.0,From Corner,Open Play,Head,Normal,Blocked,0.1803363,0
+3930161,Group Stage,Group,1,20,Italy,Federico Chiesa,95.4,34.3,From Corner,Open Play,Right Foot,Half Volley,Blocked,0.027081154,0
+3930161,Group Stage,Group,1,30,Italy,Lorenzo Pellegrini,112.8,31.8,Regular Play,Open Play,Right Foot,Overhead Kick,Wayward,0.050647445,0
+3930161,Group Stage,Group,1,32,Italy,Davide Frattesi,113.1,50.5,From Throw In,Open Play,Right Foot,Normal,Saved to Post,0.21950644,0
+3930161,Group Stage,Group,1,39,Italy,Gianluca Scamacca,114.8,50.6,From Throw In,Open Play,Right Foot,Half Volley,Saved,0.08583342,0
+3930161,Group Stage,Group,1,40,Italy,Riccardo Calafiori,112.8,39.8,From Corner,Open Play,Head,Normal,Blocked,0.10085189,0
+3930161,Group Stage,Group,1,43,Albania,Jasir Asani,93.3,50.5,From Free Kick,Open Play,Left Foot,Normal,Off T,0.023186801,0
+3930161,Group Stage,Group,1,46,Italy,Lorenzo Pellegrini,109.0,36.9,From Throw In,Open Play,Other,Normal,Off T,0.11972189,0
+3930161,Group Stage,Group,2,47,Italy,Gianluca Scamacca,97.7,44.6,Regular Play,Open Play,Right Foot,Half Volley,Blocked,0.03734544,0
+3930161,Group Stage,Group,2,51,Albania,Kristjan Asllani,92.6,22.7,From Free Kick,Free Kick,Right Foot,Normal,Blocked,0.008601317,0
+3930161,Group Stage,Group,2,59,Italy,Federico Chiesa,101.6,52.7,From Throw In,Open Play,Left Foot,Normal,Off T,0.03460156,0
+3930161,Group Stage,Group,2,66,Italy,Giovanni Di Lorenzo,116.2,31.1,From Corner,Open Play,Head,Normal,Blocked,0.07586851,0
+3930161,Group Stage,Group,2,68,Albania,Kristjan Asllani,97.3,43.8,From Corner,Open Play,Left Foot,Volley,Off T,0.028912615,0
+3930161,Group Stage,Group,2,79,Italy,Federico Dimarco,95.3,22.5,Regular Play,Open Play,Left Foot,Normal,Saved,0.009818552,0
+3930161,Group Stage,Group,2,89,Albania,Rey Manaj,114.6,51.8,Regular Play,Open Play,Right Foot,Lob,Saved,0.104034275,0
+3930161,Group Stage,Group,2,94,Albania,Mario Mitaj,100.7,25.2,Regular Play,Open Play,Left Foot,Normal,Off T,0.030680664,0
+3930183,Group Stage,Group,1,0,Slovakia,Juraj Kucka,99.2,37.7,From Kick Off,Open Play,Right Foot,Half Volley,Blocked,0.042125423,0
+3930183,Group Stage,Group,1,0,Slovakia,Peter Pekarík,94.7,52.1,From Kick Off,Open Play,Right Foot,Half Volley,Wayward,0.018847207,0
+3930183,Group Stage,Group,1,0,Slovakia,David Strelec,105.8,41.1,From Kick Off,Open Play,Left Foot,Volley,Wayward,0.16629212,0
+3930183,Group Stage,Group,1,8,Slovakia,Juraj Kucka,108.5,45.8,From Corner,Open Play,Head,Normal,Saved,0.04360604,0
+3930183,Group Stage,Group,1,9,Slovakia,Dávid Hancko,104.9,42.4,From Corner,Open Play,Right Foot,Volley,Off T,0.061454203,0
+3930183,Group Stage,Group,1,10,Romania,Andrei Florin Ratiu,106.4,27.8,Regular Play,Open Play,Right Foot,Normal,Saved,0.083783165,0
+3930183,Group Stage,Group,1,10,Romania,Ianis Hagi,109.9,53.7,Regular Play,Open Play,Right Foot,Half Volley,Off T,0.042076837,0
+3930183,Group Stage,Group,1,12,Romania,Răzvan Gabriel Marin,85.4,26.7,From Free Kick,Free Kick,Right Foot,Normal,Off T,0.007878168,0
+3930183,Group Stage,Group,1,21,Slovakia,Milan Škriniar,112.3,37.0,From Free Kick,Open Play,Other,Normal,Off T,0.12854967,0
+3930183,Group Stage,Group,1,22,Romania,Nicolae Claudiu Stanciu,97.0,22.1,From Throw In,Open Play,Right Foot,Normal,Saved,0.010006143,0
+3930183,Group Stage,Group,1,23,Slovakia,Ondrej Duda,111.2,35.7,From Keeper,Open Play,Head,Normal,Goal,0.10944717,1
+3930183,Group Stage,Group,1,30,Slovakia,David Strelec,109.3,44.5,From Throw In,Open Play,Left Foot,Half Volley,Off T,0.087866805,0
+3930183,Group Stage,Group,1,32,Romania,Andrei Florin Ratiu,94.0,43.4,Regular Play,Open Play,Right Foot,Normal,Saved,0.03746017,0
+3930183,Group Stage,Group,1,36,Romania,Răzvan Gabriel Marin,108.1,40.1,Other,Penalty,Right Foot,Normal,Goal,0.7835,1
+3930183,Group Stage,Group,1,42,Romania,Denis Mihai Drăguş,102.7,30.5,From Counter,Open Play,Right Foot,Normal,Off T,0.045624558,0
+3930183,Group Stage,Group,1,43,Slovakia,David Strelec,87.6,38.5,From Goal Kick,Open Play,Left Foot,Half Volley,Off T,0.016442684,0
+3930183,Group Stage,Group,2,51,Slovakia,Lukáš Haraslín,116.4,26.9,Regular Play,Open Play,Right Foot,Normal,Saved,0.012604465,0
+3930183,Group Stage,Group,2,60,Romania,Răzvan Gabriel Marin,101.6,49.2,Regular Play,Open Play,Right Foot,Normal,Saved,0.052743744,0
+3930183,Group Stage,Group,2,60,Romania,Denis Mihai Drăguş,104.3,26.3,Regular Play,Open Play,Right Foot,Normal,Off T,0.058865298,0
+3930183,Group Stage,Group,2,63,Slovakia,David Strelec,103.7,41.8,From Free Kick,Open Play,Left Foot,Normal,Saved,0.114570245,0
+3930183,Group Stage,Group,2,64,Slovakia,Lukáš Haraslín,105.1,23.6,From Throw In,Open Play,Right Foot,Normal,Off T,0.036418177,0
+3930183,Group Stage,Group,2,75,Slovakia,Denis Vavro,84.5,53.0,From Throw In,Open Play,Right Foot,Normal,Off T,0.006518632,0
+3930175,Group Stage,Group,1,1,Belgium,Youri Tielemans,100.4,44.1,Regular Play,Open Play,Right Foot,Normal,Goal,0.056764796,1
+3930175,Group Stage,Group,1,2,Romania,Răzvan Gabriel Marin,93.6,55.2,Regular Play,Open Play,Right Foot,Normal,Off T,0.020378055,0
+3930175,Group Stage,Group,1,4,Romania,Radu Drăgușin,112.5,41.9,From Corner,Open Play,Head,Normal,Saved,0.10383942,0
+3930175,Group Stage,Group,1,10,Belgium,Youri Tielemans,97.9,35.9,Regular Play,Open Play,Right Foot,Normal,Blocked,0.041907914,0
+3930175,Group Stage,Group,1,12,Belgium,Romelu Lukaku Menama,109.4,38.9,From Throw In,Open Play,Right Foot,Normal,Blocked,0.1279859,0
+3930175,Group Stage,Group,1,17,Belgium,Amadou Onana,95.2,41.2,From Throw In,Open Play,Right Foot,Half Volley,Wayward,0.021880424,0
+3930175,Group Stage,Group,1,17,Belgium,Dodi Lukebakio,105.6,47.5,Regular Play,Open Play,Left Foot,Normal,Saved,0.078508794,0
+3930175,Group Stage,Group,1,18,Belgium,Jan Vertonghen,109.5,34.6,From Corner,Open Play,Left Foot,Normal,Off T,0.104912855,0
+3930175,Group Stage,Group,1,20,Romania,Valentin Mihai Mihăilă,96.8,36.4,From Corner,Open Play,Right Foot,Normal,Off T,0.036989477,0
+3930175,Group Stage,Group,1,23,Romania,Valentin Mihai Mihăilă,99.7,27.7,From Keeper,Open Play,Right Foot,Normal,Blocked,0.030926589,0
+3930175,Group Stage,Group,1,30,Belgium,Jeremy Doku,116.0,27.9,From Corner,Open Play,Left Foot,Normal,Saved,0.021825416,0
+3930175,Group Stage,Group,1,30,Belgium,Dodi Lukebakio,114.9,25.6,From Corner,Open Play,Left Foot,Volley,Blocked,0.012732397,0
+3930175,Group Stage,Group,1,32,Belgium,Dodi Lukebakio,103.5,54.0,Regular Play,Open Play,Left Foot,Normal,Blocked,0.031616453,0
+3930175,Group Stage,Group,1,36,Romania,Dennis Man,102.7,54.8,From Throw In,Open Play,Left Foot,Normal,Saved,0.033510946,0
+3930175,Group Stage,Group,1,42,Belgium,Kevin De Bruyne,103.1,52.4,Regular Play,Open Play,Right Foot,Normal,Saved,0.09735306,0
+3930175,Group Stage,Group,1,44,Romania,Andrei Burcă Andonie,112.0,41.3,From Corner,Open Play,Head,Normal,Off T,0.11149162,0
+3930175,Group Stage,Group,2,45,Romania,Dennis Man,95.8,55.5,From Kick Off,Open Play,Left Foot,Normal,Saved,0.021334786,0
+3930175,Group Stage,Group,2,47,Romania,Valentin Mihai Mihăilă,106.3,28.4,From Throw In,Open Play,Left Foot,Normal,Off T,0.11731382,0
+3930175,Group Stage,Group,2,51,Belgium,Kevin De Bruyne,100.1,24.4,From Throw In,Open Play,Right Foot,Normal,Off T,0.025796724,0
+3930175,Group Stage,Group,2,54,Belgium,Kevin De Bruyne,101.0,40.8,Regular Play,Open Play,Right Foot,Normal,Saved,0.13007036,0
+3930175,Group Stage,Group,2,56,Romania,Valentin Mihai Mihăilă,97.2,31.6,From Throw In,Open Play,Right Foot,Half Volley,Off T,0.039179783,0
+3930175,Group Stage,Group,2,57,Belgium,Romelu Lukaku Menama,105.7,50.3,From Goal Kick,Open Play,Right Foot,Normal,Blocked,0.072152875,0
+3930175,Group Stage,Group,2,58,Belgium,Romelu Lukaku Menama,111.0,45.3,From Free Kick,Open Play,Right Foot,Half Volley,Saved,0.16418488,0
+3930175,Group Stage,Group,2,62,Belgium,Jeremy Doku,110.6,27.2,Regular Play,Open Play,Left Foot,Normal,Off T,0.11017092,0
+3930175,Group Stage,Group,2,65,Belgium,Romelu Lukaku Menama,109.0,43.5,From Free Kick,Open Play,Right Foot,Normal,Saved,0.20404467,0
+3930175,Group Stage,Group,2,66,Belgium,Kevin De Bruyne,94.3,30.6,From Throw In,Open Play,Right Foot,Normal,Off T,0.025171522,0
+3930175,Group Stage,Group,2,67,Romania,Dennis Man,107.2,46.5,From Goal Kick,Open Play,Right Foot,Normal,Saved,0.32217968,0
+3930175,Group Stage,Group,2,74,Romania,Răzvan Gabriel Marin,83.8,29.8,From Throw In,Open Play,Right Foot,Normal,Off T,0.005796874,0
+3930175,Group Stage,Group,2,79,Belgium,Kevin De Bruyne,106.4,44.6,From Free Kick,Open Play,Right Foot,Half Volley,Goal,0.17672184,1
+3930175,Group Stage,Group,2,84,Romania,Denis Alibec,105.8,34.7,From Goal Kick,Open Play,Left Foot,Normal,Blocked,0.36282617,0
+3930175,Group Stage,Group,2,84,Romania,Radu Drăgușin,112.9,29.4,From Corner,Open Play,Head,Normal,Wayward,0.024504332,0
+3930175,Group Stage,Group,2,85,Belgium,Leandro Trossard,109.3,54.4,Regular Play,Open Play,Right Foot,Normal,Blocked,0.033712856,0
+3930175,Group Stage,Group,2,88,Belgium,Romelu Lukaku Menama,114.2,51.8,From Free Kick,Open Play,Right Foot,Normal,Saved,0.10830227,0
+3930175,Group Stage,Group,2,91,Romania,Radu Drăgușin,90.4,46.8,From Throw In,Open Play,Right Foot,Normal,Blocked,0.015765483,0
+3930158,Group Stage,Group,1,9,Germany,Florian Wirtz,101.1,42.0,From Throw In,Open Play,Right Foot,Normal,Goal,0.064226404,1
+3930158,Group Stage,Group,1,18,Germany,Jamal Musiala,106.4,35.4,From Throw In,Open Play,Right Foot,Normal,Goal,0.09347519,1
+3930158,Group Stage,Group,1,27,Germany,Kai Havertz,101.2,41.6,From Free Kick,Open Play,Left Foot,Normal,Saved,0.061890993,0
+3930158,Group Stage,Group,1,41,Germany,İlkay Gündoğan,111.0,43.4,Regular Play,Open Play,Head,Normal,Saved,0.08211112,0
+3930158,Group Stage,Group,1,45,Germany,Kai Havertz,108.1,40.1,Other,Penalty,Left Foot,Normal,Goal,0.7835,1
+3930158,Group Stage,Group,2,50,Germany,Antonio Rüdiger,82.1,44.8,Regular Play,Open Play,Right Foot,Normal,Saved,0.006107928,0
+3930158,Group Stage,Group,2,51,Germany,Antonio Rüdiger,106.9,43.3,From Corner,Open Play,Head,Normal,Blocked,0.07437212,0
+3930158,Group Stage,Group,2,56,Germany,Pascal Groß,98.1,29.4,From Corner,Open Play,Right Foot,Normal,Blocked,0.030512892,0
+3930158,Group Stage,Group,2,56,Germany,Joshua Kimmich,95.4,57.2,From Corner,Open Play,Right Foot,Normal,Blocked,0.01540596,0
+3930158,Group Stage,Group,2,57,Germany,Florian Wirtz,112.6,50.1,From Corner,Open Play,Right Foot,Half Volley,Off T,0.11507621,0
+3930158,Group Stage,Group,2,58,Germany,İlkay Gündoğan,110.1,37.4,Regular Play,Open Play,Left Foot,Normal,Blocked,0.13365488,0
+3930158,Group Stage,Group,2,59,Germany,Maximilian Mittelstädt,102.9,28.5,Regular Play,Open Play,Left Foot,Normal,Blocked,0.025077615,0
+3930158,Group Stage,Group,2,59,Germany,Florian Wirtz,88.9,37.2,Regular Play,Open Play,Right Foot,Normal,Off T,0.020383658,0
+3930158,Group Stage,Group,2,63,Germany,Leroy Sané,107.5,54.1,From Counter,Open Play,Left Foot,Normal,Saved,0.07334591,0
+3930158,Group Stage,Group,2,65,Germany,Maximilian Mittelstädt,99.2,28.8,From Corner,Open Play,Left Foot,Half Volley,Off T,0.023070266,0
+3930158,Group Stage,Group,2,67,Germany,Niclas Füllkrug,104.1,39.3,From Throw In,Open Play,Right Foot,Half Volley,Goal,0.113960005,1
+3930158,Group Stage,Group,2,79,Germany,Maximilian Mittelstädt,102.8,25.6,From Corner,Open Play,Left Foot,Half Volley,Off T,0.021256333,0
+3930158,Group Stage,Group,2,82,Germany,Leroy Sané,98.9,55.4,Regular Play,Open Play,Left Foot,Normal,Saved,0.026378801,0
+3930158,Group Stage,Group,2,85,Germany,Leroy Sané,92.6,43.3,From Counter,Open Play,Left Foot,Normal,Off T,0.030833129,0
+3930158,Group Stage,Group,2,86,Scotland,Scott McKenna,108.8,50.0,From Free Kick,Open Play,Head,Normal,Wayward,0.060525935,0
+3930158,Group Stage,Group,2,92,Germany,Emre Can,98.5,39.4,Regular Play,Open Play,Right Foot,Normal,Goal,0.0499945,1

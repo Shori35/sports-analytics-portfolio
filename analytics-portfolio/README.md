@@ -12,6 +12,8 @@ modülleri. Her modül: Python pipeline + ham veri + grafikler + Japonca PDF rap
 | 🏀🇯🇵 **京都ハンナリーズ (B.League)** | Kyoto Hannaryz 2025-26: hücum/savunma verimliliği, ligdeki zayıflıklar, nasıl gelişilir | RealGM (B.League) | ✅ **Tamamlandı** |
 | ⚽ **Football — WC2022 (xG)** | Beklenen vs gerçek gol (G−xG, PK'siz) → bitiricilik beceri mi şans mı; grup→eleme kalıcılık | StatsBomb Open Data | ✅ **Tamamlandı** |
 | ⚽ **Football — WC2026 (xG'siz)** | Çansa yaratma × bitiricilik; başarı hangisiyle ilişkili? (xG yok → dönüşüm yaklaşımı) | FBref (soccerdata) | ✅ **Tamamlandı** |
+| ⚽ **Football — EURO 2024 gol analizi** | Kapsamlı gol yapısı: ne zaman / nereden / nasıl + takım duran-top bağımlılığı | StatsBomb Open Data | ✅ **Tamamlandı** |
+| ⚽🔴🟡 **Football — Galatasaray 2025-26** | Süper Lig vs Şampiyonlar Ligi (iç sahada kral, Avrupa'da gerçeklik) **+ Osimhen ON/OFF** (LeBron on/off'un futbol versiyonu) | FBref (kullanıcı CSV export) | ✅ **Tamamlandı** |
 
 ## Ortam
 
@@ -40,6 +42,6 @@ Her modülün kendi `README.md`, `requirements.txt` ve `SOURCES.md` dosyası var
 4. **İş odaklı çıkarım** — her analiz "ne yapmalı?" sorusuna somut yanıt verir.
 
 ---
-*7 analiz tamamlandı: baseball, basketball eFG, Lakers on/off, NBA vs EuroLeague,
-京都ハンナリーズ B.League, football WC2022 (xG) ve WC2026 (xG'siz). Üç branş da
-(beyzbol, basketbol, futbol) aynı "beklenen vs gerçek" çerçevesiyle kapsanmıştır.*
+*9 analiz tamamlandı: baseball, basketball eFG, Lakers on/off, NBA vs EuroLeague,
+京都ハンナリーズ B.League, football WC2022 (xG), WC2026 (xG'siz), EURO 2024 gol analizi
+ve Galatasaray 2025-26. Üç branş da (beyzbol, basketbol, futbol) kapsanmıştır.*

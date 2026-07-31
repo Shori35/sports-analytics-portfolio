@@ -78,9 +78,19 @@ football/
 ├── report/
 │   ├── football_xg_report.pdf     # ✅ 2022 — 6 sayfa Japonca PDF
 │   └── football_2026_report.pdf   # ✅ 2026 — 6 sayfa Japonca PDF
+├── euro2024/              # ✅ EURO 2024 kapsamlı GOL analizi (kendi README/SOURCES'u)
+│   ├── 07-09_*.py · data/ · fig/ · report/euro2024_goals_report.pdf
+│   └── (ne zaman/nereden/nasıl + takım duran-top; StatsBomb)
+├── galatasaray/           # ✅ Galatasaray 2025-26: Süper Lig vs UCL (kendi README/SOURCES'u)
+│   ├── 12-13_*.py · data/ (FBref export) · fig/ · report/galatasaray_2025_26_report.pdf
+│   └── (atak/savunma/şut farkı/gol zamanlaması/stil/golcüler; xG yok — FBref export)
 ├── README.md
 └── SOURCES.md
 ```
+
+> **Not:** `euro2024/` aslında J.League için istenmişti; J.League'de ücretsiz olay-düzeyi
+> veri (konum/tip) olmadığından (StatsBomb kapsamıyor; FBref J1 CAPTCHA veriyor) aynı
+> analiz StatsBomb'un eksiksiz kapsadığı EURO 2024'e uygulandı. Detay: `euro2024/README.md`.
 
 ---
 

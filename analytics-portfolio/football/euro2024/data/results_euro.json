@@ -1,0 +1,191 @@
+{
+  "tournament": {
+    "matches": 51,
+    "shot_goals": 107,
+    "total_shots": 1316,
+    "xg_total": 120.8,
+    "conv": 0.081,
+    "note_owngoals": 10
+  },
+  "timing": {
+    "1-15": 17,
+    "16-30": 19,
+    "31-45": 9,
+    "45+": 2,
+    "46-60": 17,
+    "61-75": 16,
+    "76-90": 13,
+    "90+": 12,
+    "延長": 2
+  },
+  "avg_minute": 50.0,
+  "second_half_pct": 0.561,
+  "late_75plus_pct": 0.252,
+  "loc": {
+    "n_located": 107,
+    "in_box_pct": 0.832,
+    "in_six_pct": 0.196,
+    "outside_box_pct": 0.168,
+    "avg_dist_yd": 13.5
+  },
+  "situation": {
+    "オープンプレー": 69,
+    "コーナー": 15,
+    "フリーキック": 14,
+    "ペナルティ": 9
+  },
+  "setpiece_pct": 0.355,
+  "body_part": {
+    "右足": 59,
+    "左足": 29,
+    "ヘディング": 18,
+    "その他": 1
+  },
+  "header_pct": 0.168,
+  "team_setpiece": [
+    {
+      "team": "Poland",
+      "goals": 3,
+      "sp": 3,
+      "sp_pct": 1.0
+    },
+    {
+      "team": "France",
+      "goals": 2,
+      "sp": 2,
+      "sp_pct": 1.0
+    },
+    {
+      "team": "Serbia",
+      "goals": 1,
+      "sp": 1,
+      "sp_pct": 1.0
+    },
+    {
+      "team": "Italy",
+      "goals": 3,
+      "sp": 2,
+      "sp_pct": 0.6666666666666666
+    },
+    {
+      "team": "Turkey",
+      "goals": 8,
+      "sp": 4,
+      "sp_pct": 0.5
+    },
+    {
+      "team": "Georgia",
+      "goals": 4,
+      "sp": 2,
+      "sp_pct": 0.5
+    },
+    {
+      "team": "Romania",
+      "goals": 4,
+      "sp": 2,
+      "sp_pct": 0.5
+    },
+    {
+      "team": "Belgium",
+      "goals": 2,
+      "sp": 1,
+      "sp_pct": 0.5
+    },
+    {
+      "team": "Slovenia",
+      "goals": 2,
+      "sp": 1,
+      "sp_pct": 0.5
+    },
+    {
+      "team": "Netherlands",
+      "goals": 9,
+      "sp": 4,
+      "sp_pct": 0.4444444444444444
+    },
+    {
+      "team": "England",
+      "goals": 8,
+      "sp": 3,
+      "sp_pct": 0.375
+    },
+    {
+      "team": "Germany",
+      "goals": 11,
+      "sp": 4,
+      "sp_pct": 0.36363636363636365
+    },
+    {
+      "team": "Austria",
+      "goals": 6,
+      "sp": 2,
+      "sp_pct": 0.3333333333333333
+    },
+    {
+      "team": "Czech Republic",
+      "goals": 3,
+      "sp": 1,
+      "sp_pct": 0.3333333333333333
+    },
+    {
+      "team": "Portugal",
+      "goals": 3,
+      "sp": 1,
+      "sp_pct": 0.3333333333333333
+    },
+    {
+      "team": "Switzerland",
+      "goals": 8,
+      "sp": 2,
+      "sp_pct": 0.25
+    },
+    {
+      "team": "Spain",
+      "goals": 14,
+      "sp": 3,
+      "sp_pct": 0.21428571428571427
+    },
+    {
+      "team": "Slovakia",
+      "goals": 4,
+      "sp": 0,
+      "sp_pct": 0.0
+    },
+    {
+      "team": "Albania",
+      "goals": 3,
+      "sp": 0,
+      "sp_pct": 0.0
+    },
+    {
+      "team": "Croatia",
+      "goals": 2,
+      "sp": 0,
+      "sp_pct": 0.0
+    },
+    {
+      "team": "Denmark",
+      "goals": 2,
+      "sp": 0,
+      "sp_pct": 0.0
+    },
+    {
+      "team": "Hungary",
+      "goals": 2,
+      "sp": 0,
+      "sp_pct": 0.0
+    },
+    {
+      "team": "Ukraine",
+      "goals": 2,
+      "sp": 0,
+      "sp_pct": 0.0
+    },
+    {
+      "team": "Scotland",
+      "goals": 1,
+      "sp": 0,
+      "sp_pct": 0.0
+    }
+  ]
+}

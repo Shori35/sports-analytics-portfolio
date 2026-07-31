@@ -1,0 +1,55 @@
+# Veri Kaynakları ve Referanslar — Galatasaray 2025-26
+
+## Birincil Veri Kaynağı
+- **FBref (Sports Reference) — Galatasaray 2025-26** (Süper Lig + Şampiyonlar Ligi).
+  Veri, **kullanıcı tarafından FBref'ten CSV olarak dışa aktarılıp** (her tablonun
+  "Share & Export → Get table as CSV" özelliğiyle) paylaşıldı; `data/raw_*.csv` altında.
+- Alınan tablolar (her biri iki yarışma ayrı, gerekli yerlerde For/Against):
+  | Dosya | FBref tablosu | İçerik |
+  |-------|---------------|--------|
+  | `raw_fixtures.csv` | Scores & Fixtures | sonuç, GF/GA, topa sahiplik, dizil., ev/dep. |
+  | `raw_shooting.csv` | Shooting (maç log) | Sh, SoT, SoT%, G/Sh, G/SoT, PK (kendi+rakip) |
+  | `raw_misc.csv` | Miscellaneous | kart, faul, ofsayt, kros, kesme, OG (kendi+rakip) |
+  | `raw_standard.csv` | Standard Stats | oyuncu gol/asist/PK/dakika |
+  | `raw_goalkeeping.csv` | Goalkeeping | kurtarış, Save%, CS (UCL temiz; SL kısmen eksik) |
+  | `raw_goallogs.csv` | Goal Logs | **her gol/yenen golün dakikası, golcü, asist, OG** |
+  | `raw_osimhen_matchlog.csv` | V. Osimhen — Match Logs (Summary) | maç maç dakika/gol/asist/şut/SoT (on/off için) |
+
+## Neden FBref export (StatsBomb değil)?
+- StatsBomb açık verisi **Türkiye Süper Ligi'ni ve 2025-26 UCL'yi kapsamıyor** (kontrol
+  edildi). FBref'te Galatasaray verisi var ama **script erişimi CAPTCHA/bot-korumasına**
+  takıldı (J.League denemesinde otomatik CAPTCHA çözümü tetiklendi → durduruldu, aşılmadı).
+- Çözüm: kullanıcı FBref'e kendi tarayıcısından erişip tabloları **meşru şekilde CSV
+  export** etti; analiz bu CSV'lerden çalışır → **tam tekrar üretilebilir**.
+
+## Önemli Sınır: xG / konum yok
+FBref, **Süper Lig için xG, şut mesafesi/konumu, vücut bölümü verisi sağlamıyor** (Opta
+ileri verisi bu ligde yok). Dolayısıyla bu analiz **gerçek sayım istatistikleri**
+(şut, isabet, gol, kart, kros...) **+ gol zamanlaması** (Goal Logs) temellidir;
+chansın "kalitesi" (xG) değerlendirilmemiştir.
+
+## Metrik Tanımları
+- **Dönüşüm (G/Sh):** gol / şut. **Şut farkı:** kendi şut − rakip şut (maç başı).
+- **Gol zamanlaması:** Goal Logs'taki dakika; 45+X → "45+", 90+X → "90+", >90 → "延長"
+  (uzatma, UCL playoff). Ortalama: saat dakikası (base).
+- **Duran top:** *Bu veri setinde ayrıştırılamaz* (Goal Logs gol tipini vermez; sadece OG işaretli).
+- Gol sayıları rakip oyuncuların **kendi kalelerine** attıkları golleri içerir
+  (Süper Lig 4, UCL 1); golcü sıralamasında OG hariç.
+
+## Ana Bulgular (özet)
+- Süper Lig: 24-5-5, 77 puan, +47; şut farkı +6.2/maç; dönüşüm 0.14; yenen 0.88/maç.
+- UCL: 5-1-6, R16; şut farkı −2.4/maç; dönüşüm 0.11; yenen 1.67/maç.
+- Osimhen 22 gol (UCL 7); Icardi 14 (yalnız lig). 75'+ gollerin ~%23'ü (ligde geç-gol gücü).
+
+## Üretilen Dosyalar
+| Dosya | İçerik |
+|-------|--------|
+| `data/results_gala.json` | Hesaplanan tüm sonuçlar (rapor girdisi) |
+| `fig/fig1-6_*.png` | Atak / savunma / şut farkı / zamanlama / stil / golcüler |
+| `report/galatasaray_2025_26_report.pdf` | ✅ Takım analizi — Japonca rapor (6 sayfa) |
+| `fig/onoff_fig1-4_*.png` | Osimhen on/off grafikleri (takım / sonuç / katkı / zaman çizelgesi) |
+| `data/results_osimhen.json` | Osimhen on/off hesap sonuçları |
+| `report/osimhen_onoff_report.pdf` | ✅ Osimhen ON/OFF — Japonca rapor (4 sayfa) |
+
+> Veri: FBref / Sports Reference (kullanıcı CSV export'u), erişim 2026-07.
+> Atıf gereği: **FBref / Sports Reference**.

@@ -1,0 +1,54 @@
+{
+  "ON": {
+    "matches": 22,
+    "W": 17,
+    "D": 3,
+    "L": 2,
+    "ppg": 2.45,
+    "gf": 55,
+    "gf_pg": 2.5,
+    "ga": 18,
+    "ga_pg": 0.82,
+    "sh_pg": 16.8,
+    "sot_pg": 6.0,
+    "conv": 0.149,
+    "poss": 60.5,
+    "win_pct": 0.773
+  },
+  "OFF": {
+    "matches": 12,
+    "W": 7,
+    "D": 2,
+    "L": 3,
+    "ppg": 1.92,
+    "gf": 22,
+    "gf_pg": 1.83,
+    "ga": 12,
+    "ga_pg": 1.0,
+    "sh_pg": 15.6,
+    "sot_pg": 5.2,
+    "conv": 0.118,
+    "poss": 64.8,
+    "win_pct": 0.583
+  },
+  "drop": {
+    "gf_pg_pct": 26.8,
+    "conv_pct": 20.8,
+    "ppg_pct": 21.6
+  },
+  "osimhen": {
+    "matches": 22,
+    "starts": 19,
+    "min": 1707,
+    "goals": 15,
+    "assists": 5,
+    "ga": 20,
+    "shots": 96,
+    "sot": 40,
+    "goals_per90": 0.79,
+    "involvement_pct": 0.364,
+    "goal_share": 0.273,
+    "shot_share": 0.259,
+    "team_gf_on": 55
+  }
+}
