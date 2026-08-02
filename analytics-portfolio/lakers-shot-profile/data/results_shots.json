@@ -1,0 +1,98 @@
+{
+  "offense": {
+    "リム": {
+      "lal_share": 26.8,
+      "lg_share": 28.4,
+      "share_rank": 22,
+      "lal_pct": 74.4,
+      "lg_pct": 67.1
+    },
+    "ペイント": {
+      "lal_share": 22.6,
+      "lg_share": 20.0,
+      "share_rank": 8,
+      "lal_pct": 49.4,
+      "lg_pct": 44.6
+    },
+    "ミッド": {
+      "lal_share": 11.2,
+      "lg_share": 10.1,
+      "share_rank": 12,
+      "lal_pct": 44.6,
+      "lg_pct": 41.6
+    },
+    "コーナー3": {
+      "lal_share": 10.0,
+      "lg_share": 10.8,
+      "share_rank": 25,
+      "lal_pct": 34.6,
+      "lg_pct": 38.6
+    },
+    "アバブ3": {
+      "lal_share": 29.3,
+      "lg_share": 30.7,
+      "share_rank": 21,
+      "lal_pct": 36.4,
+      "lg_pct": 35.0
+    }
+  },
+  "offense_groups": {
+    "rim_rate": 26.8,
+    "lg_rim_rate": 28.4,
+    "rim_rank": 22,
+    "three_rate": 39.4,
+    "lg_three_rate": 41.5,
+    "three_rank": 22,
+    "mid_rate": 11.2,
+    "lg_mid_rate": 10.1,
+    "mid_rank": 12
+  },
+  "defense": {
+    "リム": {
+      "lal_share": 28.4,
+      "lg_share": 28.4,
+      "share_rank": 14,
+      "lal_pct": 72.0,
+      "lg_pct": 67.0
+    },
+    "ペイント": {
+      "lal_share": 20.3,
+      "lg_share": 20.0,
+      "share_rank": 17,
+      "lal_pct": 43.2,
+      "lg_pct": 44.5
+    },
+    "ミッド": {
+      "lal_share": 10.0,
+      "lg_share": 10.1,
+      "share_rank": 16,
+      "lal_pct": 45.1,
+      "lg_pct": 41.6
+    },
+    "コーナー3": {
+      "lal_share": 11.2,
+      "lg_share": 10.7,
+      "share_rank": 9,
+      "lal_pct": 37.6,
+      "lg_pct": 38.7
+    },
+    "アバブ3": {
+      "lal_share": 30.0,
+      "lg_share": 30.8,
+      "share_rank": 21,
+      "lal_pct": 34.3,
+      "lg_pct": 35.0
+    }
+  },
+  "defense_groups": {
+    "rim_rate": 28.4,
+    "lg_rim_rate": 28.4,
+    "rim_rank": 14,
+    "three_rate": 41.2,
+    "lg_three_rate": 41.5,
+    "three_rank": 15,
+    "mid_rate": 10.0,
+    "lg_mid_rate": 10.1,
+    "mid_rank": 16
+  }
+}

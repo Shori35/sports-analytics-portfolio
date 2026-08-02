@@ -1,0 +1,178 @@
+{
+  "n_goals": 89,
+  "assisted": 64,
+  "solo": 25,
+  "assisted_pct": 0.719,
+  "top_scorers": [
+    [
+      "Victor Osimhen",
+      22
+    ],
+    [
+      "Mauro Icardi",
+      14
+    ],
+    [
+      "Barış Alper Yılmaz",
+      9
+    ],
+    [
+      "Yunus Akgün",
+      9
+    ],
+    [
+      "Leroy Sané",
+      7
+    ],
+    [
+      "Gabriel Sara",
+      6
+    ],
+    [
+      "Eren Elmalı",
+      3
+    ],
+    [
+      "Lucas Torreira",
+      3
+    ],
+    [
+      "Mario Lemina",
+      3
+    ],
+    [
+      "Davinson Sánchez",
+      2
+    ]
+  ],
+  "top_assisters": [
+    [
+      "Barış Alper Yılmaz",
+      12
+    ],
+    [
+      "Yunus Akgün",
+      9
+    ],
+    [
+      "Leroy Sané",
+      7
+    ],
+    [
+      "Victor Osimhen",
+      7
+    ],
+    [
+      "Gabriel Sara",
+      5
+    ],
+    [
+      "Lucas Torreira",
+      4
+    ],
+    [
+      "Roland Sallai",
+      3
+    ],
+    [
+      "İlkay Gündoğan",
+      3
+    ],
+    [
+      "Noa Lang",
+      3
+    ],
+    [
+      "Wilfried Singo",
+      2
+    ]
+  ],
+  "top_duos": [
+    [
+      [
+        "B. A. Yılmaz",
+        "Y. Akgün"
+      ],
+      3
+    ],
+    [
+      [
+        "Sané",
+        "Osimhen"
+      ],
+      3
+    ],
+    [
+      [
+        "Y. Akgün",
+        "Osimhen"
+      ],
+      3
+    ],
+    [
+      [
+        "Sara",
+        "D. Sánchez"
+      ],
+      2
+    ],
+    [
+      [
+        "Y. Akgün",
+        "Icardi"
+      ],
+      2
+    ],
+    [
+      [
+        "Y. Akgün",
+        "Sara"
+      ],
+      2
+    ],
+    [
+      [
+        "B. A. Yılmaz",
+        "Icardi"
+      ],
+      2
+    ],
+    [
+      [
+        "Osimhen",
+        "Y. Akgün"
+      ],
+      2
+    ],
+    [
+      [
+        "Lemina",
+        "Osimhen"
+      ],
+      2
+    ],
+    [
+      [
+        "B. A. Yılmaz",
+        "Elmalı"
+      ],
+      1
+    ],
+    [
+      [
+        "Torreira",
+        "Icardi"
+      ],
+      1
+    ],
+    [
+      [
+        "Sané",
+        "Elmalı"
+      ],
+      1
+    ]
+  ],
+  "unique_scorers": 17,
+  "unique_assisters": 18
+}

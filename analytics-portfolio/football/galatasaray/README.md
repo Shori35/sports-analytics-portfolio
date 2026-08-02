@@ -53,11 +53,19 @@ galatasaray/
 ├── 13_report_galatasaray.py    # → report/galatasaray_2025_26_report.pdf (takım analizi)
 ├── 14_osimhen_onoff.py         # Osimhen var/yok split + 4 grafik → fig/onoff_*, results_osimhen.json
 ├── 15_report_osimhen.py        # → report/osimhen_onoff_report.pdf
+├── 16_assist_network.py        # gol yaratım ağı (Scorer+Assist) → fig/net_*, results_network.json
+├── 17_report_assist.py         # → report/galatasaray_assist_network_report.pdf
 ├── data/   # raw_fixtures/shooting/misc/standard/goalkeeping/goallogs/osimhen_matchlog.csv + results_*.json
-├── fig/    # fig1-6 (takım) + onoff_fig1-4 (Osimhen)
-├── report/ # galatasaray_2025_26_report.pdf ✅  +  osimhen_onoff_report.pdf ✅
+├── fig/    # fig1-6 (takım) + onoff_fig1-4 (Osimhen) + net_fig1-4 (assist ağı)
+├── report/ # galatasaray_2025_26_report.pdf ✅  +  osimhen_onoff_report.pdf ✅  +  galatasaray_assist_network_report.pdf ✅
 ├── README.md · SOURCES.md
 ```
+
+### 🕸️ Bonus 2: Gol Yaratım Ağı (assist network)
+89 golün **%72'si asistli**. En büyük yaratıcı **Barış Alper Yılmaz** (12A+9G, çift tehdit),
+ Yunus Akgün hub (9A+9G); finish Osimhen (22G) & Icardi'de (14G) yoğun. En güçlü kombolar:
+Sané→Osimhen, Yunus→Osimhen, Barış Alper→Yunus. Yaratım **dağınık**, bitiricilik **konsantre**
+→ Osimhen on/off bulgusuyla tutarlı. Çalıştırma: `16_assist_network.py` → `17_report_assist.py`.
 
 ```bash
 .venv\Scripts\python.exe football\galatasaray\12_analyze_galatasaray.py   # takım analizi

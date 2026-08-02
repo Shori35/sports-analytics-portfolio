@@ -50,6 +50,9 @@ chansın "kalitesi" (xG) değerlendirilmemiştir.
 | `fig/onoff_fig1-4_*.png` | Osimhen on/off grafikleri (takım / sonuç / katkı / zaman çizelgesi) |
 | `data/results_osimhen.json` | Osimhen on/off hesap sonuçları |
 | `report/osimhen_onoff_report.pdf` | ✅ Osimhen ON/OFF — Japonca rapor (4 sayfa) |
+| `fig/net_fig1-4_*.png` | Gol yaratım ağı grafikleri (ağ / yaratıcı-bitirici / kombo / yayılım) |
+| `data/results_network.json` | Assist ağı hesap sonuçları |
+| `report/galatasaray_assist_network_report.pdf` | ✅ Gol yaratım ağı — Japonca rapor (4 sayfa) |
 
 > Veri: FBref / Sports Reference (kullanıcı CSV export'u), erişim 2026-07.
 > Atıf gereği: **FBref / Sports Reference**.

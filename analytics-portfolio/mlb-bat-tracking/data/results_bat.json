@@ -1,0 +1,215 @@
+{
+  "n": 459,
+  "corr": {
+    "batspeed_barrel": {
+      "r": 0.677,
+      "p": 0.0,
+      "n": 437
+    },
+    "batspeed_whiff": {
+      "r": 0.525,
+      "p": 0.0,
+      "n": 459
+    },
+    "batspeed_woba": {
+      "r": 0.342,
+      "p": 0.0,
+      "n": 459
+    },
+    "squaredup_woba": {
+      "r": 0.212,
+      "p": 0.0,
+      "n": 459
+    },
+    "blast_woba": {
+      "r": 0.676,
+      "p": 0.0,
+      "n": 459
+    },
+    "swinglen_whiff": {
+      "r": 0.348,
+      "p": 0.0,
+      "n": 459
+    },
+    "swinglen_batspeed": {
+      "r": 0.567,
+      "p": 0.0,
+      "n": 459
+    }
+  },
+  "league_avg_bat_speed": 71.9,
+  "top_bat_speed": [
+    {
+      "short": "Caminero",
+      "avg_bat_speed": 79.904,
+      "brl_percent": 13.4,
+      "est_woba": 0.37
+    },
+    {
+      "short": "Stanton",
+      "avg_bat_speed": 79.335,
+      "brl_percent": 18.0,
+      "est_woba": 0.326
+    },
+    {
+      "short": "Walker",
+      "avg_bat_speed": 79.148,
+      "brl_percent": 13.5,
+      "est_woba": 0.364
+    },
+    {
+      "short": "Cruz",
+      "avg_bat_speed": 78.361,
+      "brl_percent": 16.4,
+      "est_woba": 0.358
+    },
+    {
+      "short": "Kurtz",
+      "avg_bat_speed": 78.192,
+      "brl_percent": 18.0,
+      "est_woba": 0.374
+    },
+    {
+      "short": "Jones",
+      "avg_bat_speed": 77.896,
+      "brl_percent": 12.0,
+      "est_woba": 0.287
+    },
+    {
+      "short": "Smith",
+      "avg_bat_speed": 77.528,
+      "brl_percent": 11.4,
+      "est_woba": 0.33
+    },
+    {
+      "short": "Mitchell",
+      "avg_bat_speed": 77.413,
+      "brl_percent": 14.5,
+      "est_woba": 0.353
+    },
+    {
+      "short": "Caglianone",
+      "avg_bat_speed": 77.402,
+      "brl_percent": 14.6,
+      "est_woba": 0.35
+    },
+    {
+      "short": "Adell",
+      "avg_bat_speed": 77.328,
+      "brl_percent": 8.6,
+      "est_woba": 0.328
+    }
+  ],
+  "top_blast": [
+    {
+      "short": "Caminero",
+      "blast_per_swing": 0.199,
+      "avg_bat_speed": 79.904,
+      "est_woba": 0.37
+    },
+    {
+      "short": "Alvarez",
+      "blast_per_swing": 0.184,
+      "avg_bat_speed": 76.096,
+      "est_woba": 0.477
+    },
+    {
+      "short": "Soto",
+      "blast_per_swing": 0.182,
+      "avg_bat_speed": 72.154,
+      "est_woba": 0.422
+    },
+    {
+      "short": "Tatis Jr.",
+      "blast_per_swing": 0.177,
+      "avg_bat_speed": 76.066,
+      "est_woba": 0.356
+    },
+    {
+      "short": "Díaz",
+      "blast_per_swing": 0.177,
+      "avg_bat_speed": 73.845,
+      "est_woba": 0.355
+    },
+    {
+      "short": "Wood",
+      "blast_per_swing": 0.176,
+      "avg_bat_speed": 76.906,
+      "est_woba": 0.423
+    },
+    {
+      "short": "Guerrero Jr.",
+      "blast_per_swing": 0.168,
+      "avg_bat_speed": 76.296,
+      "est_woba": 0.342
+    },
+    {
+      "short": "Ramírez",
+      "blast_per_swing": 0.168,
+      "avg_bat_speed": 72.305,
+      "est_woba": 0.295
+    },
+    {
+      "short": "Caglianone",
+      "blast_per_swing": 0.168,
+      "avg_bat_speed": 77.402,
+      "est_woba": 0.35
+    },
+    {
+      "short": "Bauers",
+      "blast_per_swing": 0.167,
+      "avg_bat_speed": 76.773,
+      "est_woba": 0.357
+    }
+  ],
+  "elite_combiners": [
+    {
+      "short": "Alvarez",
+      "avg_bat_speed": 76.096,
+      "squared_up_per_swing": 0.263,
+      "est_woba": 0.477
+    },
+    {
+      "short": "Wood",
+      "avg_bat_speed": 76.906,
+      "squared_up_per_swing": 0.248,
+      "est_woba": 0.423
+    },
+    {
+      "short": "Soto",
+      "avg_bat_speed": 72.154,
+      "squared_up_per_swing": 0.35,
+      "est_woba": 0.422
+    },
+    {
+      "short": "Ohtani",
+      "avg_bat_speed": 74.669,
+      "squared_up_per_swing": 0.277,
+      "est_woba": 0.411
+    },
+    {
+      "short": "Chaparro",
+      "avg_bat_speed": 74.604,
+      "squared_up_per_swing": 0.248,
+      "est_woba": 0.399
+    },
+    {
+      "short": "Vargas",
+      "avg_bat_speed": 74.089,
+      "squared_up_per_swing": 0.273,
+      "est_woba": 0.39
+    },
+    {
+      "short": "Witt Jr.",
+      "avg_bat_speed": 73.76,
+      "squared_up_per_swing": 0.29,
+      "est_woba": 0.386
+    },
+    {
+      "short": "Baldwin",
+      "avg_bat_speed": 74.895,
+      "squared_up_per_swing": 0.247,
+      "est_woba": 0.385
+    }
+  ]
+}
