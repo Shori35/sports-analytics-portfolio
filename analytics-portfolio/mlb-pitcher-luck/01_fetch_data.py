@@ -1,0 +1,42 @@
+# -*- coding: utf-8 -*-
+"""
+01_fetch_data.py — Pull MLB 2026 (season-to-date) PITCHER expected-stats + contact-quality
+and cache to CSV. For a skill-vs-luck / regression analysis: ERA vs xERA (expected ERA).
+
+Sources (free, public):
+  - Baseball Savant expected-statistics leaderboard (type=pitcher): era, xera,
+    era_minus_xera_diff, woba, est_woba (xwOBA against) ...  (requests + browser UA; urllib 403s)
+  - pybaseball statcast_pitcher_exitvelo_barrels (2026): brl_percent (barrel% allowed),
+    ev95percent (hard-hit% allowed), avg_hit_speed — the contact-quality skill behind xERA.
+"""
+import os, io, warnings
+warnings.filterwarnings("ignore")
+import requests
+import pandas as pd
+from pybaseball import statcast_pitcher_exitvelo_barrels
+
+YEAR = 2026
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(HERE, "data")
+os.makedirs(DATA, exist_ok=True)
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                    "(KHTML, like Gecko) Chrome/120 Safari/537.36"}
+
+
+def main():
+    url = ("https://baseballsavant.mlb.com/leaderboard/expected_statistics?type=pitcher"
+           "&year=%d&position=&team=&filterType=bip&min=q&csv=true" % YEAR)
+    r = requests.get(url, headers=UA, timeout=90)
+    r.raise_for_status()
+    xs = pd.read_csv(io.StringIO(r.text))
+    xs.to_csv(os.path.join(DATA, "pitcher_expected_2026.csv"), index=False, encoding="utf-8-sig")
+    print(f"expected-stats (pitchers): {xs.shape}")
+
+    bb = statcast_pitcher_exitvelo_barrels(YEAR, minBBE=50)
+    bb.to_csv(os.path.join(DATA, "pitcher_exitvelo_2026.csv"), index=False, encoding="utf-8-sig")
+    print(f"exitvelo/barrels (pitchers): {bb.shape}")
+    print("Done — saved 2 CSVs.")
+
+
+if __name__ == "__main__":
+    main()

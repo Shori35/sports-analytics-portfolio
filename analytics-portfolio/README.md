@@ -7,6 +7,7 @@ modülleri. Her modül: Python pipeline + ham veri + grafikler + Japonca PDF rap
 |-------|------|--------------|-------|
 | ⚾ **Baseball** | xwOBA sapması → "şanslı/şanssız" vurucular (2025) + 2026 doğrulama | MLB Statcast (pybaseball) | ✅ **Tamamlandı** |
 | ⚾ **Baseball — Bat Tracking 2026** | Savırma hızı → güç mü şans mı; "blast" (hız×isabet) üretimi öngörür (r=0.68) | Baseball Savant / Statcast | ✅ **Tamamlandı** |
+| ⚾ **Baseball — Atıcı Şans/Regresyon 2026** | ERA vs xERA: şanslı/şanssız atıcılar, gerçek elit (regresyon adayları) | Baseball Savant / Statcast | ✅ **Tamamlandı** |
 | 🏀 **Basketball** | Beklenen vs gerçek eFG% → şut seçimi & şut yapıcılığı (2024-25) + 2025-26 doğrulama | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
 | 🏀💜💛 **Basketball — Lakers On/Off** | LeBron & Dončić: 4 senaryoda Lakers hücum verimliliği (2025-26) + robustluk | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
 | 🏀💜💛 **Basketball — Lakers Şut Profili & Savunma** | Bölge bazlı attığı vs verdiği şutlar (rim/mid/3P), lig kıyası (2025-26) | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
@@ -26,6 +27,7 @@ analytics-portfolio/
 ├── .venv/                 # Python 3.12 sanal ortamı (paylaşımlı)
 ├── baseball/              # ✅ MLB xwOBA şanslı/şanssız vurucular
 ├── mlb-bat-tracking/      # ✅ MLB 2026 bat tracking (savırma hızı → güç/temas)
+├── mlb-pitcher-luck/      # ✅ MLB 2026 atıcı ERA vs xERA (şans/regresyon)
 ├── basketball/            # ✅ NBA eFG şut analizi
 ├── basketball-lakers/     # ✅ Lakers LeBron & Dončić on/off
 ├── lakers-shot-profile/   # ✅ Lakers şut profili & savunma (bölge bazlı)
@@ -46,6 +48,7 @@ Her modülün kendi `README.md`, `requirements.txt` ve `SOURCES.md` dosyası var
 4. **İş odaklı çıkarım** — her analiz "ne yapmalı?" sorusuna somut yanıt verir.
 
 ---
-*12 analiz tamamlandı — beyzbol: xwOBA + bat tracking; basketbol: eFG, Lakers on/off,
-Lakers şut profili, NBA vs EuroLeague, 京都ハンナリーズ B.League; futbol: WC2022 xG,
-WC2026, EURO 2024 gol analizi, Galatasaray (sezon + Osimhen on/off + assist ağı).*
+*13 analiz tamamlandı — beyzbol: xwOBA vurucu, bat tracking, atıcı ERA vs xERA;
+basketbol: eFG, Lakers on/off, Lakers şut profili, NBA vs EuroLeague, 京都ハンナリーズ
+B.League; futbol: WC2022 xG, WC2026, EURO 2024 gol analizi, Galatasaray (sezon +
+Osimhen on/off + assist ağı).*
