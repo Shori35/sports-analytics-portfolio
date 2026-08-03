@@ -24,6 +24,7 @@ modülleri. Her modül: Python pipeline + ham veri + grafikler + Japonca PDF rap
 | ⚽🔴🟡 **Football — Galatasaray 2025-26** | Süper Lig vs UCL (iç sahada kral, Avrupa'da gerçeklik) **+ Osimhen ON/OFF** + **gol yaratım ağı** (assist network) | FBref (kullanıcı CSV export) | ✅ **Tamamlandı** |
 | ⚽ **Football — EURO 2024 Chance Creation (xA)** | Kim şans yaratıyor (finish değil): xA, kilit pas; Lamine Yamal zirvede | StatsBomb Open Data | ✅ **Tamamlandı** |
 | ⚽🇪🇸 **Football — İspanya Pas Ağı (EURO 2024)** | Şampiyonun top circulation yapısı: pas ağı + saha hâkimiyeti | StatsBomb Open Data | ✅ **Tamamlandı** |
+| ⚽🔴🟡 **Football — Barış Alper Yılmaz (GS)** | Kariyer eğrisi (golcü→üretici), 2025-26 rol kartı, pozisyon esnekliği, assist ağı, gol zamanlaması (**milli takım hariç**) | FBref (kullanıcı CSV export) | ✅ **Tamamlandı** |
 
 ## Ortam
 
@@ -43,7 +44,7 @@ analytics-portfolio/
 ├── nba-shot-selection/    # ✅ Şut seçimi & 3P devrimi
 ├── euroleague-vs-nba/     # ✅ NBA vs EuroLeague stil
 ├── kyoto-hannaryz/        # ✅ B.League takım analizi (Japonca)
-├── football/              # ✅ WC2022/WC2026/EURO2024(gol,xA,pas ağı)/Galatasaray(+Osimhen/assist)
+├── football/              # ✅ WC2022/WC2026/EURO2024(gol,xA,pas ağı)/Galatasaray(+Osimhen/assist)/Barış Alper (GS)
 └── README.md              # bu dosya
 ```
 
