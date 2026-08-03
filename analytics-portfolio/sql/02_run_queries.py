@@ -13,19 +13,16 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 eng = create_engine(database_url())
 
 sql = open(os.path.join(HERE, "queries.sql"), encoding="utf-8").read()
-# split on the banner comments so each labelled query runs separately
-blocks = re.split(r"\n-- =+\n", sql)
-for blk in blocks:
-    lines = [l for l in blk.splitlines() if l.strip()]
-    if not lines:
-        continue
-    title = next((l.lstrip("- ").strip() for l in lines if l.strip().startswith("-- Q")), None)
-    stmt = "\n".join(l for l in blk.splitlines() if not l.strip().startswith("--")).strip().rstrip(";")
+# split on each "-- Qn. <title>" header; keep the title, drop other comment lines
+parts = re.split(r"-- (Q\d+\..*)", sql)
+for i in range(1, len(parts), 2):
+    title = parts[i].strip()
+    body = parts[i + 1] if i + 1 < len(parts) else ""
+    stmt = "\n".join(l for l in body.splitlines() if not l.strip().startswith("--")).strip().rstrip(";")
     if not stmt:
         continue
     print("\n" + "=" * 90)
-    if title:
-        print(title)
+    print(title)
     print("=" * 90)
     try:
         print(pd.read_sql(stmt + ";", eng).to_string(index=False))

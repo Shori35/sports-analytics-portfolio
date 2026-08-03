@@ -90,16 +90,24 @@ UNION ALL
 -- ============================================================================
 -- Q7. 3-year moving average of a hitter's xwOBA (skill trend)
 --     Window frame: AVG(...) OVER (... ROWS BETWEEN 2 PRECEDING AND CURRENT ROW)
+--     Subject = the best 2025 xwOBA hitter AMONG those with >=5 seasons on record.
 -- ============================================================================
-SELECT player, year, xwoba,
-       ROUND(AVG(xwoba) OVER (PARTITION BY player_id ORDER BY year
-                              ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 3) AS xwoba_3yr_avg
-FROM   sports.mlb_hitter_seasons
-WHERE  player_id IN (SELECT player_id FROM sports.mlb_hitter_seasons
-                     GROUP BY player_id HAVING COUNT(*) >= 5)
-       AND player_id = (SELECT player_id FROM sports.mlb_hitter_seasons
-                        WHERE year = 2025 ORDER BY xwoba DESC LIMIT 1)
-ORDER  BY year;
+WITH veterans AS (
+    SELECT player_id FROM sports.mlb_hitter_seasons
+    GROUP BY player_id HAVING COUNT(*) >= 5
+),
+pick AS (
+    SELECT h.player_id
+    FROM   sports.mlb_hitter_seasons h JOIN veterans v USING (player_id)
+    WHERE  h.year = 2025
+    ORDER  BY h.xwoba DESC
+    LIMIT  1
+)
+SELECT h.player, h.year, h.xwoba,
+       ROUND(AVG(h.xwoba) OVER (ORDER BY h.year
+                                ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 3) AS xwoba_3yr_avg
+FROM   sports.mlb_hitter_seasons h JOIN pick USING (player_id)
+ORDER  BY h.year;
 
 -- ============================================================================
 -- Q8. Portfolio catalog: analyses per sport, with signature count

@@ -1,0 +1,137 @@
+
+==========================================================================================
+Q1. Luckiest hitters per season: rank by wOBA minus xwOBA (regression signal)
+==========================================================================================
+ year          player  pa  woba  xwoba  luck  luck_rank
+ 2025  Miguel Andujar 341 0.354  0.298 0.056          1
+ 2025  Harrison Bader 501 0.346  0.297 0.049          2
+ 2025      Nick Kurtz 489 0.419  0.372 0.047          3
+ 2025    Jacob Wilson 523 0.348  0.304 0.044          4
+ 2025  Hunter Goodman 579 0.359  0.322 0.037          5
+ 2025      Kyle Isbel 409 0.287  0.251 0.036          6
+ 2025 Shea Langeliers 522 0.365  0.329 0.036          6
+ 2025     Sal Frelick 594 0.332  0.299 0.033          8
+ 2025   Isaac Paredes 438 0.353  0.320 0.033          8
+ 2025       TJ Friedl 685 0.333  0.300 0.033          8
+
+==========================================================================================
+Q2. Does over-performance regress? Compare a hitter's "luck" in year N to their
+==========================================================================================
+     luck_bucket   n  avg_luck  avg_next_year_woba_change
+  1_lucky (>+15) 160     0.026                     -0.027
+       2_neutral 584    -0.001                     -0.005
+3_unlucky (<-15) 197    -0.026                      0.011
+
+==========================================================================================
+Q3. Best defenders by position, with percentile WITHIN position
+==========================================================================================
+             player      team position  oaa  runs_prevented  pos_pctile
+Pete Crow-Armstrong      Cubs       CF   22              19        1.00
+      JJ Wetherholt Cardinals       2B   19              14        1.00
+     Bobby Witt Jr.    Royals       SS   18              14        1.00
+   Ceddanne Rafaela   Red Sox       CF   13              12        0.83
+     Brayan Rocchio Guardians       SS   13               9        0.88
+     Ezequiel Duran   Rangers       SS   12               9        0.75
+     Dansby Swanson      Cubs       SS   11               8        0.25
+        Luis Arraez    Giants       2B   11               8        0.80
+         Joey Ortiz   Brewers       SS   11               8        0.25
+     Andrés Giménez Blue Jays       SS   11               9        0.25
+         Masyn Winn Cardinals       SS   11               8        0.25
+        Jacob Young Nationals       CF   10               9        0.67
+
+==========================================================================================
+Q4. NBA aging curve in SQL: average per-36 production & efficiency by age
+==========================================================================================
+ age  player_seasons  avg_pts36  avg_ts_pct
+  19              23      14.34        52.0
+  20             101      15.45        53.7
+  21             158      15.79        54.2
+  22             208      16.38        55.3
+  23             255      16.21        55.9
+  24             289      16.39        56.2
+  25             295      16.75        56.5
+  26             270      17.00        57.2
+  27             279      16.78        56.8
+  28             259      16.46        57.2
+  29             233      16.27        56.6
+  30             197      16.35        56.6
+  31             169      15.66        56.4
+  32             128      16.37        56.9
+  33             102      16.17        57.0
+  34              82      15.71        56.6
+  35              58      14.79        56.7
+  36              39      15.60        56.3
+  37              27      15.41        56.2
+
+==========================================================================================
+Q5. NFL QB value x accuracy quadrants vs league average (CTE + CASE)
+==========================================================================================
+      player team  dropbacks  epa_db  cpoe              quadrant
+      D.Maye   NE        539   0.297  10.8                 elite
+      J.Love   GB        459   0.237   5.5                 elite
+  M.Stafford   LA        617   0.229   1.6                 elite
+     B.Purdy   SF        295   0.199   7.2                 elite
+      J.Goff  DET        614   0.175   1.8                 elite
+  D.Prescott  DAL        628   0.162   2.2                 elite
+     D.Jones  IND        404   0.148   2.3                 elite
+     J.Allen  BUF        499   0.132   3.5                 elite
+     M.Jones   SF        302   0.127   3.7                 elite
+   P.Mahomes   KC        534   0.126   0.3 value_beyond_accuracy
+   S.Darnold  SEA        500   0.122   5.2                 elite
+    J.Burrow  CIN        276   0.107   4.7                 elite
+    C.Stroud  HOU        443   0.094   0.4 value_beyond_accuracy
+       B.Nix  DEN        633   0.086  -1.2 value_beyond_accuracy
+  C.Williams  CHI        590   0.075  -3.5 value_beyond_accuracy
+  T.Lawrence  JAX        598   0.058  -1.9 value_beyond_accuracy
+     J.Hurts  PHI        484   0.057   3.2                 elite
+   A.Rodgers  PIT        525   0.027   0.0            struggling
+T.Tagovailoa  MIA        412   0.021   2.0      accurate_limited
+   L.Jackson  BAL        336   0.020   1.8      accurate_limited
+   J.Herbert  LAC        566   0.008   1.6      accurate_limited
+  B.Mayfield   TB        578  -0.003  -2.1            struggling
+     M.Penix  ATL        289  -0.008  -3.6            struggling
+  J.Brissett  ARI        527  -0.010   1.6      accurate_limited
+   K.Cousins  ATL        279  -0.016  -2.8            struggling
+    T.Shough   NO        355  -0.020   1.6      accurate_limited
+      J.Dart  NYG        373  -0.021  -0.2            struggling
+     B.Young  CAR        503  -0.042   1.0            struggling
+    J.Flacco  CIN        430  -0.119  -2.8            struggling
+   S.Rattler   NO        272  -0.132   2.4      accurate_limited
+     G.Smith   LV        501  -0.147   0.7            struggling
+      C.Ward  TEN        592  -0.192  -2.9            struggling
+  J.McCarthy  MIN        270  -0.197  -5.7            struggling
+
+==========================================================================================
+Q6. Clutch reputation vs reality: who elevates / shrinks the most
+==========================================================================================
+    kind             player team  clutch_fga  clutch_ts  overall_ts  ts_delta
+elevates       VJ Edgecombe  PHI          46     0.7179      0.5403    0.1777
+elevates       Ryan Rollins  MIL          49     0.6954      0.5828    0.1126
+elevates         Saddiq Bey  NOP          45     0.6857      0.5794    0.1062
+elevates      Derrick White  BOS          42     0.6210      0.5289    0.0921
+elevates       James Harden  CLE          60     0.6853      0.6102    0.0751
+ shrinks     Paolo Banchero  ORL          80     0.3756      0.5664   -0.1908
+ shrinks Michael Porter Jr.  BKN          40     0.4349      0.5951   -0.1602
+ shrinks       Kon Knueppel  CHA          44     0.4743      0.6329   -0.1586
+ shrinks        Joel Embiid  PHI          40     0.4621      0.6046   -0.1425
+ shrinks    Zion Williamson  NOP          51     0.5148      0.6435   -0.1288
+
+==========================================================================================
+Q7. 3-year moving average of a hitter's xwOBA (skill trend)
+==========================================================================================
+     player  year  xwoba  xwoba_3yr_avg
+Aaron Judge  2021  0.418          0.418
+Aaron Judge  2022  0.468          0.443
+Aaron Judge  2023  0.466          0.451
+Aaron Judge  2024  0.480          0.471
+Aaron Judge  2025  0.460          0.469
+Aaron Judge  2026  0.415          0.452
+
+==========================================================================================
+Q8. Portfolio catalog: analyses per sport, with signature count
+==========================================================================================
+     sport  n_analyses  signature_projects                 signatures
+basketball          10                   0                        NaN
+  football          10                   1 Osimhen impact [SIGNATURE]
+  baseball           7                   1  wOBA forecast [SIGNATURE]
+       nfl           1                   0                        NaN
