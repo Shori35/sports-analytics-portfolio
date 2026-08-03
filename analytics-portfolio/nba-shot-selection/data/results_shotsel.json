@@ -1,0 +1,98 @@
+{
+  "league_mix": {
+    "2013-14": {
+      "リム": 32.4,
+      "ペイント": 15.0,
+      "ミッド": 26.9,
+      "コーナー3": 6.6,
+      "アバブ3": 19.1
+    },
+    "2025-26": {
+      "リム": 28.4,
+      "ペイント": 20.0,
+      "ミッド": 10.0,
+      "コーナー3": 10.8,
+      "アバブ3": 30.7
+    }
+  },
+  "three_rate_then": 25.7,
+  "three_rate_now": 41.5,
+  "mid_rate_then": 26.9,
+  "mid_rate_now": 10.0,
+  "corr_more_ortg": {
+    "r": 0.008,
+    "p": 0.9662
+  },
+  "corr_mid_ortg": {
+    "r": -0.037,
+    "p": 0.8461
+  },
+  "corr_three_ortg": {
+    "r": 0.078,
+    "p": 0.6837
+  },
+  "most_moreyball": [
+    {
+      "team": "Chicago Bulls",
+      "rim_plus_3": 79.5,
+      "mid": 4.5,
+      "OFF_RATING": 112.1
+    },
+    {
+      "team": "Portland Trail Blazers",
+      "rim_plus_3": 78.7,
+      "mid": 6.4,
+      "OFF_RATING": 113.1
+    },
+    {
+      "team": "Golden State Warriors",
+      "rim_plus_3": 75.3,
+      "mid": 7.9,
+      "OFF_RATING": 113.8
+    },
+    {
+      "team": "Brooklyn Nets",
+      "rim_plus_3": 74.9,
+      "mid": 7.2,
+      "OFF_RATING": 108.2
+    },
+    {
+      "team": "Charlotte Hornets",
+      "rim_plus_3": 74.8,
+      "mid": 6.0,
+      "OFF_RATING": 118.4
+    }
+  ],
+  "least_moreyball": [
+    {
+      "team": "Sacramento Kings",
+      "rim_plus_3": 56.5,
+      "mid": 16.1,
+      "OFF_RATING": 110.6
+    },
+    {
+      "team": "Houston Rockets",
+      "rim_plus_3": 62.3,
+      "mid": 13.5,
+      "OFF_RATING": 117.5
+    },
+    {
+      "team": "Dallas Mavericks",
+      "rim_plus_3": 64.4,
+      "mid": 12.8,
+      "OFF_RATING": 110.3
+    },
+    {
+      "team": "Utah Jazz",
+      "rim_plus_3": 66.0,
+      "mid": 9.9,
+      "OFF_RATING": 112.7
+    },
+    {
+      "team": "Los Angeles Lakers",
+      "rim_plus_3": 66.1,
+      "mid": 11.2,
+      "OFF_RATING": 117.0
+    }
+  ]
+}

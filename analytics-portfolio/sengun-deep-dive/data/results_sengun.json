@@ -1,0 +1,93 @@
+{
+  "profile": {
+    "得点": {
+      "val": 20.4,
+      "pct": 80.0
+    },
+    "アシスト": {
+      "val": 6.2,
+      "pct": 87.0
+    },
+    "リバウンド": {
+      "val": 8.9,
+      "pct": 92.0
+    },
+    "スティール": {
+      "val": 1.2,
+      "pct": 72.0
+    },
+    "ブロック": {
+      "val": 1.1,
+      "pct": 90.0
+    },
+    "USG%": {
+      "val": 0.259,
+      "pct": 80.0
+    },
+    "AST%": {
+      "val": 0.282,
+      "pct": 84.0
+    },
+    "TS%": {
+      "val": 0.569,
+      "pct": 30.0
+    }
+  },
+  "onoff": {
+    "on": {
+      "off": 117.1,
+      "def": 113.7,
+      "net": 3.4
+    },
+    "off": {
+      "off": 113.4,
+      "def": 105.2,
+      "net": 8.2
+    }
+  },
+  "sengun": {
+    "pts": 20.4,
+    "ast": 6.2,
+    "reb": 8.9,
+    "usg": 0.259,
+    "ast_pct": 0.282,
+    "ts": 0.569,
+    "gp": 72,
+    "min": 33.3
+  },
+  "comparison": [
+    {
+      "PLAYER_NAME": "Alperen Sengun",
+      "jp": "シェングン",
+      "PLAYER_ID": 1630578,
+      "PTS": 20.4,
+      "AST": 6.2,
+      "REB": 8.9,
+      "USG_PCT": 0.259,
+      "AST_PCT": 0.282,
+      "TS_PCT": 0.569
+    },
+    {
+      "PLAYER_NAME": "Nikola Jokić",
+      "jp": "ヨキッチ",
+      "PLAYER_ID": 203999,
+      "PTS": 27.7,
+      "AST": 10.7,
+      "REB": 12.9,
+      "USG_PCT": 0.289,
+      "AST_PCT": 0.458,
+      "TS_PCT": 0.67
+    },
+    {
+      "PLAYER_NAME": "Domantas Sabonis",
+      "jp": "サボニス",
+      "PLAYER_ID": 1627734,
+      "PTS": 15.8,
+      "AST": 4.1,
+      "REB": 11.4,
+      "USG_PCT": 0.223,
+      "AST_PCT": 0.209,
+      "TS_PCT": 0.59
+    }
+  ]
+}

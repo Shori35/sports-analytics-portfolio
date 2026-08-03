@@ -1,0 +1,187 @@
+{
+  "n": 251,
+  "lg_chase": 30.2,
+  "lg_contact": 75.7,
+  "corr_chase_woba": {
+    "r": -0.282,
+    "p": 0.0
+  },
+  "corr_contact_woba": {
+    "r": -0.113,
+    "p": 0.0749
+  },
+  "low_chase": [
+    {
+      "short": "Ward",
+      "chase_pct": 14.27,
+      "contact_pct": 80.78,
+      "est_woba": 0.346
+    },
+    {
+      "short": "Martin",
+      "chase_pct": 17.59,
+      "contact_pct": 80.29,
+      "est_woba": 0.31
+    },
+    {
+      "short": "Torres",
+      "chase_pct": 17.79,
+      "contact_pct": 77.45,
+      "est_woba": 0.332
+    },
+    {
+      "short": "McGonigle",
+      "chase_pct": 18.16,
+      "contact_pct": 83.7,
+      "est_woba": 0.359
+    },
+    {
+      "short": "Grisham",
+      "chase_pct": 18.18,
+      "contact_pct": 82.35,
+      "est_woba": 0.342
+    },
+    {
+      "short": "Julien",
+      "chase_pct": 19.12,
+      "contact_pct": 77.06,
+      "est_woba": 0.335
+    },
+    {
+      "short": "Carter",
+      "chase_pct": 19.38,
+      "contact_pct": 71.32,
+      "est_woba": 0.3
+    },
+    {
+      "short": "Betts",
+      "chase_pct": 19.67,
+      "contact_pct": 87.14,
+      "est_woba": 0.326
+    },
+    {
+      "short": "Soto",
+      "chase_pct": 19.77,
+      "contact_pct": 79.36,
+      "est_woba": 0.422
+    },
+    {
+      "short": "Crawford",
+      "chase_pct": 19.8,
+      "contact_pct": 82.2,
+      "est_woba": 0.325
+    }
+  ],
+  "high_contact": [
+    {
+      "short": "Arraez",
+      "contact_pct": 92.03,
+      "chase_pct": 33.17,
+      "est_woba": 0.307
+    },
+    {
+      "short": "Kwan",
+      "contact_pct": 91.14,
+      "chase_pct": 21.42,
+      "est_woba": 0.326
+    },
+    {
+      "short": "Frelick",
+      "contact_pct": 89.5,
+      "chase_pct": 23.79,
+      "est_woba": 0.281
+    },
+    {
+      "short": "Simpson",
+      "contact_pct": 89.36,
+      "chase_pct": 31.19,
+      "est_woba": 0.264
+    },
+    {
+      "short": "Hicks",
+      "contact_pct": 89.11,
+      "chase_pct": 26.77,
+      "est_woba": 0.311
+    },
+    {
+      "short": "Sanoja",
+      "contact_pct": 88.21,
+      "chase_pct": 40.43,
+      "est_woba": 0.273
+    },
+    {
+      "short": "Hoerner",
+      "contact_pct": 88.03,
+      "chase_pct": 31.65,
+      "est_woba": 0.326
+    },
+    {
+      "short": "Perdomo",
+      "contact_pct": 87.65,
+      "chase_pct": 21.07,
+      "est_woba": 0.327
+    },
+    {
+      "short": "Freeman",
+      "contact_pct": 87.2,
+      "chase_pct": 30.51,
+      "est_woba": 0.311
+    },
+    {
+      "short": "Betts",
+      "contact_pct": 87.14,
+      "chase_pct": 19.67,
+      "est_woba": 0.326
+    }
+  ],
+  "elite": [
+    {
+      "short": "Alvarez",
+      "chase_pct": 27.38,
+      "contact_pct": 80.45,
+      "est_woba": 0.477
+    },
+    {
+      "short": "Soto",
+      "chase_pct": 19.77,
+      "contact_pct": 79.36,
+      "est_woba": 0.422
+    },
+    {
+      "short": "Trout",
+      "chase_pct": 19.87,
+      "contact_pct": 76.6,
+      "est_woba": 0.396
+    },
+    {
+      "short": "Vargas",
+      "chase_pct": 22.25,
+      "contact_pct": 78.98,
+      "est_woba": 0.39
+    },
+    {
+      "short": "Freeman",
+      "chase_pct": 28.42,
+      "contact_pct": 78.03,
+      "est_woba": 0.383
+    },
+    {
+      "short": "Caminero",
+      "chase_pct": 28.88,
+      "contact_pct": 76.99,
+      "est_woba": 0.373
+    },
+    {
+      "short": "Nimmo",
+      "chase_pct": 29.14,
+      "contact_pct": 77.74,
+      "est_woba": 0.37
+    },
+    {
+      "short": "Aranda",
+      "chase_pct": 28.56,
+      "contact_pct": 78.83,
+      "est_woba": 0.359
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "by_type": [
+    {
+      "pitch": "スプリット",
+      "pitches": 11591,
+      "whiff": 34.7,
+      "rv100": 0.39,
+      "woba": 0.258,
+      "usage": 3.6
+    },
+    {
+      "pitch": "スライダー",
+      "pitches": 39168,
+      "whiff": 34.4,
+      "rv100": 0.45,
+      "woba": 0.291,
+      "usage": 12.1
+    },
+    {
+      "pitch": "カーブ",
+      "pitches": 18566,
+      "whiff": 33.7,
+      "rv100": 0.22,
+      "woba": 0.272,
+      "usage": 5.8
+    },
+    {
+      "pitch": "スイーパー",
+      "pitches": 22415,
+      "whiff": 32.5,
+      "rv100": 0.36,
+      "woba": 0.277,
+      "usage": 6.9
+    },
+    {
+      "pitch": "チェンジアップ",
+      "pitches": 31403,
+      "whiff": 32.4,
+      "rv100": 0.44,
+      "woba": 0.271,
+      "usage": 9.7
+    },
+    {
+      "pitch": "スラーブ",
+      "pitches": 1401,
+      "whiff": 30.0,
+      "rv100": 1.14,
+      "woba": 0.249,
+      "usage": 0.4
+    },
+    {
+      "pitch": "カッター",
+      "pitches": 19768,
+      "whiff": 22.8,
+      "rv100": 0.27,
+      "woba": 0.349,
+      "usage": 6.1
+    },
+    {
+      "pitch": "4シーム",
+      "pitches": 120715,
+      "whiff": 21.7,
+      "rv100": 0.24,
+      "woba": 0.335,
+      "usage": 37.4
+    },
+    {
+      "pitch": "シンカー",
+      "pitches": 57520,
+      "whiff": 13.5,
+      "rv100": 0.5,
+      "woba": 0.347,
+      "usage": 17.8
+    }
+  ],
+  "rv_whiff_corr": 0.2,
+  "min_pitches_indiv": 250,
+  "nastiest": [
+    {
+      "name": "Miller",
+      "jp": "スライダー",
+      "whiff_percent": 55.7,
+      "woba": 0.178,
+      "pitches": 396
+    },
+    {
+      "name": "Miller",
+      "jp": "スライダー",
+      "whiff_percent": 54.9,
+      "woba": 0.192,
+      "pitches": 258
+    },
+    {
+      "name": "Cruz",
+      "jp": "スプリット",
+      "whiff_percent": 53.3,
+      "woba": 0.239,
+      "pitches": 427
+    },
+    {
+      "name": "Burns",
+      "jp": "スライダー",
+      "whiff_percent": 51.2,
+      "woba": 0.202,
+      "pitches": 701
+    },
+    {
+      "name": "Skubal",
+      "jp": "チェンジアップ",
+      "whiff_percent": 50.9,
+      "woba": 0.241,
+      "pitches": 359
+    },
+    {
+      "name": "Morán",
+      "jp": "チェンジアップ",
+      "whiff_percent": 50.4,
+      "woba": 0.309,
+      "pitches": 251
+    },
+    {
+      "name": "Muñoz",
+      "jp": "スライダー",
+      "whiff_percent": 50.3,
+      "woba": 0.224,
+      "pitches": 331
+    },
+    {
+      "name": "Hoffman",
+      "jp": "スライダー",
+      "whiff_percent": 50.3,
+      "woba": 0.305,
+      "pitches": 376
+    },
+    {
+      "name": "Headrick",
+      "jp": "スライダー",
+      "whiff_percent": 49.0,
+      "woba": 0.251,
+      "pitches": 290
+    },
+    {
+      "name": "Wheeler",
+      "jp": "スプリット",
+      "whiff_percent": 48.6,
+      "woba": 0.166,
+      "pitches": 256
+    }
+  ],
+  "best_rv": [
+    {
+      "name": "Misiorowski",
+      "jp": "カッター",
+      "run_value_per_100": 3.7,
+      "whiff_percent": 21.2,
+      "pitches": 252
+    },
+    {
+      "name": "Brown",
+      "jp": "カーブ",
+      "run_value_per_100": 3.4,
+      "whiff_percent": 44.3,
+      "pitches": 366
+    },
+    {
+      "name": "Scott",
+      "jp": "スライダー",
+      "run_value_per_100": 3.4,
+      "whiff_percent": 43.2,
+      "pitches": 348
+    },
+    {
+      "name": "McGreevy",
+      "jp": "シンカー",
+      "run_value_per_100": 3.4,
+      "whiff_percent": 12.1,
+      "pitches": 315
+    },
+    {
+      "name": "Bender",
+      "jp": "スイーパー",
+      "run_value_per_100": 3.4,
+      "whiff_percent": 26.8,
+      "pitches": 279
+    },
+    {
+      "name": "Cease",
+      "jp": "スライダー",
+      "run_value_per_100": 3.3,
+      "whiff_percent": 44.6,
+      "pitches": 602
+    },
+    {
+      "name": "Latz",
+      "jp": "4シーム",
+      "run_value_per_100": 3.3,
+      "whiff_percent": 20.3,
+      "pitches": 423
+    },
+    {
+      "name": "Messick",
+      "jp": "シンカー",
+      "run_value_per_100": 3.3,
+      "whiff_percent": 10.8,
+      "pitches": 335
+    },
+    {
+      "name": "Ohtani",
+      "jp": "スイーパー",
+      "run_value_per_100": 3.2,
+      "whiff_percent": 37.7,
+      "pitches": 393
+    },
+    {
+      "name": "Cano",
+      "jp": "シンカー",
+      "run_value_per_100": 3.2,
+      "whiff_percent": 21.5,
+      "pitches": 312
+    }
+  ]
+}

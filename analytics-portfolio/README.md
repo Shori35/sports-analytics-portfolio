@@ -8,15 +8,22 @@ modülleri. Her modül: Python pipeline + ham veri + grafikler + Japonca PDF rap
 | ⚾ **Baseball** | xwOBA sapması → "şanslı/şanssız" vurucular (2025) + 2026 doğrulama | MLB Statcast (pybaseball) | ✅ **Tamamlandı** |
 | ⚾ **Baseball — Bat Tracking 2026** | Savırma hızı → güç mü şans mı; "blast" (hız×isabet) üretimi öngörür (r=0.68) | Baseball Savant / Statcast | ✅ **Tamamlandı** |
 | ⚾ **Baseball — Atıcı Şans/Regresyon 2026** | ERA vs xERA: şanslı/şanssız atıcılar, gerçek elit (regresyon adayları) | Baseball Savant / Statcast | ✅ **Tamamlandı** |
+| ⚾ **Baseball — Atış Cephanesi 2026** | Hangi球種 bat kaçırır (whiff), kullanım, en ölümcül atışlar (stuff) | Baseball Savant / Statcast | ✅ **Tamamlandı** |
+| ⚾ **Baseball — Plate Discipline 2026** | Chase (O-Swing) & contact: zonu kim kontrol ediyor; temas ≠ üretim | Statcast + Savant | ✅ **Tamamlandı** |
 | 🏀 **Basketball** | Beklenen vs gerçek eFG% → şut seçimi & şut yapıcılığı (2024-25) + 2025-26 doğrulama | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
 | 🏀💜💛 **Basketball — Lakers On/Off** | LeBron & Dončić: 4 senaryoda Lakers hücum verimliliği (2025-26) + robustluk | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
 | 🏀💜💛 **Basketball — Lakers Şut Profili & Savunma** | Bölge bazlı attığı vs verdiği şutlar (rim/mid/3P), lig kıyası (2025-26) | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
+| 🏀🇹🇷 **Basketball — Alperen Şengün** | Playmaking-pivot profili, percentil, on/off, Jokić/Sabonis kıyası (2025-26) | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
+| 🏀 **Basketball — Oyuncu Arketipleri** | k-means ile 6 pr-stil arketipi (PCA harita); pozisyonsuz sınıflama (2025-26) | stats.nba.com + scikit-learn | ✅ **Tamamlandı** |
+| 🏀 **Basketball — Şut Seçimi & 3P Devrimi** | Lig şut karışımı 2013-14→2025-26; seçim artık verimliliği ayırmıyor | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
 | 🏀🌍 **NBA vs EuroLeague** | İki ligin stil farkı: tempo/şut saati, atış seçimi, verimlilik, fiziksellik (2024-25) | stats.nba.com + EuroLeague API | ✅ **Tamamlandı** |
 | 🏀🇯🇵 **京都ハンナリーズ (B.League)** | Kyoto Hannaryz 2025-26: hücum/savunma verimliliği, ligdeki zayıflıklar, nasıl gelişilir | RealGM (B.League) | ✅ **Tamamlandı** |
 | ⚽ **Football — WC2022 (xG)** | Beklenen vs gerçek gol (G−xG, PK'siz) → bitiricilik beceri mi şans mı; grup→eleme kalıcılık | StatsBomb Open Data | ✅ **Tamamlandı** |
 | ⚽ **Football — WC2026 (xG'siz)** | Çansa yaratma × bitiricilik; başarı hangisiyle ilişkili? (xG yok → dönüşüm yaklaşımı) | FBref (soccerdata) | ✅ **Tamamlandı** |
 | ⚽ **Football — EURO 2024 gol analizi** | Kapsamlı gol yapısı: ne zaman / nereden / nasıl + takım duran-top bağımlılığı | StatsBomb Open Data | ✅ **Tamamlandı** |
 | ⚽🔴🟡 **Football — Galatasaray 2025-26** | Süper Lig vs UCL (iç sahada kral, Avrupa'da gerçeklik) **+ Osimhen ON/OFF** + **gol yaratım ağı** (assist network) | FBref (kullanıcı CSV export) | ✅ **Tamamlandı** |
+| ⚽ **Football — EURO 2024 Chance Creation (xA)** | Kim şans yaratıyor (finish değil): xA, kilit pas; Lamine Yamal zirvede | StatsBomb Open Data | ✅ **Tamamlandı** |
+| ⚽🇪🇸 **Football — İspanya Pas Ağı (EURO 2024)** | Şampiyonun top circulation yapısı: pas ağı + saha hâkimiyeti | StatsBomb Open Data | ✅ **Tamamlandı** |
 
 ## Ortam
 
@@ -31,9 +38,12 @@ analytics-portfolio/
 ├── basketball/            # ✅ NBA eFG şut analizi
 ├── basketball-lakers/     # ✅ Lakers LeBron & Dončić on/off
 ├── lakers-shot-profile/   # ✅ Lakers şut profili & savunma (bölge bazlı)
+├── sengun-deep-dive/      # ✅ Alperen Şengün derinlemesine
+├── nba-player-archetypes/ # ✅ Oyuncu arketipleri (k-means/PCA)
+├── nba-shot-selection/    # ✅ Şut seçimi & 3P devrimi
 ├── euroleague-vs-nba/     # ✅ NBA vs EuroLeague stil
 ├── kyoto-hannaryz/        # ✅ B.League takım analizi (Japonca)
-├── football/              # ✅ WC2022 xG + WC2026 + EURO2024 + Galatasaray (+Osimhen/assist)
+├── football/              # ✅ WC2022/WC2026/EURO2024(gol,xA,pas ağı)/Galatasaray(+Osimhen/assist)
 └── README.md              # bu dosya
 ```
 
@@ -48,7 +58,8 @@ Her modülün kendi `README.md`, `requirements.txt` ve `SOURCES.md` dosyası var
 4. **İş odaklı çıkarım** — her analiz "ne yapmalı?" sorusuna somut yanıt verir.
 
 ---
-*13 analiz tamamlandı — beyzbol: xwOBA vurucu, bat tracking, atıcı ERA vs xERA;
-basketbol: eFG, Lakers on/off, Lakers şut profili, NBA vs EuroLeague, 京都ハンナリーズ
-B.League; futbol: WC2022 xG, WC2026, EURO 2024 gol analizi, Galatasaray (sezon +
-Osimhen on/off + assist ağı).*
+*20 analiz tamamlandı — **beyzbol (5):** xwOBA vurucu, bat tracking, atıcı ERA/xERA,
+atış cephanesi, plate discipline; **basketbol (8):** eFG, Lakers on/off, Lakers şut profili,
+Şengün, oyuncu arketipleri, şut seçimi/3P devrimi, NBA vs EuroLeague, 京都ハンナリーズ B.League;
+**futbol (7):** WC2022 xG, WC2026, EURO2024 gol, Galatasaray (sezon+Osimhen+assist),
+EURO2024 xA, İspanya pas ağı.*

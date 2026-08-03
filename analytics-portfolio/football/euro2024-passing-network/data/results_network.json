@@ -1,0 +1,88 @@
+{
+  "total_passes": 3808,
+  "matches": 7,
+  "most_involved": [
+    {
+      "p": "Laporte",
+      "passes": 456,
+      "received": 422
+    },
+    {
+      "p": "F.Ruiz",
+      "passes": 388,
+      "received": 405
+    },
+    {
+      "p": "Rodri",
+      "passes": 411,
+      "received": 371
+    },
+    {
+      "p": "Normand",
+      "passes": 325,
+      "received": 308
+    },
+    {
+      "p": "Cucurella",
+      "passes": 336,
+      "received": 280
+    },
+    {
+      "p": "Carvajal",
+      "passes": 292,
+      "received": 249
+    },
+    {
+      "p": "Williams",
+      "passes": 178,
+      "received": 222
+    },
+    {
+      "p": "Yamal",
+      "passes": 161,
+      "received": 218
+    }
+  ],
+  "top_combos": [
+    {
+      "pair": "Cucurella ↔ Laporte",
+      "n": 166
+    },
+    {
+      "pair": "F.Ruiz ↔ Rodri",
+      "n": 145
+    },
+    {
+      "pair": "Carvajal ↔ Normand",
+      "n": 133
+    },
+    {
+      "pair": "Laporte ↔ Normand",
+      "n": 130
+    },
+    {
+      "pair": "Laporte ↔ Rodri",
+      "n": 119
+    },
+    {
+      "pair": "Cucurella ↔ F.Ruiz",
+      "n": 111
+    },
+    {
+      "pair": "F.Ruiz ↔ Laporte",
+      "n": 106
+    },
+    {
+      "pair": "Carvajal ↔ Yamal",
+      "n": 100
+    },
+    {
+      "pair": "Laporte ↔ Simón",
+      "n": 99
+    },
+    {
+      "pair": "Cucurella ↔ Williams",
+      "n": 97
+    }
+  ]
+}

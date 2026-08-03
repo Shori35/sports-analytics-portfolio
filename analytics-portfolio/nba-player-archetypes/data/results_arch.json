@@ -1,0 +1,149 @@
+{
+  "k": 6,
+  "n": 305,
+  "features": [
+    "USG_PCT",
+    "AST_PCT",
+    "REB_PCT",
+    "TS_PCT",
+    "3PAr",
+    "FTr",
+    "STL36",
+    "BLK36",
+    "PTS36"
+  ],
+  "clusters": {
+    "主力スコアラー・クリエイター": {
+      "size": 42,
+      "examples": [
+        "Tyrese Maxey",
+        "Kevin Durant",
+        "Luka Dončić",
+        "Jamal Murray",
+        "Jalen Johnson",
+        "Jalen Brunson"
+      ],
+      "profile": {
+        "USG_PCT": 1.71,
+        "AST_PCT": 1.14,
+        "REB_PCT": -0.12,
+        "TS_PCT": 0.22,
+        "3PAr": -0.37,
+        "FTr": 1.06,
+        "STL36": -0.13,
+        "BLK36": -0.38,
+        "PTS36": 1.71
+      }
+    },
+    "万能フォワード（ツーウェイ）": {
+      "size": 57,
+      "examples": [
+        "Amen Thompson",
+        "Jabari Smith Jr.",
+        "Scottie Barnes",
+        "OG Anunoby",
+        "Bam Adebayo",
+        "Evan Mobley"
+      ],
+      "profile": {
+        "USG_PCT": -0.05,
+        "AST_PCT": -0.42,
+        "REB_PCT": 0.72,
+        "TS_PCT": 0.2,
+        "3PAr": -0.23,
+        "FTr": 0.04,
+        "STL36": -0.26,
+        "BLK36": 0.6,
+        "PTS36": 0.03
+      }
+    },
+    "3&Dシューター": {
+      "size": 56,
+      "examples": [
+        "Toumani Camara",
+        "Christian Braun",
+        "Devin Vassell",
+        "Cameron Johnson",
+        "Donte DiVincenzo",
+        "Aaron Nesmith"
+      ],
+      "profile": {
+        "USG_PCT": -0.73,
+        "AST_PCT": -0.61,
+        "REB_PCT": -0.63,
+        "TS_PCT": 0.0,
+        "3PAr": 1.1,
+        "FTr": -0.74,
+        "STL36": -0.59,
+        "BLK36": -0.57,
+        "PTS36": -0.63
+      }
+    },
+    "セカンダリー・ハンドラー": {
+      "size": 68,
+      "examples": [
+        "Trey Murphy III",
+        "VJ Edgecombe",
+        "Derrick White",
+        "Desmond Bane",
+        "Nickeil Alexander-Walker",
+        "Payton Pritchard"
+      ],
+      "profile": {
+        "USG_PCT": 0.38,
+        "AST_PCT": 0.73,
+        "REB_PCT": -0.62,
+        "TS_PCT": -0.48,
+        "3PAr": 0.11,
+        "FTr": -0.26,
+        "STL36": -0.13,
+        "BLK36": -0.55,
+        "PTS36": 0.19
+      }
+    },
+    "守備型ガード（ボールホーク）": {
+      "size": 52,
+      "examples": [
+        "Dyson Daniels",
+        "Mikal Bridges",
+        "Kelly Oubre Jr.",
+        "Marcus Smart",
+        "Herbert Jones",
+        "Jalen Suggs"
+      ],
+      "profile": {
+        "USG_PCT": -0.64,
+        "AST_PCT": -0.37,
+        "REB_PCT": -0.27,
+        "TS_PCT": -0.7,
+        "3PAr": 0.26,
+        "FTr": -0.52,
+        "STL36": 1.43,
+        "BLK36": -0.07,
+        "PTS36": -0.77
+      }
+    },
+    "リムプロテクター・ビッグ": {
+      "size": 30,
+      "examples": [
+        "Rudy Gobert",
+        "Ivica Zubac",
+        "Victor Wembanyama",
+        "Chet Holmgren",
+        "Jalen Duren",
+        "Nic Claxton"
+      ],
+      "profile": {
+        "USG_PCT": -0.7,
+        "AST_PCT": -0.67,
+        "REB_PCT": 1.85,
+        "TS_PCT": 1.59,
+        "3PAr": -1.8,
+        "FTr": 1.32,
+        "STL36": -0.42,
+        "BLK36": 1.81,
+        "PTS36": -0.36
+      }
+    }
+  }
+}

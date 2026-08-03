@@ -84,9 +84,16 @@ football/
 ├── galatasaray/           # ✅ Galatasaray 2025-26: Süper Lig vs UCL (kendi README/SOURCES'u)
 │   ├── 12-13_*.py · data/ (FBref export) · fig/ · report/galatasaray_2025_26_report.pdf
 │   └── (atak/savunma/şut farkı/gol zamanlaması/stil/golcüler; xG yok — FBref export)
+├── euro2024-chance-creation/  # ✅ EURO2024 xA (chance creation) — StatsBomb, kendi README'si
+│   └── (kim şans yaratıyor: xA/kilit pas; Lamine Yamal zirvede)
+├── euro2024-passing-network/  # ✅ İspanya pas ağı (EURO2024) — StatsBomb, kendi README'si
+│   └── (şampiyonun top circulation yapısı; pas ağı + saha hâkimiyeti)
 ├── README.md
 └── SOURCES.md
 ```
+
+> **Not:** `euro2024-chance-creation/01_fetch_data.py` EURO2024 event'lerini bir kez çeker ve
+> `euro2024-passing-network/data/spain_passes.csv`'yi de üretir (paylaşımlı fetch).
 
 > **Not:** `euro2024/` aslında J.League için istenmişti; J.League'de ücretsiz olay-düzeyi
 > veri (konum/tip) olmadığından (StatsBomb kapsamıyor; FBref J1 CAPTCHA veriyor) aynı

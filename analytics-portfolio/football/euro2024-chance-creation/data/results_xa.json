@@ -1,0 +1,189 @@
+{
+  "n_players": 487,
+  "top_xa": [
+    {
+      "name": "Lamine Yamal",
+      "team": "Spain",
+      "xA": 2.15,
+      "assists": 4,
+      "key_passes": 14
+    },
+    {
+      "name": "Gakpo",
+      "team": "Netherlands",
+      "xA": 1.76,
+      "assists": 1,
+      "key_passes": 11
+    },
+    {
+      "name": "Conceição",
+      "team": "Portugal",
+      "xA": 1.368,
+      "assists": 0,
+      "key_passes": 6
+    },
+    {
+      "name": "Ronaldo",
+      "team": "Portugal",
+      "xA": 1.292,
+      "assists": 1,
+      "key_passes": 5
+    },
+    {
+      "name": "Dani Olmo",
+      "team": "Spain",
+      "xA": 1.237,
+      "assists": 2,
+      "key_passes": 9
+    },
+    {
+      "name": "N. Williams",
+      "team": "Spain",
+      "xA": 1.234,
+      "assists": 1,
+      "key_passes": 11
+    },
+    {
+      "name": "Güler",
+      "team": "Turkey",
+      "xA": 1.214,
+      "assists": 2,
+      "key_passes": 7
+    },
+    {
+      "name": "Kimmich",
+      "team": "Germany",
+      "xA": 1.169,
+      "assists": 2,
+      "key_passes": 13
+    },
+    {
+      "name": "Fabián Ruiz",
+      "team": "Spain",
+      "xA": 1.165,
+      "assists": 2,
+      "key_passes": 9
+    },
+    {
+      "name": "Kanté",
+      "team": "France",
+      "xA": 1.015,
+      "assists": 0,
+      "key_passes": 10
+    },
+    {
+      "name": "Simons",
+      "team": "Netherlands",
+      "xA": 1.005,
+      "assists": 3,
+      "key_passes": 9
+    },
+    {
+      "name": "De Bruyne",
+      "team": "Belgium",
+      "xA": 0.998,
+      "assists": 0,
+      "key_passes": 10
+    }
+  ],
+  "top_keypass": [
+    {
+      "name": "Eriksen",
+      "team": "Denmark",
+      "key_passes": 17,
+      "xA": 0.798
+    },
+    {
+      "name": "Kroos",
+      "team": "Germany",
+      "key_passes": 15,
+      "xA": 0.796
+    },
+    {
+      "name": "Lamine Yamal",
+      "team": "Spain",
+      "key_passes": 14,
+      "xA": 2.15
+    },
+    {
+      "name": "Dembélé",
+      "team": "France",
+      "key_passes": 14,
+      "xA": 0.967
+    },
+    {
+      "name": "Kimmich",
+      "team": "Germany",
+      "key_passes": 13,
+      "xA": 1.169
+    },
+    {
+      "name": "Kadıoğlu",
+      "team": "Turkey",
+      "key_passes": 12,
+      "xA": 0.847
+    },
+    {
+      "name": "Gakpo",
+      "team": "Netherlands",
+      "key_passes": 11,
+      "xA": 1.76
+    },
+    {
+      "name": "N. Williams",
+      "team": "Spain",
+      "key_passes": 11,
+      "xA": 1.234
+    },
+    {
+      "name": "Koundé",
+      "team": "France",
+      "key_passes": 11,
+      "xA": 0.994
+    },
+    {
+      "name": "Kanté",
+      "team": "France",
+      "key_passes": 10,
+      "xA": 1.015
+    }
+  ],
+  "unlucky": [
+    {
+      "name": "Conceição",
+      "team": "Portugal",
+      "xA": 1.37,
+      "assists": 0
+    },
+    {
+      "name": "Kanté",
+      "team": "France",
+      "xA": 1.01,
+      "assists": 0
+    },
+    {
+      "name": "De Bruyne",
+      "team": "Belgium",
+      "xA": 1.0,
+      "assists": 0
+    },
+    {
+      "name": "Koundé",
+      "team": "France",
+      "xA": 0.99,
+      "assists": 0
+    },
+    {
+      "name": "Hernández",
+      "team": "France",
+      "xA": 0.98,
+      "assists": 0
+    },
+    {
+      "name": "Dembélé",
+      "team": "France",
+      "xA": 0.97,
+      "assists": 0
+    }
+  ]
+}
