@@ -4,6 +4,21 @@ Dört branşta (beyzbol · basketbol · futbol · Amerikan futbolu), **gerçek a
 **tamamen tekrar üretilebilir** analiz modülleri. Her modül: Python pipeline + ham veri +
 grafikler + Japonca PDF rapor.
 
+## ⭐ İmza Projeleri (öne çıkan derinlemesine çalışmalar)
+Analitiğin iki temel direğini gösteren iki derin proje:
+- **[osimhen-impact](osimhen-impact/) — Nedensel Çıkarım:** Galatasaray'ın Osimhen'li/siz farkını
+  bootstrap güven aralıkları, permütasyon testi ve Poisson regresyonuyla test eder. Dürüst sonuç:
+  nokta tahminleri Osimhen lehine (+%36 gol) ama 12 maçlık örneklem *istatistiksel olarak* yetmiyor.
+- **[mlb-woba-forecast](mlb-woba-forecast/) — Tahmin Modelleme:** Statcast implicit skill sinyallerinden
+  gelecek sezon wOBA tahmini; zaman-bazlı doğrulama, naif tahmine karşı ~%16 daha düşük hata,
+  2026 buy-low/sell-high adayları.
+
+## 🛠️ Analitik Mühendislik Katmanı
+Analizlerin ötesinde uçtan-uca veri iş akışı:
+- **[warehouse/](warehouse/)** — analizlerin çıktısını temiz "data mart"lara toplayan ETL.
+- **[sql/](sql/)** — PostgreSQL şeması + ETL yükleme + pencere fonksiyonları/CTE içeren analitik SQL vitrini.
+- **[tableau/](tableau/)** — tek `.hyper` extract + interaktif dashboard planı (Tableau Public'e hazır).
+
 | Modül | Konu | Veri Kaynağı | Durum |
 |-------|------|--------------|-------|
 | ⚾ **Baseball** | xwOBA sapması → "şanslı/şanssız" vurucular (2025) + 2026 doğrulama | MLB Statcast (pybaseball) | ✅ **Tamamlandı** |
@@ -32,6 +47,8 @@ grafikler + Japonca PDF rapor.
 | 🏀 **Basketball — Yaşlanma Eğrileri** | Delta method ile yaş-performans: zirve ~26; hacim erken, verim geç düşer (12 sezon) | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
 | ⚽ **Football — EURO 2024 xT** | Expected Threat (veriden Markov ile): kim topu tehlikeli bölgeye taşıyor; Yamal zirvede | StatsBomb Open Data | ✅ **Tamamlandı** |
 | ⚽🧤 **Football — EURO 2024 Kaleci** | Önlenen gol (GSAA vekili): şut zorluğu (xG) düzeltmeli shot-stopping; Mamardashvili en iyi | StatsBomb Open Data | ✅ **Tamamlandı** |
+| ⭐🔴🟡 **Football — Osimhen Etkisi [İMZA]** | Nedensel çıkarım: bootstrap CI + permütasyon + Poisson; etki gerçek mi, 12-maç gürültüsü mü? | FBref (kullanıcı CSV) | ✅ **Tamamlandı** |
+| ⭐⚾ **Baseball — wOBA Tahmin [İMZA]** | Gelecek sezon wOBA tahmini; zaman-bazlı CV, naife karşı −%16 hata, buy/sell adayları | Statcast (pybaseball) + sklearn | ✅ **Tamamlandı** |
 
 ## Ortam
 
@@ -56,6 +73,11 @@ analytics-portfolio/
 ├── kyoto-hannaryz/        # ✅ B.League takım analizi (Japonca)
 ├── nfl-qb-epa/            # ✅ NFL QB EPA/CPOE (4. branş)
 ├── football/              # ✅ WC2022/WC2026/EURO2024(gol,xA,pas ağı,xT,kaleci)/Galatasaray(+Osimhen/assist)/Barış Alper (GS)
+├── osimhen-impact/        # ⭐ İMZA: Osimhen nedensel etki (bootstrap/permütasyon/Poisson)
+├── mlb-woba-forecast/     # ⭐ İMZA: wOBA tahmin modeli (zaman-bazlı CV)
+├── warehouse/             # 🛠️ ETL → data marts (SQL + Tableau kaynağı)
+├── sql/                   # 🛠️ PostgreSQL şema + yükleme + analitik sorgular
+├── tableau/               # 🛠️ .hyper extract + dashboard planı
 └── README.md              # bu dosya
 ```
 
