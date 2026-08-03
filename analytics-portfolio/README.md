@@ -55,6 +55,12 @@ Analizlerin ötesinde uçtan-uca veri iş akışı:
 | 🏀 **Basketball — Hot Hand Testi** | Permütasyon hipotez testi: "sıcak el" yok (−1.95%, şut seçimi); Miller-Sanjurjo notu | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
 | 🏀 **Basketball — Benzer Oyuncu Motoru** | kNN + PCA stil parmak izi: "bu oyuncuya benzeyen 10 kişi"; stil haritası | stats.nba.com + sklearn | ✅ **Tamamlandı** |
 | ⚽🥅 **Football — Penaltı Analizi** | Mekansal: kaledeki varış noktası × gol oranı; köşe & alçak tercih, üst köşe en yüksek | StatsBomb (5 turnuva) | ✅ **Tamamlandı** |
+| 🏀⏱️ **Basketball — Şut Saati Index** | Takım+süperstar bazlı shot-clock kullanımı; Grizzlies erken, Harden/Şengün geç; verim 59%→36% | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
+| 🏀 **Basketball — Lineup Optimizasyonu** | En iyi/kötü 5'li net rating; az kullanılan cevherler vs fazla kullanım (2024-25) | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
+| 🏀 **Basketball — Win Probability** | Skor farkı×kalan süreden canlı kazanma olasılığı (lojistik, AUC 0.86); geri dönüş eğrileri | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
+| 🏀🇹🇷 **Basketball — EuroLeague Efficiency** | Off/def verim + Four Factors; Efes verim elifi (2.) ama 6., Fenerbahçe kazanıyor (2024-25) | EuroLeague API | ✅ **Tamamlandı** |
+| ⚾ **Baseball — Elo Güç Reytingi** | Maç-maç Elo; sezon gidişat + tahmin doğrulama (ev-baseline'ı geçer, r=0.95) | MLB Stats API | ✅ **Tamamlandı** |
+| ⚾ **Baseball — Pitch-Clock Etkisi** | 2023 kural doğal deneyi: maç −28 dk, çalma +%50, ofans sabit | MLB Stats API | ✅ **Tamamlandı** |
 
 ## Ortam
 
@@ -75,7 +81,13 @@ analytics-portfolio/
 ├── nba-shot-selection/    # ✅ Şut seçimi & 3P devrimi
 ├── nba-clutch/            # ✅ Clutch: reputation vs reality
 ├── nba-aging-curves/      # ✅ Yaşlanma eğrileri (delta method, 12 sezon)
+├── nba-shot-clock/        # ✅ Şut saati kullanım index'i (takım+süperstar)
+├── nba-lineups/           # ✅ 5'li lineup optimizasyonu
+├── nba-win-prob/          # ✅ Canlı win probability modeli
 ├── euroleague-vs-nba/     # ✅ NBA vs EuroLeague stil
+├── euroleague-efficiency/ # ✅ EuroLeague verim + Four Factors (Türk ekipleri)
+├── mlb-elo/               # ✅ MLB Elo güç reytingi
+├── mlb-pitch-clock/       # ✅ MLB pitch-clock (2023) etkisi
 ├── kyoto-hannaryz/        # ✅ B.League takım analizi (Japonca)
 ├── nfl-qb-epa/            # ✅ NFL QB EPA/CPOE (4. branş)
 ├── nfl-4th-down/          # ✅ NFL 4. down karar analizi (EPA)

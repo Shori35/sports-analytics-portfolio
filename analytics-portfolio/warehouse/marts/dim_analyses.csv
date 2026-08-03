@@ -33,3 +33,9 @@ analysis_id,sport,analysis,technique,data_source,is_signature
 32,baseball,Pythagorean wins,luck vs skill (run differential),MLB Stats API,0
 33,basketball,Hot hand test,permutation hypothesis test,nba_api,0
 34,basketball,Player similarity engine,kNN + PCA comps,nba_api,0
+35,basketball,Shot-clock usage index,shot-clock split index (team+star),nba_api,0
+36,basketball,Lineup optimization,5-man net rating + usage,nba_api,0
+37,basketball,Win probability model,logistic in-game WP,nba_api,0
+38,basketball,EuroLeague efficiency,"Four Factors, off/def rating",EuroLeague API,0
+39,baseball,Elo power ratings,Elo rating + prediction validation,MLB Stats API,0
+40,baseball,Pitch-clock effect,2023 rule natural experiment,MLB Stats API,0

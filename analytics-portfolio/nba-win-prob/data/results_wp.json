@@ -1,0 +1,54 @@
+{
+  "season": "2024-25",
+  "n_games": 180,
+  "n_states": 22893,
+  "brier": 0.163,
+  "auc": 0.857,
+  "accuracy": 0.737,
+  "coef": {
+    "margin": 0.0338,
+    "leverage": 3.4978
+  },
+  "biggest_comebacks": [
+    {
+      "home": "IND",
+      "away": "MIL",
+      "home_pts": 115,
+      "away_pts": 114,
+      "home_win": 1,
+      "min_winner_wp": 0.008
+    },
+    {
+      "home": "BKN",
+      "away": "HOU",
+      "home_pts": 99,
+      "away_pts": 97,
+      "home_win": 1,
+      "min_winner_wp": 0.012
+    },
+    {
+      "home": "HOU",
+      "away": "MIN",
+      "home_pts": 112,
+      "away_pts": 113,
+      "home_win": 0,
+      "min_winner_wp": 0.02
+    },
+    {
+      "home": "ATL",
+      "away": "CHI",
+      "home_pts": 141,
+      "away_pts": 133,
+      "home_win": 1,
+      "min_winner_wp": 0.029
+    },
+    {
+      "home": "POR",
+      "away": "NYK",
+      "home_pts": 113,
+      "away_pts": 114,
+      "home_win": 0,
+      "min_winner_wp": 0.032
+    }
+  ]
+}

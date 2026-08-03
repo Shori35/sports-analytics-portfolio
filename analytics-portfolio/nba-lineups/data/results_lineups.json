@@ -1,0 +1,198 @@
+{
+  "season": "2024-25",
+  "min_minutes": 100,
+  "n_lineups": 104,
+  "median_min": 154.0,
+  "best": [
+    {
+      "lineup": "Jackson / Morant / Bane / Edey / Wells",
+      "TEAM_ABBREVIATION": "MEM",
+      "MIN": 222.0,
+      "OFF_RATING": 127.8,
+      "DEF_RATING": 101.4,
+      "NET_RATING": 26.4
+    },
+    {
+      "lineup": "Conley / Gobert / Reid / Edwards / McDaniels",
+      "TEAM_ABBREVIATION": "MIN",
+      "MIN": 114.0,
+      "OFF_RATING": 123.0,
+      "DEF_RATING": 97.0,
+      "NET_RATING": 26.0
+    },
+    {
+      "lineup": "Conley / Gobert / DiVincenzo / Alexander-Walker / Reid",
+      "TEAM_ABBREVIATION": "MIN",
+      "MIN": 123.0,
+      "OFF_RATING": 116.7,
+      "DEF_RATING": 93.2,
+      "NET_RATING": 23.5
+    },
+    {
+      "lineup": "Irving / Thompson / Washington / Dončić / Lively",
+      "TEAM_ABBREVIATION": "DAL",
+      "MIN": 119.0,
+      "OFF_RATING": 127.9,
+      "DEF_RATING": 104.4,
+      "NET_RATING": 23.5
+    },
+    {
+      "lineup": "Westbrook / Gordon / Jokić / Porter / Braun",
+      "TEAM_ABBREVIATION": "DEN",
+      "MIN": 128.0,
+      "OFF_RATING": 127.0,
+      "DEF_RATING": 103.5,
+      "NET_RATING": 23.5
+    },
+    {
+      "lineup": "Lopez / Lillard / Portis / Trent / Green",
+      "TEAM_ABBREVIATION": "MIL",
+      "MIN": 121.0,
+      "OFF_RATING": 121.8,
+      "DEF_RATING": 99.6,
+      "NET_RATING": 22.2
+    },
+    {
+      "lineup": "Harden / Leonard / Powell / Zubac / Jones",
+      "TEAM_ABBREVIATION": "LAC",
+      "MIN": 193.0,
+      "OFF_RATING": 124.8,
+      "DEF_RATING": 102.9,
+      "NET_RATING": 21.8
+    },
+    {
+      "lineup": "Brooks / Green / Sengun / Eason / Thompson",
+      "TEAM_ABBREVIATION": "HOU",
+      "MIN": 149.0,
+      "OFF_RATING": 128.3,
+      "DEF_RATING": 108.0,
+      "NET_RATING": 20.3
+    }
+  ],
+  "worst": [
+    {
+      "lineup": "Bridges / Ball / Green / Williams / Smith",
+      "TEAM_ABBREVIATION": "CHA",
+      "MIN": 119.0,
+      "OFF_RATING": 101.5,
+      "DEF_RATING": 115.6,
+      "NET_RATING": -14.1
+    },
+    {
+      "lineup": "Durant / Beal / Nurkić / Jones / Booker",
+      "TEAM_ABBREVIATION": "PHX",
+      "MIN": 119.0,
+      "OFF_RATING": 103.9,
+      "DEF_RATING": 120.9,
+      "NET_RATING": -17.1
+    },
+    {
+      "lineup": "Rozier / Adebayo / Highsmith / Herro / Jaquez",
+      "TEAM_ABBREVIATION": "MIA",
+      "MIN": 120.0,
+      "OFF_RATING": 96.4,
+      "DEF_RATING": 114.9,
+      "NET_RATING": -18.4
+    },
+    {
+      "lineup": "Russell / Claxton / Johnson / Williams / Johnson",
+      "TEAM_ABBREVIATION": "BKN",
+      "MIN": 104.0,
+      "OFF_RATING": 88.1,
+      "DEF_RATING": 110.9,
+      "NET_RATING": -22.8
+    },
+    {
+      "lineup": "Grant / Simons / Ayton / Sharpe / Camara",
+      "TEAM_ABBREVIATION": "POR",
+      "MIN": 137.0,
+      "OFF_RATING": 91.4,
+      "DEF_RATING": 121.9,
+      "NET_RATING": -30.5
+    },
+    {
+      "lineup": "Kuzma / Poole / Coulibaly / Sarr / Carrington",
+      "TEAM_ABBREVIATION": "WAS",
+      "MIN": 208.0,
+      "OFF_RATING": 86.7,
+      "DEF_RATING": 120.3,
+      "NET_RATING": -33.5
+    }
+  ],
+  "underused_gems": [
+    {
+      "lineup": "Conley / Gobert / Reid / Edwards / McDaniels",
+      "TEAM_ABBREVIATION": "MIN",
+      "MIN": 114.0,
+      "NET_RATING": 26.0
+    },
+    {
+      "lineup": "Conley / Gobert / DiVincenzo / Alexander-Walker / Reid",
+      "TEAM_ABBREVIATION": "MIN",
+      "MIN": 123.0,
+      "NET_RATING": 23.5
+    },
+    {
+      "lineup": "Irving / Thompson / Washington / Dončić / Lively",
+      "TEAM_ABBREVIATION": "DAL",
+      "MIN": 119.0,
+      "NET_RATING": 23.5
+    },
+    {
+      "lineup": "Westbrook / Gordon / Jokić / Porter / Braun",
+      "TEAM_ABBREVIATION": "DEN",
+      "MIN": 128.0,
+      "NET_RATING": 23.5
+    },
+    {
+      "lineup": "Lopez / Lillard / Portis / Trent / Green",
+      "TEAM_ABBREVIATION": "MIL",
+      "MIN": 121.0,
+      "NET_RATING": 22.2
+    },
+    {
+      "lineup": "Brooks / Green / Sengun / Eason / Thompson",
+      "TEAM_ABBREVIATION": "HOU",
+      "MIN": 149.0,
+      "NET_RATING": 20.3
+    }
+  ],
+  "overused": [
+    {
+      "lineup": "Kuzma / Poole / Coulibaly / Sarr / Carrington",
+      "TEAM_ABBREVIATION": "WAS",
+      "MIN": 208.0,
+      "NET_RATING": -33.5
+    },
+    {
+      "lineup": "Grant / Simons / Ayton / Avdija / Camara",
+      "TEAM_ABBREVIATION": "POR",
+      "MIN": 251.0,
+      "NET_RATING": -13.6
+    },
+    {
+      "lineup": "Harden / Powell / Zubac / Jones / Mann",
+      "TEAM_ABBREVIATION": "LAC",
+      "MIN": 169.0,
+      "NET_RATING": -9.9
+    },
+    {
+      "lineup": "DeRozan / LaVine / Sabonis / Monk / Murray",
+      "TEAM_ABBREVIATION": "SAC",
+      "MIN": 196.0,
+      "NET_RATING": -8.4
+    },
+    {
+      "lineup": "VanVleet / Brooks / Green / Sengun / Thompson",
+      "TEAM_ABBREVIATION": "HOU",
+      "MIN": 323.0,
+      "NET_RATING": -7.6
+    },
+    {
+      "lineup": "McCollum / Murray / Jones / Murphy / Missi",
+      "TEAM_ABBREVIATION": "NOP",
+      "MIN": 221.0,
+      "NET_RATING": -7.5
+    }
+  ]
+}

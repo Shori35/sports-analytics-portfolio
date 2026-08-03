@@ -1,0 +1,173 @@
+{
+  "season": "2024-25",
+  "league_share": {
+    "24-22": 0.032,
+    "22-18 Very Early": 0.148,
+    "18-15 Early": 0.165,
+    "15-7 Average": 0.471,
+    "7-4 Late": 0.092,
+    "4-0 Very Late": 0.091
+  },
+  "league_fgpct_by_range": {
+    "24-22": 0.592,
+    "22-18 Very Early": 0.532,
+    "18-15 Early": 0.471,
+    "15-7 Average": 0.464,
+    "7-4 Late": 0.433,
+    "4-0 Very Late": 0.359
+  },
+  "fastest_teams": [
+    {
+      "name": "Memphis Grizzlies",
+      "sc_index": 13.252,
+      "early_share": 0.22
+    },
+    {
+      "name": "Atlanta Hawks",
+      "sc_index": 13.22,
+      "early_share": 0.22
+    },
+    {
+      "name": "Chicago Bulls",
+      "sc_index": 13.148,
+      "early_share": 0.221
+    },
+    {
+      "name": "Toronto Raptors",
+      "sc_index": 12.885,
+      "early_share": 0.229
+    },
+    {
+      "name": "Cleveland Cavaliers",
+      "sc_index": 12.82,
+      "early_share": 0.169
+    }
+  ],
+  "slowest_teams": [
+    {
+      "name": "Los Angeles Lakers",
+      "sc_index": 11.764,
+      "late_share": 0.212
+    },
+    {
+      "name": "Philadelphia 76ers",
+      "sc_index": 11.755,
+      "late_share": 0.221
+    },
+    {
+      "name": "Brooklyn Nets",
+      "sc_index": 11.703,
+      "late_share": 0.236
+    },
+    {
+      "name": "Orlando Magic",
+      "sc_index": 11.627,
+      "late_share": 0.223
+    },
+    {
+      "name": "Phoenix Suns",
+      "sc_index": 11.622,
+      "late_share": 0.222
+    }
+  ],
+  "latest_stars": [
+    {
+      "name": "Bam Adebayo",
+      "team": "MIA",
+      "sc_index": 10.884,
+      "late_share": 0.257
+    },
+    {
+      "name": "James Harden",
+      "team": "LAC",
+      "sc_index": 10.952,
+      "late_share": 0.276
+    },
+    {
+      "name": "Dennis Schröder",
+      "team": "DET",
+      "sc_index": 10.988,
+      "late_share": 0.26
+    },
+    {
+      "name": "DeMar DeRozan",
+      "team": "SAC",
+      "sc_index": 11.04,
+      "late_share": 0.216
+    },
+    {
+      "name": "Alperen Sengun",
+      "team": "HOU",
+      "sc_index": 11.054,
+      "late_share": 0.239
+    },
+    {
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "sc_index": 11.111,
+      "late_share": 0.239
+    },
+    {
+      "name": "Keyonte George",
+      "team": "UTA",
+      "sc_index": 11.138,
+      "late_share": 0.261
+    },
+    {
+      "name": "Franz Wagner",
+      "team": "ORL",
+      "sc_index": 11.139,
+      "late_share": 0.265
+    }
+  ],
+  "earliest_stars": [
+    {
+      "name": "Russell Westbrook",
+      "team": "DEN",
+      "sc_index": 13.316,
+      "early_share": 0.227
+    },
+    {
+      "name": "Trae Young",
+      "team": "ATL",
+      "sc_index": 13.375,
+      "early_share": 0.227
+    },
+    {
+      "name": "Desmond Bane",
+      "team": "ORL",
+      "sc_index": 13.457,
+      "early_share": 0.243
+    },
+    {
+      "name": "Josh Giddey",
+      "team": "CHI",
+      "sc_index": 13.465,
+      "early_share": 0.252
+    },
+    {
+      "name": "Dyson Daniels",
+      "team": "ATL",
+      "sc_index": 13.497,
+      "early_share": 0.239
+    },
+    {
+      "name": "Jordan Poole",
+      "team": "WAS",
+      "sc_index": 13.737,
+      "early_share": 0.239
+    },
+    {
+      "name": "Zaccharie Risacher",
+      "team": "ATL",
+      "sc_index": 13.968,
+      "early_share": 0.288
+    },
+    {
+      "name": "Christian Braun",
+      "team": "DEN",
+      "sc_index": 14.215,
+      "early_share": 0.363
+    }
+  ]
+}

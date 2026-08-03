@@ -65,6 +65,12 @@ catalog = [
     ("baseball", "Pythagorean wins", "luck vs skill (run differential)", "MLB Stats API"),
     ("basketball", "Hot hand test", "permutation hypothesis test", "nba_api"),
     ("basketball", "Player similarity engine", "kNN + PCA comps", "nba_api"),
+    ("basketball", "Shot-clock usage index", "shot-clock split index (team+star)", "nba_api"),
+    ("basketball", "Lineup optimization", "5-man net rating + usage", "nba_api"),
+    ("basketball", "Win probability model", "logistic in-game WP", "nba_api"),
+    ("basketball", "EuroLeague efficiency", "Four Factors, off/def rating", "EuroLeague API"),
+    ("baseball", "Elo power ratings", "Elo rating + prediction validation", "MLB Stats API"),
+    ("baseball", "Pitch-clock effect", "2023 rule natural experiment", "MLB Stats API"),
 ]
 dim = pd.DataFrame(catalog, columns=["sport", "analysis", "technique", "data_source"])
 dim.insert(0, "analysis_id", range(1, len(dim) + 1))

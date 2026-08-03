@@ -1,0 +1,81 @@
+{
+  "season": "2024-25",
+  "n_teams": 18,
+  "lg_ORtg": 115.1,
+  "lg_DRtg": 115.1,
+  "top_net": [
+    {
+      "name": "Olympiacos",
+      "ORtg": 119.9,
+      "DRtg": 112.9,
+      "Net": 7.0,
+      "gamesWon": 24
+    },
+    {
+      "name": "Anadolu Efes",
+      "ORtg": 120.6,
+      "DRtg": 114.4,
+      "Net": 6.3,
+      "gamesWon": 20
+    },
+    {
+      "name": "Panathinaikos",
+      "ORtg": 121.4,
+      "DRtg": 115.4,
+      "Net": 6.0,
+      "gamesWon": 22
+    },
+    {
+      "name": "Barcelona",
+      "ORtg": 118.0,
+      "DRtg": 112.9,
+      "Net": 5.1,
+      "gamesWon": 20
+    },
+    {
+      "name": "Monaco",
+      "ORtg": 117.6,
+      "DRtg": 113.1,
+      "Net": 4.5,
+      "gamesWon": 21
+    }
+  ],
+  "turkish": [
+    {
+      "name": "Anadolu Efes",
+      "position": 6,
+      "ORtg": 120.63,
+      "DRtg": 114.36,
+      "Net": 6.28,
+      "win_pct": 0.59
+    },
+    {
+      "name": "Fenerbahce",
+      "position": 2,
+      "ORtg": 116.37,
+      "DRtg": 113.53,
+      "Net": 2.84,
+      "win_pct": 0.68
+    }
+  ],
+  "four_factors_lg": {
+    "eFG%": 54.95,
+    "TOV率": 12.11,
+    "OREB%": 31.77,
+    "FT率": 29.91
+  },
+  "four_factors_tr": {
+    "Anadolu Efes": {
+      "eFG%": 58.0,
+      "TOV率": 12.2,
+      "OREB%": 33.1,
+      "FT率": 26.6
+    },
+    "Fenerbahce": {
+      "eFG%": 54.8,
+      "TOV率": 12.2,
+      "OREB%": 34.2,
+      "FT率": 27.6
+    }
+  }
+}

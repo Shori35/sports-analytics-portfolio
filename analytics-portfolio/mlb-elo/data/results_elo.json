@@ -1,0 +1,80 @@
+{
+  "season": 2025,
+  "n_games": 2434,
+  "hfa": 24.0,
+  "k": 4.0,
+  "elo_acc": 0.555,
+  "home_acc": 0.543,
+  "brier": 0.245,
+  "corr_elo_winpct": 0.951,
+  "top": [
+    {
+      "team": "Milwaukee Brewers",
+      "elo": 1564.0,
+      "W": 97,
+      "L": 65
+    },
+    {
+      "team": "New York Yankees",
+      "elo": 1559.0,
+      "W": 94,
+      "L": 68
+    },
+    {
+      "team": "Philadelphia Phillies",
+      "elo": 1554.0,
+      "W": 96,
+      "L": 66
+    },
+    {
+      "team": "Los Angeles Dodgers",
+      "elo": 1551.0,
+      "W": 93,
+      "L": 69
+    },
+    {
+      "team": "Boston Red Sox",
+      "elo": 1544.0,
+      "W": 90,
+      "L": 73
+    },
+    {
+      "team": "Toronto Blue Jays",
+      "elo": 1544.0,
+      "W": 94,
+      "L": 68
+    }
+  ],
+  "bottom": [
+    {
+      "team": "Minnesota Twins",
+      "elo": 1456.0,
+      "W": 71,
+      "L": 92
+    },
+    {
+      "team": "Chicago White Sox",
+      "elo": 1456.0,
+      "W": 60,
+      "L": 102
+    },
+    {
+      "team": "Los Angeles Angels",
+      "elo": 1441.0,
+      "W": 72,
+      "L": 90
+    },
+    {
+      "team": "Washington Nationals",
+      "elo": 1423.0,
+      "W": 66,
+      "L": 96
+    },
+    {
+      "team": "Colorado Rockies",
+      "elo": 1355.0,
+      "W": 43,
+      "L": 119
+    }
+  ]
+}
