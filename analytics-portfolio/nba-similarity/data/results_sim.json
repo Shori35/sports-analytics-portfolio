@@ -1,0 +1,354 @@
+{
+  "season": "2024-25",
+  "n_players": 352,
+  "features": [
+    "得点",
+    "アシスト",
+    "OREB",
+    "DREB",
+    "スティール",
+    "ブロック",
+    "ターンオーバー",
+    "3P試投",
+    "FT試投",
+    "TS%",
+    "USG%",
+    "AST%"
+  ],
+  "pca_var": [
+    0.367,
+    0.247
+  ],
+  "similarity": {
+    "Jokić": {
+      "player": "Nikola Jokić",
+      "comps": [
+        {
+          "player": "LeBron James",
+          "team": "LAL",
+          "sim": 0.24
+        },
+        {
+          "player": "Luka Dončić",
+          "team": "LAL",
+          "sim": 0.216
+        },
+        {
+          "player": "James Harden",
+          "team": "LAC",
+          "sim": 0.195
+        },
+        {
+          "player": "Cade Cunningham",
+          "team": "DET",
+          "sim": 0.194
+        },
+        {
+          "player": "Josh Giddey",
+          "team": "CHI",
+          "sim": 0.193
+        },
+        {
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "sim": 0.185
+        },
+        {
+          "player": "Ja Morant",
+          "team": "MEM",
+          "sim": 0.184
+        },
+        {
+          "player": "Scottie Barnes",
+          "team": "TOR",
+          "sim": 0.182
+        },
+        {
+          "player": "Shai Gilgeous-Alexander",
+          "team": "OKC",
+          "sim": 0.181
+        },
+        {
+          "player": "Alperen Sengun",
+          "team": "HOU",
+          "sim": 0.181
+        }
+      ]
+    },
+    "Gilgeous-Alexander": {
+      "player": "Shai Gilgeous-Alexander",
+      "comps": [
+        {
+          "player": "Luka Dončić",
+          "team": "LAL",
+          "sim": 0.232
+        },
+        {
+          "player": "Jalen Brunson",
+          "team": "NYK",
+          "sim": 0.226
+        },
+        {
+          "player": "Franz Wagner",
+          "team": "ORL",
+          "sim": 0.219
+        },
+        {
+          "player": "Damian Lillard",
+          "team": "MIL",
+          "sim": 0.217
+        },
+        {
+          "player": "Donovan Mitchell",
+          "team": "CLE",
+          "sim": 0.215
+        },
+        {
+          "player": "Paolo Banchero",
+          "team": "ORL",
+          "sim": 0.215
+        },
+        {
+          "player": "Tyrese Maxey",
+          "team": "PHI",
+          "sim": 0.211
+        },
+        {
+          "player": "Anthony Edwards",
+          "team": "MIN",
+          "sim": 0.211
+        },
+        {
+          "player": "Ja Morant",
+          "team": "MEM",
+          "sim": 0.206
+        },
+        {
+          "player": "Devin Booker",
+          "team": "PHX",
+          "sim": 0.205
+        }
+      ]
+    },
+    "Curry": {
+      "player": "Seth Curry",
+      "comps": [
+        {
+          "player": "Amir Coffey",
+          "team": "LAC",
+          "sim": 0.483
+        },
+        {
+          "player": "Landry Shamet",
+          "team": "NYK",
+          "sim": 0.458
+        },
+        {
+          "player": "Corey Kispert",
+          "team": "WAS",
+          "sim": 0.453
+        },
+        {
+          "player": "Ochai Agbaji",
+          "team": "TOR",
+          "sim": 0.448
+        },
+        {
+          "player": "Rui Hachimura",
+          "team": "LAL",
+          "sim": 0.443
+        },
+        {
+          "player": "AJ Green",
+          "team": "MIL",
+          "sim": 0.432
+        },
+        {
+          "player": "Dillon Brooks",
+          "team": "HOU",
+          "sim": 0.415
+        },
+        {
+          "player": "Antonio Reeves",
+          "team": "NOP",
+          "sim": 0.413
+        },
+        {
+          "player": "Jaylen Wells",
+          "team": "MEM",
+          "sim": 0.411
+        },
+        {
+          "player": "Julian Strawther",
+          "team": "DEN",
+          "sim": 0.408
+        }
+      ]
+    },
+    "Şengün": {
+      "player": "Alperen Sengun",
+      "comps": [
+        {
+          "player": "Bam Adebayo",
+          "team": "MIA",
+          "sim": 0.312
+        },
+        {
+          "player": "Scottie Barnes",
+          "team": "TOR",
+          "sim": 0.278
+        },
+        {
+          "player": "Jonas Valanciunas",
+          "team": "SAC",
+          "sim": 0.257
+        },
+        {
+          "player": "Deni Avdija",
+          "team": "POR",
+          "sim": 0.255
+        },
+        {
+          "player": "Julius Randle",
+          "team": "MIN",
+          "sim": 0.251
+        },
+        {
+          "player": "Jusuf Nurkić",
+          "team": "CHA",
+          "sim": 0.241
+        },
+        {
+          "player": "Trendon Watford",
+          "team": "BKN",
+          "sim": 0.239
+        },
+        {
+          "player": "Kelly Olynyk",
+          "team": "NOP",
+          "sim": 0.239
+        },
+        {
+          "player": "Jonathan Kuminga",
+          "team": "GSW",
+          "sim": 0.235
+        },
+        {
+          "player": "Karl-Anthony Towns",
+          "team": "NYK",
+          "sim": 0.234
+        }
+      ]
+    },
+    "Giannis": {
+      "player": "Giannis Antetokounmpo",
+      "comps": [
+        {
+          "player": "Paolo Banchero",
+          "team": "ORL",
+          "sim": 0.208
+        },
+        {
+          "player": "Anthony Davis",
+          "team": "DAL",
+          "sim": 0.19
+        },
+        {
+          "player": "Nikola Jokić",
+          "team": "DEN",
+          "sim": 0.18
+        },
+        {
+          "player": "Shai Gilgeous-Alexander",
+          "team": "OKC",
+          "sim": 0.179
+        },
+        {
+          "player": "Alperen Sengun",
+          "team": "HOU",
+          "sim": 0.171
+        },
+        {
+          "player": "Luka Dončić",
+          "team": "LAL",
+          "sim": 0.168
+        },
+        {
+          "player": "LeBron James",
+          "team": "LAL",
+          "sim": 0.162
+        },
+        {
+          "player": "Karl-Anthony Towns",
+          "team": "NYK",
+          "sim": 0.16
+        },
+        {
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "sim": 0.159
+        },
+        {
+          "player": "Kevin Durant",
+          "team": "PHX",
+          "sim": 0.156
+        }
+      ]
+    },
+    "Edwards": {
+      "player": "Anthony Edwards",
+      "comps": [
+        {
+          "player": "Donovan Mitchell",
+          "team": "CLE",
+          "sim": 0.357
+        },
+        {
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "sim": 0.34
+        },
+        {
+          "player": "Stephen Curry",
+          "team": "GSW",
+          "sim": 0.327
+        },
+        {
+          "player": "Tyler Herro",
+          "team": "MIA",
+          "sim": 0.327
+        },
+        {
+          "player": "Jordan Poole",
+          "team": "WAS",
+          "sim": 0.325
+        },
+        {
+          "player": "Franz Wagner",
+          "team": "ORL",
+          "sim": 0.325
+        },
+        {
+          "player": "Jaylen Brown",
+          "team": "BOS",
+          "sim": 0.302
+        },
+        {
+          "player": "Jalen Green",
+          "team": "HOU",
+          "sim": 0.302
+        },
+        {
+          "player": "Kevin Durant",
+          "team": "PHX",
+          "sim": 0.299
+        },
+        {
+          "player": "Damian Lillard",
+          "team": "MIL",
+          "sim": 0.298
+        }
+      ]
+    }
+  }
+}

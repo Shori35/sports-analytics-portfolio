@@ -1,0 +1,33 @@
+{
+  "season": "2024-25",
+  "n_players": 25,
+  "n_shots": 32817,
+  "overall_fg": 0.481,
+  "p_after_make": 0.472,
+  "p_after_miss": 0.492,
+  "obs_D": -0.0195,
+  "obs_D_pct": -1.95,
+  "p_one_sided": 1.0,
+  "p_two_sided": 0.0,
+  "perm_mean_D": -0.0015,
+  "streak": {
+    "0": {
+      "fg": 0.492,
+      "n": 16016
+    },
+    "1": {
+      "fg": 0.474,
+      "n": 8265
+    },
+    "2": {
+      "fg": 0.466,
+      "n": 3734
+    },
+    "3": {
+      "fg": 0.475,
+      "n": 2982
+    }
+  },
+  "players_positive_D": 4,
+  "players_total": 25
+}

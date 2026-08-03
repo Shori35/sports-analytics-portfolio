@@ -1,0 +1,81 @@
+{
+  "season": 2025,
+  "k": 1.83,
+  "k_fitted": 1.629,
+  "corr_rundiff_wins": 0.927,
+  "pyth_mae_wins": 3.65,
+  "luckiest": [
+    {
+      "team": "Guardians",
+      "W": 88,
+      "exp_W": 80.3,
+      "luck_W": 7.7,
+      "run_diff": -6
+    },
+    {
+      "team": "Angels",
+      "W": 72,
+      "exp_W": 65.0,
+      "luck_W": 7.0,
+      "run_diff": -164
+    },
+    {
+      "team": "Marlins",
+      "W": 79,
+      "exp_W": 72.3,
+      "luck_W": 6.7,
+      "run_diff": -89
+    },
+    {
+      "team": "Blue Jays",
+      "W": 94,
+      "exp_W": 88.5,
+      "luck_W": 5.5,
+      "run_diff": 77
+    },
+    {
+      "team": "Orioles",
+      "W": 75,
+      "exp_W": 69.8,
+      "luck_W": 5.2,
+      "run_diff": -111
+    }
+  ],
+  "unluckiest": [
+    {
+      "team": "Cubs",
+      "W": 92,
+      "exp_W": 95.7,
+      "luck_W": -3.7,
+      "run_diff": 144
+    },
+    {
+      "team": "Braves",
+      "W": 76,
+      "exp_W": 80.0,
+      "luck_W": -4.0,
+      "run_diff": -10
+    },
+    {
+      "team": "Rays",
+      "W": 77,
+      "exp_W": 84.3,
+      "luck_W": -7.3,
+      "run_diff": 31
+    },
+    {
+      "team": "Rangers",
+      "W": 81,
+      "exp_W": 90.1,
+      "luck_W": -9.1,
+      "run_diff": 79
+    },
+    {
+      "team": "White Sox",
+      "W": 60,
+      "exp_W": 70.9,
+      "luck_W": -10.9,
+      "run_diff": -95
+    }
+  ]
+}

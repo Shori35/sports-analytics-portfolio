@@ -1,0 +1,121 @@
+{
+  "seasons": "2022-2025",
+  "n_plays": 15573,
+  "n_go": 3175,
+  "conversion": [
+    {
+      "togo": "1",
+      "att": 1267,
+      "rate": 0.677
+    },
+    {
+      "togo": "2",
+      "att": 475,
+      "rate": 0.581
+    },
+    {
+      "togo": "3",
+      "att": 340,
+      "rate": 0.529
+    },
+    {
+      "togo": "4-5",
+      "att": 417,
+      "rate": 0.508
+    },
+    {
+      "togo": "6-7",
+      "att": 202,
+      "rate": 0.371
+    },
+    {
+      "togo": "8-10",
+      "att": 242,
+      "rate": 0.281
+    },
+    {
+      "togo": "11+",
+      "att": 232,
+      "rate": 0.172
+    }
+  ],
+  "epa_zone": {
+    "go": {
+      "mean_epa": 0.42,
+      "n": 543
+    },
+    "punt": {
+      "mean_epa": -0.362,
+      "n": 553
+    },
+    "fg": {
+      "mean_epa": -0.71,
+      "n": 1
+    }
+  },
+  "league_go_rate": 0.563,
+  "most_aggressive": [
+    {
+      "posteam": "BUF",
+      "opps": 27,
+      "go_rate": 0.778
+    },
+    {
+      "posteam": "DET",
+      "opps": 31,
+      "go_rate": 0.774
+    },
+    {
+      "posteam": "CAR",
+      "opps": 31,
+      "go_rate": 0.742
+    },
+    {
+      "posteam": "PHI",
+      "opps": 17,
+      "go_rate": 0.706
+    },
+    {
+      "posteam": "LA",
+      "opps": 30,
+      "go_rate": 0.7
+    },
+    {
+      "posteam": "DAL",
+      "opps": 32,
+      "go_rate": 0.656
+    }
+  ],
+  "least_aggressive": [
+    {
+      "posteam": "CLE",
+      "opps": 18,
+      "go_rate": 0.444
+    },
+    {
+      "posteam": "MIA",
+      "opps": 16,
+      "go_rate": 0.438
+    },
+    {
+      "posteam": "BAL",
+      "opps": 24,
+      "go_rate": 0.417
+    },
+    {
+      "posteam": "SEA",
+      "opps": 28,
+      "go_rate": 0.393
+    },
+    {
+      "posteam": "LAC",
+      "opps": 23,
+      "go_rate": 0.348
+    },
+    {
+      "posteam": "HOU",
+      "opps": 37,
+      "go_rate": 0.27
+    }
+  ]
+}

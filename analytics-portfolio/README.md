@@ -49,6 +49,12 @@ Analizlerin ötesinde uçtan-uca veri iş akışı:
 | ⚽🧤 **Football — EURO 2024 Kaleci** | Önlenen gol (GSAA vekili): şut zorluğu (xG) düzeltmeli shot-stopping; Mamardashvili en iyi | StatsBomb Open Data | ✅ **Tamamlandı** |
 | ⭐🔴🟡 **Football — Osimhen Etkisi [İMZA]** | Nedensel çıkarım: bootstrap CI + permütasyon + Poisson; etki gerçek mi, 12-maç gürültüsü mü? | FBref (kullanıcı CSV) | ✅ **Tamamlandı** |
 | ⭐⚾ **Baseball — wOBA Tahmin [İMZA]** | Gelecek sezon wOBA tahmini; zaman-bazlı CV, naife karşı −%16 hata, buy/sell adayları | Statcast (pybaseball) + sklearn | ✅ **Tamamlandı** |
+| 🏈 **NFL — 4. Down Kararı** | Go/punt/FG: beklenen puan (EPA) & dönüşüm; go > punt (kısa mesafe), takım cesareti | nflverse (nfl_data_py) | ✅ **Tamamlandı** |
+| ⚾ **Baseball — Atış Tahmini** | Sınıflandırma: durumdan atış türü (RF); %58 vs %56 baseline, sayı-bazlı speed oranı | Statcast + sklearn (RF) | ✅ **Tamamlandı** |
+| ⚾ **Baseball — Pythagorean** | Şans vs beceri: averajdan beklenen galibiyet; en şanslı/şanssız takımlar (r=0.93) | MLB Stats API | ✅ **Tamamlandı** |
+| 🏀 **Basketball — Hot Hand Testi** | Permütasyon hipotez testi: "sıcak el" yok (−1.95%, şut seçimi); Miller-Sanjurjo notu | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
+| 🏀 **Basketball — Benzer Oyuncu Motoru** | kNN + PCA stil parmak izi: "bu oyuncuya benzeyen 10 kişi"; stil haritası | stats.nba.com + sklearn | ✅ **Tamamlandı** |
+| ⚽🥅 **Football — Penaltı Analizi** | Mekansal: kaledeki varış noktası × gol oranı; köşe & alçak tercih, üst köşe en yüksek | StatsBomb (5 turnuva) | ✅ **Tamamlandı** |
 
 ## Ortam
 
@@ -72,7 +78,13 @@ analytics-portfolio/
 ├── euroleague-vs-nba/     # ✅ NBA vs EuroLeague stil
 ├── kyoto-hannaryz/        # ✅ B.League takım analizi (Japonca)
 ├── nfl-qb-epa/            # ✅ NFL QB EPA/CPOE (4. branş)
+├── nfl-4th-down/          # ✅ NFL 4. down karar analizi (EPA)
+├── mlb-pitch-prediction/  # ✅ MLB atış türü tahmini (RF sınıflandırma)
+├── mlb-pythagorean/       # ✅ MLB Pythagorean (şans vs beceri)
+├── nba-hot-hand/          # ✅ NBA hot-hand hipotez testi
+├── nba-similarity/        # ✅ NBA benzer oyuncu motoru (kNN+PCA)
 ├── football/              # ✅ WC2022/WC2026/EURO2024(gol,xA,pas ağı,xT,kaleci)/Galatasaray(+Osimhen/assist)/Barış Alper (GS)
+├── football-penalties/    # ✅ Penaltı mekansal analizi (5 turnuva)
 ├── osimhen-impact/        # ⭐ İMZA: Osimhen nedensel etki (bootstrap/permütasyon/Poisson)
 ├── mlb-woba-forecast/     # ⭐ İMZA: wOBA tahmin modeli (zaman-bazlı CV)
 ├── warehouse/             # 🛠️ ETL → data marts (SQL + Tableau kaynağı)

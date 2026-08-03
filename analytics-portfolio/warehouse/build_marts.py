@@ -58,7 +58,13 @@ catalog = [
     ("football", "EURO2024 xT", "expected threat (Markov)", "StatsBomb"),
     ("football", "EURO2024 goalkeeper", "goals prevented (GSAA proxy)", "StatsBomb"),
     ("football", "Osimhen impact [SIGNATURE]", "bootstrap/permutation/Poisson", "FBref"),
+    ("football", "Penalty placement", "spatial analysis / conversion by zone", "StatsBomb"),
     ("nfl", "QB EPA/CPOE", "value x accuracy", "nflverse"),
+    ("nfl", "4th-down decisions", "expected points / decision analysis", "nflverse"),
+    ("baseball", "Pitch-type prediction", "Random Forest classification", "Statcast"),
+    ("baseball", "Pythagorean wins", "luck vs skill (run differential)", "MLB Stats API"),
+    ("basketball", "Hot hand test", "permutation hypothesis test", "nba_api"),
+    ("basketball", "Player similarity engine", "kNN + PCA comps", "nba_api"),
 ]
 dim = pd.DataFrame(catalog, columns=["sport", "analysis", "technique", "data_source"])
 dim.insert(0, "analysis_id", range(1, len(dim) + 1))
