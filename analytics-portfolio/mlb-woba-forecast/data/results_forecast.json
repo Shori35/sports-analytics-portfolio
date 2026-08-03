@@ -1,0 +1,194 @@
+{
+  "min_pa": 250,
+  "n_pairs": 1106,
+  "n_train": 694,
+  "n_test": 225,
+  "test_pair": "2024→2025",
+  "model_scores": {
+    "ナイーブ(今季wOBA)": {
+      "rmse": 0.0332,
+      "mae": 0.026,
+      "r2": -0.0267
+    },
+    "xwOBA基準": {
+      "rmse": 0.0325,
+      "mae": 0.0255,
+      "r2": 0.0148
+    },
+    "Ridge回帰": {
+      "rmse": 0.0279,
+      "mae": 0.0221,
+      "r2": 0.2734
+    },
+    "勾配ブースティング": {
+      "rmse": 0.0298,
+      "mae": 0.0238,
+      "r2": 0.1691
+    }
+  },
+  "best_model": "Ridge回帰",
+  "pi80": 0.036,
+  "stickiness": {
+    "wOBA(結果)": 0.453,
+    "xwOBA(実力)": 0.646,
+    "バレル%": 0.782,
+    "ハードヒット%": 0.79
+  },
+  "importance": [
+    {
+      "feat": "est_woba",
+      "imp": 0.313
+    },
+    {
+      "feat": "est_slg",
+      "imp": 0.131
+    },
+    {
+      "feat": "anglesweetspotpercent",
+      "imp": 0.106
+    },
+    {
+      "feat": "avg_hit_speed",
+      "imp": 0.092
+    },
+    {
+      "feat": "est_ba",
+      "imp": 0.09
+    },
+    {
+      "feat": "brl_percent",
+      "imp": 0.084
+    },
+    {
+      "feat": "est_woba_minus_woba_diff",
+      "imp": 0.068
+    },
+    {
+      "feat": "woba",
+      "imp": 0.063
+    },
+    {
+      "feat": "ev95percent",
+      "imp": 0.054
+    }
+  ],
+  "buy_low": [
+    {
+      "name": "Oswald Peraza",
+      "woba": 0.214,
+      "est_woba": 0.248,
+      "pred_next": 0.272,
+      "delta": 0.058
+    },
+    {
+      "name": "Joc Pederson",
+      "woba": 0.276,
+      "est_woba": 0.315,
+      "pred_next": 0.323,
+      "delta": 0.047
+    },
+    {
+      "name": "Jacob Young",
+      "woba": 0.264,
+      "est_woba": 0.297,
+      "pred_next": 0.306,
+      "delta": 0.042
+    },
+    {
+      "name": "Jordan Walker",
+      "woba": 0.26,
+      "est_woba": 0.278,
+      "pred_next": 0.299,
+      "delta": 0.039
+    },
+    {
+      "name": "Andrés Giménez",
+      "woba": 0.269,
+      "est_woba": 0.308,
+      "pred_next": 0.306,
+      "delta": 0.037
+    },
+    {
+      "name": "Oneil Cruz",
+      "woba": 0.295,
+      "est_woba": 0.324,
+      "pred_next": 0.325,
+      "delta": 0.03
+    },
+    {
+      "name": "Logan O'Hoppe",
+      "woba": 0.273,
+      "est_woba": 0.301,
+      "pred_next": 0.302,
+      "delta": 0.029
+    },
+    {
+      "name": "Cole Young",
+      "woba": 0.274,
+      "est_woba": 0.297,
+      "pred_next": 0.302,
+      "delta": 0.028
+    }
+  ],
+  "sell_high": [
+    {
+      "name": "Nick Kurtz",
+      "woba": 0.419,
+      "est_woba": 0.372,
+      "pred_next": 0.341,
+      "delta": -0.078
+    },
+    {
+      "name": "Aaron Judge",
+      "woba": 0.463,
+      "est_woba": 0.46,
+      "pred_next": 0.394,
+      "delta": -0.069
+    },
+    {
+      "name": "George Springer",
+      "woba": 0.408,
+      "est_woba": 0.404,
+      "pred_next": 0.35,
+      "delta": -0.058
+    },
+    {
+      "name": "Miguel Andujar",
+      "woba": 0.354,
+      "est_woba": 0.298,
+      "pred_next": 0.301,
+      "delta": -0.053
+    },
+    {
+      "name": "Kyle Stowers",
+      "woba": 0.386,
+      "est_woba": 0.375,
+      "pred_next": 0.335,
+      "delta": -0.051
+    },
+    {
+      "name": "Jacob Wilson",
+      "woba": 0.348,
+      "est_woba": 0.304,
+      "pred_next": 0.297,
+      "delta": -0.051
+    },
+    {
+      "name": "Cal Raleigh",
+      "woba": 0.392,
+      "est_woba": 0.371,
+      "pred_next": 0.341,
+      "delta": -0.051
+    },
+    {
+      "name": "Zach McKinstry",
+      "woba": 0.333,
+      "est_woba": 0.305,
+      "pred_next": 0.288,
+      "delta": -0.045
+    }
+  ],
+  "naive_rmse": 0.0332,
+  "best_rmse": 0.0279,
+  "improve_pct": 16.0
+}
