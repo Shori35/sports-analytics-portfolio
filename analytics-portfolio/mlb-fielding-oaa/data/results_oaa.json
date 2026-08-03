@@ -1,0 +1,226 @@
+{
+  "year": 2026,
+  "n_fielders": 256,
+  "positions": {
+    "2B": 44,
+    "3B": 41,
+    "SS": 40,
+    "CF": 39,
+    "1B": 36,
+    "LF": 29,
+    "RF": 27
+  },
+  "oaa_range": [
+    -15,
+    22
+  ],
+  "top": [
+    {
+      "name": "Pete Crow-Armstrong",
+      "pos": "CF",
+      "team": "Cubs",
+      "oaa": 22,
+      "frp": 19,
+      "act": 96,
+      "exp": 89
+    },
+    {
+      "name": "JJ Wetherholt",
+      "pos": "2B",
+      "team": "Cardinals",
+      "oaa": 19,
+      "frp": 14,
+      "act": 76,
+      "exp": 72
+    },
+    {
+      "name": "Bobby Witt Jr.",
+      "pos": "SS",
+      "team": "Royals",
+      "oaa": 18,
+      "frp": 14,
+      "act": 77,
+      "exp": 71
+    },
+    {
+      "name": "Ceddanne Rafaela",
+      "pos": "CF",
+      "team": "Red Sox",
+      "oaa": 13,
+      "frp": 12,
+      "act": 93,
+      "exp": 88
+    },
+    {
+      "name": "Brayan Rocchio",
+      "pos": "SS",
+      "team": "Guardians",
+      "oaa": 13,
+      "frp": 9,
+      "act": 73,
+      "exp": 70
+    },
+    {
+      "name": "Ezequiel Duran",
+      "pos": "SS",
+      "team": "Rangers",
+      "oaa": 12,
+      "frp": 9,
+      "act": 80,
+      "exp": 76
+    },
+    {
+      "name": "Luis Arraez",
+      "pos": "2B",
+      "team": "Giants",
+      "oaa": 11,
+      "frp": 8,
+      "act": 76,
+      "exp": 73
+    },
+    {
+      "name": "Andrés Giménez",
+      "pos": "SS",
+      "team": "Blue Jays",
+      "oaa": 11,
+      "frp": 9,
+      "act": 74,
+      "exp": 71
+    },
+    {
+      "name": "Joey Ortiz",
+      "pos": "SS",
+      "team": "Brewers",
+      "oaa": 11,
+      "frp": 8,
+      "act": 76,
+      "exp": 72
+    },
+    {
+      "name": "Masyn Winn",
+      "pos": "SS",
+      "team": "Cardinals",
+      "oaa": 11,
+      "frp": 8,
+      "act": 73,
+      "exp": 70
+    },
+    {
+      "name": "Dansby Swanson",
+      "pos": "SS",
+      "team": "Cubs",
+      "oaa": 11,
+      "frp": 8,
+      "act": 78,
+      "exp": 75
+    },
+    {
+      "name": "Jacob Young",
+      "pos": "CF",
+      "team": "Nationals",
+      "oaa": 10,
+      "frp": 9,
+      "act": 92,
+      "exp": 88
+    },
+    {
+      "name": "Jazz Chisholm Jr.",
+      "pos": "2B",
+      "team": "Yankees",
+      "oaa": 9,
+      "frp": 7,
+      "act": 78,
+      "exp": 75
+    },
+    {
+      "name": "Corbin Carroll",
+      "pos": "RF",
+      "team": "D-backs",
+      "oaa": 9,
+      "frp": 8,
+      "act": 90,
+      "exp": 86
+    },
+    {
+      "name": "Michael Harris II",
+      "pos": "CF",
+      "team": "Braves",
+      "oaa": 9,
+      "frp": 8,
+      "act": 95,
+      "exp": 92
+    }
+  ],
+  "bottom": [
+    {
+      "name": "Junior Caminero",
+      "pos": "3B",
+      "team": "Rays",
+      "oaa": -15,
+      "frp": -11
+    },
+    {
+      "name": "CJ Abrams",
+      "pos": "SS",
+      "team": "Nationals",
+      "oaa": -14,
+      "frp": -11
+    },
+    {
+      "name": "Willy Adames",
+      "pos": "SS",
+      "team": "Giants",
+      "oaa": -12,
+      "frp": -9
+    },
+    {
+      "name": "Spencer Torkelson",
+      "pos": "1B",
+      "team": "Tigers",
+      "oaa": -12,
+      "frp": -9
+    },
+    {
+      "name": "Jake Bauers",
+      "pos": "1B",
+      "team": "Brewers",
+      "oaa": -10,
+      "frp": -7
+    },
+    {
+      "name": "Lawrence Butler",
+      "pos": "RF",
+      "team": "Athletics",
+      "oaa": -9,
+      "frp": -8
+    },
+    {
+      "name": "Luke Keaschall",
+      "pos": "2B",
+      "team": "Twins",
+      "oaa": -9,
+      "frp": -7
+    },
+    {
+      "name": "J.P. Crawford",
+      "pos": "SS",
+      "team": "Mariners",
+      "oaa": -9,
+      "frp": -7
+    }
+  ],
+  "pos_spread": {
+    "SS": 7.43,
+    "CF": 5.13,
+    "2B": 5.68,
+    "3B": 4.5,
+    "RF": 4.81,
+    "LF": 3.77,
+    "1B": 4.37
+  },
+  "premium_positions": [
+    "2B",
+    "CF",
+    "SS"
+  ]
+}

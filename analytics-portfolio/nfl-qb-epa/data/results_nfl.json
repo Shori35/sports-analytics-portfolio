@@ -1,0 +1,224 @@
+{
+  "season": 2025,
+  "min_db": 250,
+  "n_qual": 33,
+  "mean_epa": 0.048,
+  "mean_cpoe": 1.16,
+  "corr_epa_cpoe": 0.68,
+  "r2": 0.46,
+  "top": [
+    {
+      "name": "D.Maye",
+      "posteam": "NE",
+      "db": 539,
+      "epa": 0.296,
+      "cpoe": 10.781,
+      "success": 0.544,
+      "td": 31.0,
+      "intc": 8.0
+    },
+    {
+      "name": "J.Love",
+      "posteam": "GB",
+      "db": 459,
+      "epa": 0.237,
+      "cpoe": 5.533,
+      "success": 0.495,
+      "td": 23.0,
+      "intc": 6.0
+    },
+    {
+      "name": "M.Stafford",
+      "posteam": "LA",
+      "db": 617,
+      "epa": 0.229,
+      "cpoe": 1.592,
+      "success": 0.532,
+      "td": 46.0,
+      "intc": 8.0
+    },
+    {
+      "name": "B.Purdy",
+      "posteam": "SF",
+      "db": 295,
+      "epa": 0.199,
+      "cpoe": 7.229,
+      "success": 0.536,
+      "td": 20.0,
+      "intc": 10.0
+    },
+    {
+      "name": "J.Goff",
+      "posteam": "DET",
+      "db": 614,
+      "epa": 0.174,
+      "cpoe": 1.777,
+      "success": 0.484,
+      "td": 34.0,
+      "intc": 8.0
+    },
+    {
+      "name": "D.Prescott",
+      "posteam": "DAL",
+      "db": 628,
+      "epa": 0.162,
+      "cpoe": 2.165,
+      "success": 0.476,
+      "td": 30.0,
+      "intc": 10.0
+    },
+    {
+      "name": "D.Jones",
+      "posteam": "IND",
+      "db": 404,
+      "epa": 0.148,
+      "cpoe": 2.297,
+      "success": 0.5,
+      "td": 19.0,
+      "intc": 8.0
+    },
+    {
+      "name": "J.Allen",
+      "posteam": "BUF",
+      "db": 499,
+      "epa": 0.132,
+      "cpoe": 3.515,
+      "success": 0.471,
+      "td": 25.0,
+      "intc": 10.0
+    },
+    {
+      "name": "M.Jones",
+      "posteam": "SF",
+      "db": 302,
+      "epa": 0.127,
+      "cpoe": 3.679,
+      "success": 0.523,
+      "td": 13.0,
+      "intc": 6.0
+    },
+    {
+      "name": "P.Mahomes",
+      "posteam": "KC",
+      "db": 534,
+      "epa": 0.126,
+      "cpoe": 0.336,
+      "success": 0.478,
+      "td": 22.0,
+      "intc": 11.0
+    }
+  ],
+  "bottom": [
+    {
+      "name": "B.Young",
+      "posteam": "CAR",
+      "db": 503,
+      "epa": -0.042,
+      "cpoe": 0.999,
+      "success": 0.427,
+      "td": 23.0,
+      "intc": 11.0
+    },
+    {
+      "name": "J.Flacco",
+      "posteam": "CIN",
+      "db": 430,
+      "epa": -0.119,
+      "cpoe": -2.824,
+      "success": 0.407,
+      "td": 15.0,
+      "intc": 10.0
+    },
+    {
+      "name": "S.Rattler",
+      "posteam": "NO",
+      "db": 272,
+      "epa": -0.132,
+      "cpoe": 2.357,
+      "success": 0.441,
+      "td": 8.0,
+      "intc": 5.0
+    },
+    {
+      "name": "G.Smith",
+      "posteam": "LV",
+      "db": 501,
+      "epa": -0.147,
+      "cpoe": 0.707,
+      "success": 0.421,
+      "td": 19.0,
+      "intc": 17.0
+    },
+    {
+      "name": "C.Ward",
+      "posteam": "TEN",
+      "db": 592,
+      "epa": -0.192,
+      "cpoe": -2.93,
+      "success": 0.368,
+      "td": 15.0,
+      "intc": 7.0
+    },
+    {
+      "name": "J.McCarthy",
+      "posteam": "MIN",
+      "db": 270,
+      "epa": -0.197,
+      "cpoe": -5.724,
+      "success": 0.404,
+      "td": 11.0,
+      "intc": 12.0
+    }
+  ],
+  "beyond_acc": [
+    {
+      "name": "C.Williams",
+      "posteam": "CHI",
+      "epa": 0.075,
+      "cpoe": -3.505,
+      "resid": 0.14
+    },
+    {
+      "name": "P.Mahomes",
+      "posteam": "KC",
+      "epa": 0.126,
+      "cpoe": 0.336,
+      "resid": 0.097
+    },
+    {
+      "name": "B.Nix",
+      "posteam": "DEN",
+      "epa": 0.086,
+      "cpoe": -1.196,
+      "resid": 0.095
+    },
+    {
+      "name": "T.Lawrence",
+      "posteam": "JAX",
+      "epa": 0.058,
+      "cpoe": -1.882,
+      "resid": 0.084
+    },
+    {
+      "name": "C.Stroud",
+      "posteam": "HOU",
+      "epa": 0.094,
+      "cpoe": 0.358,
+      "resid": 0.065
+    }
+  ],
+  "elite": [
+    "D.Maye",
+    "J.Love",
+    "M.Stafford",
+    "B.Purdy",
+    "J.Goff",
+    "D.Prescott",
+    "D.Jones",
+    "J.Allen",
+    "M.Jones",
+    "S.Darnold",
+    "J.Burrow",
+    "J.Hurts"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "grid": [
+    12,
+    8
+  ],
+  "n_moves": 89531,
+  "n_shots_used": 1316,
+  "max_zone_xt": 0.1389,
+  "top_players": [
+    {
+      "short": "L. Yamal",
+      "team": "Spain",
+      "xt": 1.982,
+      "n": 399,
+      "xt_pass": 0.96,
+      "xt_carry": 1.022,
+      "xt_per100": 0.497
+    },
+    {
+      "short": "Kroos",
+      "team": "Germany",
+      "xt": 1.919,
+      "n": 901,
+      "xt_pass": 1.727,
+      "xt_carry": 0.192,
+      "xt_per100": 0.213
+    },
+    {
+      "short": "N. Williams",
+      "team": "Spain",
+      "xt": 1.616,
+      "n": 418,
+      "xt_pass": 1.177,
+      "xt_carry": 0.439,
+      "xt_per100": 0.387
+    },
+    {
+      "short": "Dembélé",
+      "team": "France",
+      "xt": 1.431,
+      "n": 300,
+      "xt_pass": 0.888,
+      "xt_carry": 0.542,
+      "xt_per100": 0.477
+    },
+    {
+      "short": "Gakpo",
+      "team": "Netherlands",
+      "xt": 1.32,
+      "n": 237,
+      "xt_pass": 0.799,
+      "xt_carry": 0.52,
+      "xt_per100": 0.557
+    },
+    {
+      "short": "Fernandes",
+      "team": "Portugal",
+      "xt": 1.264,
+      "n": 457,
+      "xt_pass": 0.982,
+      "xt_carry": 0.282,
+      "xt_per100": 0.277
+    },
+    {
+      "short": "Saka",
+      "team": "England",
+      "xt": 1.251,
+      "n": 500,
+      "xt_pass": 0.718,
+      "xt_carry": 0.533,
+      "xt_per100": 0.25
+    },
+    {
+      "short": "Eriksen",
+      "team": "Denmark",
+      "xt": 1.205,
+      "n": 328,
+      "xt_pass": 1.042,
+      "xt_carry": 0.163,
+      "xt_per100": 0.367
+    },
+    {
+      "short": "Kimmich",
+      "team": "Germany",
+      "xt": 1.202,
+      "n": 707,
+      "xt_pass": 1.093,
+      "xt_carry": 0.109,
+      "xt_per100": 0.17
+    },
+    {
+      "short": "Coufal",
+      "team": "Czech Republic",
+      "xt": 1.142,
+      "n": 202,
+      "xt_pass": 1.084,
+      "xt_carry": 0.058,
+      "xt_per100": 0.565
+    },
+    {
+      "short": "Depay",
+      "team": "Netherlands",
+      "xt": 1.132,
+      "n": 259,
+      "xt_pass": 0.976,
+      "xt_carry": 0.156,
+      "xt_per100": 0.437
+    },
+    {
+      "short": "Doku",
+      "team": "Belgium",
+      "xt": 1.124,
+      "n": 265,
+      "xt_pass": 0.503,
+      "xt_carry": 0.621,
+      "xt_per100": 0.424
+    },
+    {
+      "short": "Mbappé",
+      "team": "France",
+      "xt": 1.043,
+      "n": 368,
+      "xt_pass": 0.346,
+      "xt_carry": 0.698,
+      "xt_per100": 0.283
+    },
+    {
+      "short": "Güler",
+      "team": "Turkey",
+      "xt": 1.008,
+      "n": 350,
+      "xt_pass": 0.872,
+      "xt_carry": 0.137,
+      "xt_per100": 0.288
+    },
+    {
+      "short": "Rüdiger",
+      "team": "Germany",
+      "xt": 0.937,
+      "n": 716,
+      "xt_pass": 0.821,
+      "xt_carry": 0.115,
+      "xt_per100": 0.131
+    }
+  ],
+  "top_teams": [
+    {
+      "team": "Spain",
+      "xt": 9.06
+    },
+    {
+      "team": "Germany",
+      "xt": 7.97
+    },
+    {
+      "team": "France",
+      "xt": 7.32
+    },
+    {
+      "team": "Netherlands",
+      "xt": 7.2
+    },
+    {
+      "team": "Portugal",
+      "xt": 6.96
+    },
+    {
+      "team": "England",
+      "xt": 6.3
+    },
+    {
+      "team": "Austria",
+      "xt": 4.89
+    },
+    {
+      "team": "Turkey",
+      "xt": 4.76
+    }
+  ]
+}

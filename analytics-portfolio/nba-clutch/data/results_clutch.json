@@ -1,0 +1,284 @@
+{
+  "season": "2025-26",
+  "min_clutch_fga": 40,
+  "n_qual": 45,
+  "league_ts": 0.581,
+  "scorers": [
+    {
+      "PLAYER_NAME": "Shai Gilgeous-Alexander",
+      "TEAM_ABBREVIATION": "OKC",
+      "GP": 27,
+      "clutch_min": 125.142,
+      "PTS": 175,
+      "clutch_ts": 0.668,
+      "over_ts": 0.665,
+      "ts_delta": 0.003,
+      "clutch_pts36": 50.343
+    },
+    {
+      "PLAYER_NAME": "Jamal Murray",
+      "TEAM_ABBREVIATION": "DEN",
+      "GP": 38,
+      "clutch_min": 177.37,
+      "PTS": 166,
+      "clutch_ts": 0.686,
+      "over_ts": 0.622,
+      "ts_delta": 0.064,
+      "clutch_pts36": 33.692
+    },
+    {
+      "PLAYER_NAME": "Nikola Jokić",
+      "TEAM_ABBREVIATION": "DEN",
+      "GP": 32,
+      "clutch_min": 152.553,
+      "PTS": 155,
+      "clutch_ts": 0.622,
+      "over_ts": 0.67,
+      "ts_delta": -0.048,
+      "clutch_pts36": 36.577
+    },
+    {
+      "PLAYER_NAME": "Kevin Durant",
+      "TEAM_ABBREVIATION": "HOU",
+      "GP": 43,
+      "clutch_min": 185.525,
+      "PTS": 146,
+      "clutch_ts": 0.672,
+      "over_ts": 0.641,
+      "ts_delta": 0.032,
+      "clutch_pts36": 28.33
+    },
+    {
+      "PLAYER_NAME": "Tyrese Maxey",
+      "TEAM_ABBREVIATION": "PHI",
+      "GP": 36,
+      "clutch_min": 158.502,
+      "PTS": 144,
+      "clutch_ts": 0.593,
+      "over_ts": 0.588,
+      "ts_delta": 0.005,
+      "clutch_pts36": 32.706
+    },
+    {
+      "PLAYER_NAME": "Anthony Edwards",
+      "TEAM_ABBREVIATION": "MIN",
+      "GP": 24,
+      "clutch_min": 93.788,
+      "PTS": 135,
+      "clutch_ts": 0.687,
+      "over_ts": 0.617,
+      "ts_delta": 0.07,
+      "clutch_pts36": 51.819
+    },
+    {
+      "PLAYER_NAME": "Cade Cunningham",
+      "TEAM_ABBREVIATION": "DET",
+      "GP": 31,
+      "clutch_min": 105.745,
+      "PTS": 121,
+      "clutch_ts": 0.597,
+      "over_ts": 0.564,
+      "ts_delta": 0.033,
+      "clutch_pts36": 41.193
+    },
+    {
+      "PLAYER_NAME": "Jalen Brunson",
+      "TEAM_ABBREVIATION": "NYK",
+      "GP": 32,
+      "clutch_min": 118.807,
+      "PTS": 116,
+      "clutch_ts": 0.606,
+      "over_ts": 0.58,
+      "ts_delta": 0.026,
+      "clutch_pts36": 35.15
+    },
+    {
+      "PLAYER_NAME": "James Harden",
+      "TEAM_ABBREVIATION": "CLE",
+      "GP": 31,
+      "clutch_min": 108.982,
+      "PTS": 113,
+      "clutch_ts": 0.685,
+      "over_ts": 0.61,
+      "ts_delta": 0.075,
+      "clutch_pts36": 37.327
+    },
+    {
+      "PLAYER_NAME": "Deni Avdija",
+      "TEAM_ABBREVIATION": "POR",
+      "GP": 36,
+      "clutch_min": 133.048,
+      "PTS": 107,
+      "clutch_ts": 0.64,
+      "over_ts": 0.6,
+      "ts_delta": 0.041,
+      "clutch_pts36": 28.952
+    },
+    {
+      "PLAYER_NAME": "Desmond Bane",
+      "TEAM_ABBREVIATION": "ORL",
+      "GP": 42,
+      "clutch_min": 164.208,
+      "PTS": 102,
+      "clutch_ts": 0.504,
+      "over_ts": 0.607,
+      "ts_delta": -0.103,
+      "clutch_pts36": 22.362
+    },
+    {
+      "PLAYER_NAME": "Devin Booker",
+      "TEAM_ABBREVIATION": "PHX",
+      "GP": 30,
+      "clutch_min": 103.517,
+      "PTS": 101,
+      "clutch_ts": 0.625,
+      "over_ts": 0.585,
+      "ts_delta": 0.04,
+      "clutch_pts36": 35.125
+    }
+  ],
+  "elevate": [
+    {
+      "PLAYER_NAME": "VJ Edgecombe",
+      "TEAM_ABBREVIATION": "PHI",
+      "clutch_ts": 0.718,
+      "over_ts": 0.54,
+      "ts_delta": 0.178,
+      "PTS": 73
+    },
+    {
+      "PLAYER_NAME": "Ryan Rollins",
+      "TEAM_ABBREVIATION": "MIL",
+      "clutch_ts": 0.695,
+      "over_ts": 0.583,
+      "ts_delta": 0.113,
+      "PTS": 81
+    },
+    {
+      "PLAYER_NAME": "Saddiq Bey",
+      "TEAM_ABBREVIATION": "NOP",
+      "clutch_ts": 0.686,
+      "over_ts": 0.579,
+      "ts_delta": 0.106,
+      "PTS": 78
+    },
+    {
+      "PLAYER_NAME": "Derrick White",
+      "TEAM_ABBREVIATION": "BOS",
+      "clutch_ts": 0.621,
+      "over_ts": 0.529,
+      "ts_delta": 0.092,
+      "PTS": 62
+    },
+    {
+      "PLAYER_NAME": "James Harden",
+      "TEAM_ABBREVIATION": "CLE",
+      "clutch_ts": 0.685,
+      "over_ts": 0.61,
+      "ts_delta": 0.075,
+      "PTS": 113
+    },
+    {
+      "PLAYER_NAME": "Anthony Edwards",
+      "TEAM_ABBREVIATION": "MIN",
+      "clutch_ts": 0.687,
+      "over_ts": 0.617,
+      "ts_delta": 0.07,
+      "PTS": 135
+    },
+    {
+      "PLAYER_NAME": "Jamal Murray",
+      "TEAM_ABBREVIATION": "DEN",
+      "clutch_ts": 0.686,
+      "over_ts": 0.622,
+      "ts_delta": 0.064,
+      "PTS": 166
+    },
+    {
+      "PLAYER_NAME": "DeMar DeRozan",
+      "TEAM_ABBREVIATION": "SAC",
+      "clutch_ts": 0.651,
+      "over_ts": 0.594,
+      "ts_delta": 0.057,
+      "PTS": 86
+    }
+  ],
+  "shrink": [
+    {
+      "PLAYER_NAME": "Paolo Banchero",
+      "TEAM_ABBREVIATION": "ORL",
+      "clutch_ts": 0.376,
+      "over_ts": 0.566,
+      "ts_delta": -0.191,
+      "PTS": 72
+    },
+    {
+      "PLAYER_NAME": "Michael Porter Jr.",
+      "TEAM_ABBREVIATION": "BKN",
+      "clutch_ts": 0.435,
+      "over_ts": 0.595,
+      "ts_delta": -0.16,
+      "PTS": 39
+    },
+    {
+      "PLAYER_NAME": "Kon Knueppel",
+      "TEAM_ABBREVIATION": "CHA",
+      "clutch_ts": 0.474,
+      "over_ts": 0.633,
+      "ts_delta": -0.159,
+      "PTS": 48
+    },
+    {
+      "PLAYER_NAME": "Joel Embiid",
+      "TEAM_ABBREVIATION": "PHI",
+      "clutch_ts": 0.462,
+      "over_ts": 0.605,
+      "ts_delta": -0.142,
+      "PTS": 39
+    },
+    {
+      "PLAYER_NAME": "Zion Williamson",
+      "TEAM_ABBREVIATION": "NOP",
+      "clutch_ts": 0.515,
+      "over_ts": 0.644,
+      "ts_delta": -0.129,
+      "PTS": 67
+    },
+    {
+      "PLAYER_NAME": "Brandon Ingram",
+      "TEAM_ABBREVIATION": "TOR",
+      "clutch_ts": 0.46,
+      "over_ts": 0.573,
+      "ts_delta": -0.113,
+      "PTS": 64
+    },
+    {
+      "PLAYER_NAME": "Desmond Bane",
+      "TEAM_ABBREVIATION": "ORL",
+      "clutch_ts": 0.504,
+      "over_ts": 0.607,
+      "ts_delta": -0.103,
+      "PTS": 102
+    },
+    {
+      "PLAYER_NAME": "Alperen Sengun",
+      "TEAM_ABBREVIATION": "HOU",
+      "clutch_ts": 0.472,
+      "over_ts": 0.569,
+      "ts_delta": -0.097,
+      "PTS": 92
+    }
+  ],
+  "clutch_real": [
+    "Shai Gilgeous-Alexander",
+    "Jamal Murray",
+    "Nikola Jokić",
+    "Kevin Durant",
+    "Tyrese Maxey",
+    "Anthony Edwards",
+    "Cade Cunningham",
+    "Jalen Brunson",
+    "James Harden",
+    "Deni Avdija"
+  ]
+}

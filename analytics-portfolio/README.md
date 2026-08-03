@@ -1,7 +1,8 @@
 # 🏅 Spor Analitiği Portfolyosu
 
-Üç branşta, **gerçek açık veriye** dayalı, **tamamen tekrar üretilebilir** analiz
-modülleri. Her modül: Python pipeline + ham veri + grafikler + Japonca PDF rapor.
+Dört branşta (beyzbol · basketbol · futbol · Amerikan futbolu), **gerçek açık veriye** dayalı,
+**tamamen tekrar üretilebilir** analiz modülleri. Her modül: Python pipeline + ham veri +
+grafikler + Japonca PDF rapor.
 
 | Modül | Konu | Veri Kaynağı | Durum |
 |-------|------|--------------|-------|
@@ -25,6 +26,12 @@ modülleri. Her modül: Python pipeline + ham veri + grafikler + Japonca PDF rap
 | ⚽ **Football — EURO 2024 Chance Creation (xA)** | Kim şans yaratıyor (finish değil): xA, kilit pas; Lamine Yamal zirvede | StatsBomb Open Data | ✅ **Tamamlandı** |
 | ⚽🇪🇸 **Football — İspanya Pas Ağı (EURO 2024)** | Şampiyonun top circulation yapısı: pas ağı + saha hâkimiyeti | StatsBomb Open Data | ✅ **Tamamlandı** |
 | ⚽🔴🟡 **Football — Barış Alper Yılmaz (GS)** | Kariyer eğrisi (golcü→üretici), 2025-26 rol kartı, pozisyon esnekliği, assist ağı, gol zamanlaması (**milli takım hariç**) | FBref (kullanıcı CSV export) | ✅ **Tamamlandı** |
+| 🏈 **NFL — QB EPA/CPOE 2025** | Değer (EPA/dropback) × doğruluk (CPOE): kim gerçek elit, kim doğruluğu aşan değer üretiyor (r=0.68) | nflverse (nfl_data_py) | ✅ **Tamamlandı** |
+| ⚾ **Baseball — Savunma (OAA) 2026** | Outs Above Average: en iyi eldivenler; savunma değeri neden SS/CF'te en çok fark yaratıyor | Baseball Savant / Statcast | ✅ **Tamamlandı** |
+| 🏀 **Basketball — Clutch (Reputation vs Reality)** | Son 5 dk/±5: hacim × verim; kim yükseliyor kim küçülüyor (2025-26) | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
+| 🏀 **Basketball — Yaşlanma Eğrileri** | Delta method ile yaş-performans: zirve ~26; hacim erken, verim geç düşer (12 sezon) | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
+| ⚽ **Football — EURO 2024 xT** | Expected Threat (veriden Markov ile): kim topu tehlikeli bölgeye taşıyor; Yamal zirvede | StatsBomb Open Data | ✅ **Tamamlandı** |
+| ⚽🧤 **Football — EURO 2024 Kaleci** | Önlenen gol (GSAA vekili): şut zorluğu (xG) düzeltmeli shot-stopping; Mamardashvili en iyi | StatsBomb Open Data | ✅ **Tamamlandı** |
 
 ## Ortam
 
@@ -36,15 +43,19 @@ analytics-portfolio/
 ├── baseball/              # ✅ MLB xwOBA şanslı/şanssız vurucular
 ├── mlb-bat-tracking/      # ✅ MLB 2026 bat tracking (savırma hızı → güç/temas)
 ├── mlb-pitcher-luck/      # ✅ MLB 2026 atıcı ERA vs xERA (şans/regresyon)
+├── mlb-fielding-oaa/      # ✅ MLB 2026 savunma (Outs Above Average)
 ├── basketball/            # ✅ NBA eFG şut analizi
 ├── basketball-lakers/     # ✅ Lakers LeBron & Dončić on/off
 ├── lakers-shot-profile/   # ✅ Lakers şut profili & savunma (bölge bazlı)
 ├── sengun-deep-dive/      # ✅ Alperen Şengün derinlemesine
 ├── nba-player-archetypes/ # ✅ Oyuncu arketipleri (k-means/PCA)
 ├── nba-shot-selection/    # ✅ Şut seçimi & 3P devrimi
+├── nba-clutch/            # ✅ Clutch: reputation vs reality
+├── nba-aging-curves/      # ✅ Yaşlanma eğrileri (delta method, 12 sezon)
 ├── euroleague-vs-nba/     # ✅ NBA vs EuroLeague stil
 ├── kyoto-hannaryz/        # ✅ B.League takım analizi (Japonca)
-├── football/              # ✅ WC2022/WC2026/EURO2024(gol,xA,pas ağı)/Galatasaray(+Osimhen/assist)/Barış Alper (GS)
+├── nfl-qb-epa/            # ✅ NFL QB EPA/CPOE (4. branş)
+├── football/              # ✅ WC2022/WC2026/EURO2024(gol,xA,pas ağı,xT,kaleci)/Galatasaray(+Osimhen/assist)/Barış Alper (GS)
 └── README.md              # bu dosya
 ```
 

@@ -1,0 +1,17 @@
+{
+  "seasons": "2013-14..2024-25",
+  "min_minutes": 500,
+  "min_pairs": 20,
+  "n_pairs": 3155,
+  "n_players": 987,
+  "peak_pts36": 26,
+  "peak_comp36": 26,
+  "peak_ts": 27,
+  "comp_rel_at_30": -1.1186292044891815,
+  "comp_rel_at_34": -3.993408964066483,
+  "comp_rel_at_23": -1.6024799465640331,
+  "age_range": [
+    19,
+    36
+  ]
+}

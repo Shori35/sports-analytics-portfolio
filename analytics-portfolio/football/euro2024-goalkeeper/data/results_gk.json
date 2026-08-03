@@ -1,0 +1,142 @@
+{
+  "tournament": "EURO 2024",
+  "min_faced": 8,
+  "n_keepers": 24,
+  "calibration_k": 1.97,
+  "n_on_target": 412,
+  "total_goals": 98,
+  "leaders": [
+    {
+      "short": "Mamardashvili",
+      "team": "Georgia",
+      "faced": 36,
+      "xg_faced": 5.35,
+      "exp_goals": 10.54,
+      "goals": 8,
+      "prevented": 2.54,
+      "save_pct": 77.78
+    },
+    {
+      "short": "Maignan",
+      "team": "France",
+      "faced": 17,
+      "xg_faced": 2.12,
+      "exp_goals": 4.19,
+      "goals": 2,
+      "prevented": 2.19,
+      "save_pct": 88.24
+    },
+    {
+      "short": "Oblak",
+      "team": "Slovenia",
+      "faced": 16,
+      "xg_faced": 1.99,
+      "exp_goals": 3.91,
+      "goals": 2,
+      "prevented": 1.91,
+      "save_pct": 87.5
+    },
+    {
+      "short": "Casteels",
+      "team": "Belgium",
+      "faced": 15,
+      "xg_faced": 1.2,
+      "exp_goals": 2.36,
+      "goals": 1,
+      "prevented": 1.36,
+      "save_pct": 93.33
+    },
+    {
+      "short": "U. Simón",
+      "team": "Spain",
+      "faced": 16,
+      "xg_faced": 2.04,
+      "exp_goals": 4.02,
+      "goals": 3,
+      "prevented": 1.02,
+      "save_pct": 81.25
+    },
+    {
+      "short": "Dúbravka",
+      "team": "Slovakia",
+      "faced": 16,
+      "xg_faced": 2.5,
+      "exp_goals": 4.93,
+      "goals": 4,
+      "prevented": 0.93,
+      "save_pct": 75.0
+    },
+    {
+      "short": "Trubin",
+      "team": "Ukraine",
+      "faced": 9,
+      "xg_faced": 0.87,
+      "exp_goals": 1.71,
+      "goals": 1,
+      "prevented": 0.71,
+      "save_pct": 88.89
+    },
+    {
+      "short": "Staněk",
+      "team": "Czech Republic",
+      "faced": 13,
+      "xg_faced": 1.83,
+      "exp_goals": 3.61,
+      "goals": 3,
+      "prevented": 0.61,
+      "save_pct": 76.92
+    }
+  ],
+  "worst": [
+    {
+      "short": "Strakosha",
+      "team": "Albania",
+      "faced": 16,
+      "xg_faced": 1.37,
+      "exp_goals": 2.71,
+      "goals": 4,
+      "prevented": -1.29,
+      "save_pct": 75.0
+    },
+    {
+      "short": "Niţă",
+      "team": "Romania",
+      "faced": 21,
+      "xg_faced": 2.32,
+      "exp_goals": 4.57,
+      "goals": 6,
+      "prevented": -1.43,
+      "save_pct": 71.43
+    },
+    {
+      "short": "Livaković",
+      "team": "Croatia",
+      "faced": 15,
+      "xg_faced": 2.31,
+      "exp_goals": 4.55,
+      "goals": 6,
+      "prevented": -1.45,
+      "save_pct": 60.0
+    },
+    {
+      "short": "Szczęsny",
+      "team": "Poland",
+      "faced": 12,
+      "xg_faced": 0.73,
+      "exp_goals": 1.43,
+      "goals": 4,
+      "prevented": -2.57,
+      "save_pct": 66.67
+    },
+    {
+      "short": "Gunn",
+      "team": "Scotland",
+      "faced": 19,
+      "xg_faced": 1.67,
+      "exp_goals": 3.3,
+      "goals": 6,
+      "prevented": -2.7,
+      "save_pct": 68.42
+    }
+  ]
+}
