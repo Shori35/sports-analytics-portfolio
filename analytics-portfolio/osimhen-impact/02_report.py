@@ -58,16 +58,16 @@ def build(res, sans, serif):
         ir.drawWidth, ir.drawHeight = w, h; return ir
 
     def metrics_table():
-        header = ["指標", "あり", "なし", "相対差", "95%信頼区間", "p値", "有意?"]
+        header = ["指標", "あり", "なし", "相対差", "95%信頼区間", "p値", "FDR", "有意?"]
         rows = [header]
         for m in ["gf_pg", "sh_pg", "conv", "ppg", "poss", "oppsh_pg"]:
             d = res["metrics"][m]
             rows.append([d["label"], f"{d['on']}", f"{d['off']}", f"{d['rel_pct']:+.0f}%",
                          f"[{d['rel_ci'][0]:+.0f}%, {d['rel_ci'][1]:+.0f}%]", f"{d['p_perm']:.3f}",
-                         "◯" if d["sig"] else "×"])
-        t = Table(rows, colWidths=[110, 44, 44, 54, 118, 46, 42], repeatRows=1)
+                         f"{d.get('p_fdr', float('nan')):.3f}", "◯" if d["sig"] else "×"])
+        t = Table(rows, colWidths=[104, 40, 40, 50, 108, 42, 42, 36], repeatRows=1)
         t.setStyle(TableStyle([
-            ("FONTNAME", (0, 0), (-1, -1), sans), ("FONTSIZE", (0, 0), (-1, -1), 9),
+            ("FONTNAME", (0, 0), (-1, -1), sans), ("FONTSIZE", (0, 0), (-1, -1), 8.6),
             ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor(DRED)), ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
             ("ALIGN", (1, 0), (-1, -1), "CENTER"), ("ALIGN", (0, 0), (0, -1), "LEFT"),
             ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#f4eef0")]),
@@ -76,38 +76,40 @@ def build(res, sans, serif):
         return t
 
     M = res["metrics"]; P_ = res["poisson"]; o = res["osimhen"]; bal = res["balance"]
+    ML = res["minute_level"]; OD = res["overdispersion"]
     st = []; P = st.append
     P(Paragraph("ビクター・オシムヘンの因果的インパクト ―― 統計的に検証する", H1))
-    P(Paragraph("【シグネチャー分析】『ガラタサライはオシムヘン頼み』は本当か、それとも小標本の錯覚か", H2))
-    P(Paragraph(f"データ：FBref（ガラタサライ 2025-26 スュペル・リグ 34試合, ユーザーCSV export） &nbsp;|&nbsp; "
-                f"手法：ブートストラップ・並べ替え検定・ポアソン回帰（{res['B']:,}反復） &nbsp;|&nbsp; 作成：Utku Özdemir", SUB))
+    P(Paragraph("【シグネチャー分析 v2】『ガラタサライはオシムヘン頼み』は本当か、それとも小標本の錯覚か", H2))
+    P(Paragraph(f"データ：FBref（ガラタサライ 2025-26 スュペル・リグ 34試合＋ゴールログ, ユーザーCSV export）＋最終順位表 &nbsp;|&nbsp; "
+                f"手法：分レベルon/off（露出オフセット）・ブートストラップ・並べ替え検定・相手補正ポアソン回帰（{res['B']:,}反復） &nbsp;|&nbsp; 作成：Utku Özdemir", SUB))
     P(HRFlowable(width="100%", thickness=1, color=colors.HexColor(DRED), spaceBefore=6, spaceAfter=9))
     P(Paragraph("問い（ビジネス上の意思決定）", H2))
     P(Paragraph(
         "『スター選手を欠くとチームはどれだけ落ちるか』は、移籍・年俸・ローテーション判断に直結する。"
         f"オシムヘンは{res['n_on']}試合に出場、{res['n_off']}試合を欠場した。素朴に平均を比べれば"
         "『いると強い』と見える ―― だが<b>わずか12試合</b>の差を、実力と断定してよいのか？"
-        "本分析は点推定に留まらず、<b>不確実性まで定量化</b>して答える。", BODY))
+        "本分析は点推定に留まらず、<b>不確実性まで定量化</b>し、さらに<b>分レベル・相手の強さ・多重検定・過分散</b>まで踏み込んで答える。", BODY))
     P(Paragraph("主な発見：", BODY))
     P(Paragraph(
-        f"● <b>点推定は明確にプラス：</b>あり試合は 1試合 {M['gf_pg']['on']}点、なし {M['gf_pg']['off']}点"
-        f"（<b>{M['gf_pg']['rel_pct']:+.0f}%</b>）。決定率も {M['conv']['rel_pct']:+.0f}%、勝点も {M['ppg']['rel_pct']:+.0f}%高い。", BULLET))
+        f"● <b>方向は一貫してプラス：</b>あり試合は 1試合 {M['gf_pg']['on']}点 vs なし {M['gf_pg']['off']}点"
+        f"（<b>{M['gf_pg']['rel_pct']:+.0f}%</b>）。<b>分レベル</b>でも、ピッチ上の得点率は不在時の <b>×{ML['rr']}</b> 倍"
+        f"（{ML['rate_on']} vs {ML['rate_off']} 得点/90分）。", BULLET))
     P(Paragraph(
-        f"● <b>しかし統計的には未証明：</b>全指標でブートストラップ95%信頼区間が0をまたぎ、"
-        f"並べ替え検定のp値も 0.17〜0.60。<b>12試合では『偶然ではない』と言い切れない</b>。", BULLET))
+        f"● <b>効果は『攻撃』に限定（プラセボ検証）：</b>失点率は分レベルで ×{ML['crr']}（p={ML['cp_binom']:.2f}）とほぼ不変。"
+        "ストライカーなら守備は動かないはず ―― その予測通り。効果の在り処は攻撃だと裏づく。", BULLET))
     P(Paragraph(
-        f"● <b>効果の在り処は『フィニッシュ』：</b>シュート数はほぼ不変（{M['sh_pg']['rel_pct']:+.0f}%, p={M['sh_pg']['p_perm']:.2f}）、"
-        f"むしろ支配率は欠場時に高い（{M['poss']['rel_pct']:+.0f}%）。差は<b>決定率</b>に集中 → "
-        "欠くのは『チャンス創出』ではなく『仕留める力』。", BULLET))
+        f"● <b>相手補正で効果はむしろ拡大：</b>オシムヘンは<b>より強い相手</b>と対戦していた（平均勝点 {bal['opp_pts_on']:.0f} vs "
+        f"{bal['opp_pts_off']:.0f}）。相手の強さを補正すると得点効果は ×{P_['irr_on']}（p={P_['p_on']:.2f}）へ上昇 ―― "
+        "素朴な比較は彼を<b>過小評価</b>していた。相手の強さ自体も有意（+1SDで ×{:.2f}, p={:.3f}）。".format(P_['irr_opp'], P_['p_opp']), BULLET))
     P(Paragraph(
-        f"● <b>ホーム補正後も同じ：</b>ポアソン回帰でオシムヘン出場は得点を <b>×{P_['irr_on']}</b> 倍"
-        f"（95%区間 [{P_['irr_on_ci'][0]}, {P_['irr_on_ci'][1]}], p={P_['p_on']:.2f}）。効果はプラス方向だが、"
-        "区間が×1を含むため確証には至らない。", BULLET))
+        f"● <b>それでも『有意』の一歩手前：</b>全ての95%区間は依然として境界（×1／0）を含み、多重検定(FDR)補正後も有意なし。"
+        f"過分散はなく（分散比 {OD['pearson_disp']}）、過分散補正モデルでも p={OD['quasi_p_on']:.3f} と<b>境界域</b>。"
+        "<b>12試合の欠場では確証に届かない</b>という結論は堅牢。", BULLET))
     P(Spacer(1, 5))
-    P(Paragraph("表1：オシムヘンあり vs なし ―― 効果と統計的有意性", H2))
+    P(Paragraph("表1：オシムヘンあり vs なし ―― 効果と統計的有意性（試合レベル）", H2))
     P(metrics_table())
     P(Paragraph(f"相対差＝(あり−なし)/なし。95%区間＝ブートストラップ({res['B']:,}回)。p値＝並べ替え検定（両側）。"
-                f"有意?＝区間が0を外れるか。欠場{res['n_off']}試合の小標本のため、区間は広い。", SMALL))
+                f"FDR＝Benjamini-Hochberg多重検定補正。有意?＝区間が0を外れるか。欠場{res['n_off']}試合の小標本のため区間は広い。", SMALL))
 
     P(PageBreak())
     P(Paragraph("1. 効果と不確実性", H2))
@@ -126,31 +128,49 @@ def build(res, sans, serif):
         "『効果はありそう、だが証明には試合数が足りない』という淡いシグナルだ。", BODY))
 
     P(PageBreak())
-    P(Paragraph("3. 効果はどこに？ 創出 vs フィニッシュ", H2))
-    P(img(os.path.join(FIG, "fig3_decomposition.png"), 165))
+    P(Paragraph("3. 分レベル on/off ―― 試合平均より強力な検証（v2の目玉）", H2))
+    P(img(os.path.join(FIG, "fig5_minute_level.png"), 172))
+    P(Paragraph("図5：出場を『分』に分解。左＝得点（攻撃）率、右＝失点（守備）率。露出＝ピッチ上の90分換算。", CAP))
+    P(Paragraph(
+        f"22対12の試合平均は情報を捨てている。そこで全ての試合分を『オシムヘンがピッチ上（{ML['exp_on_90']:.0f}試合分）』と"
+        f"『不在（{ML['exp_off_90']:.0f}試合分：交代前後＋全欠場）』に分割し、"
+        f"露出オフセット付きで得点率を比較した ―― 標本は得点イベント<b>{ML['total_goals']}件</b>に増える。"
+        f"結果：ピッチ上の得点率は <b>×{ML['rr']}</b> [{ML['rr_ci'][0]}–{ML['rr_ci'][1]}]（{ML['rate_on']} vs {ML['rate_off']}/90, p={ML['p_binom']:.2f}）。"
+        f"一方<b>失点率は ×{ML['crr']}</b>（p={ML['cp_binom']:.2f}）とほぼ不変 ―― これは強力な<b>プラセボ検証</b>だ："
+        "ストライカーの効果が守備に出ないことは、攻撃側の差が偶然のアーティファクトでない傍証になる。", BODY))
+    P(Paragraph("4. 効果はどこに？ 創出 vs フィニッシュ", H2))
+    P(img(os.path.join(FIG, "fig3_decomposition.png"), 158))
     P(Paragraph("図3：得点＝シュート数×決定率 の分解。シュート数は不変、差は決定率に集中。", CAP))
     P(Paragraph(
         "チームはオシムヘン不在でもシュート数を維持し（支配率はむしろ上昇）、落ちるのは決定率だけ。"
-        "これは『点取り屋の不在＝フィニッシュの喪失』という直感と整合し、"
-        "効果の方向とメカニズムに一貫性を与える（ただし統計的有意性とは別問題）。", BODY))
-    P(Paragraph("4. ホーム補正モデル（ポアソン回帰）", H2))
-    P(img(os.path.join(FIG, "fig4_poisson_irr.png"), 165))
-    P(Paragraph("図4：得点 ~ オシムヘン出場 + ホーム のポアソン回帰。発生率比(IRR)×1が『効果なし』。", CAP))
-    P(Paragraph(
-        f"あり試合はホーム比率がやや高い（{bal['home_share_on']*100:.0f}% vs {bal['home_share_off']*100:.0f}%）ため、"
-        "ホーム要因を補正。それでもオシムヘン効果はプラス方向のまま（ただし区間は×1を含む）。", BODY))
+        "これは『点取り屋の不在＝フィニッシュの喪失』という直感と整合し、効果の方向とメカニズムに一貫性を与える。", BODY))
 
     P(PageBreak())
-    P(Paragraph("5. 結論と実務的示唆", H2))
+    P(Paragraph("5. 相手の強さ＋ホーム補正モデル（ポアソン回帰）", H2))
+    P(img(os.path.join(FIG, "fig4_poisson_irr.png"), 165))
+    P(Paragraph("図4：得点 ~ オシムヘン出場 + ホーム + 相手の強さ のポアソン回帰。発生率比(IRR)×1が『効果なし』。", CAP))
     P(Paragraph(
-        f"● <b>直感は方向として支持されるが、証明されてはいない：</b>あり試合は得点{M['gf_pg']['rel_pct']:+.0f}%・"
-        "勝点も上だが、12試合の欠場では統計的有意には届かない。過大評価も過小評価もすべきでない。", BULLET))
+        f"重要な交絡の発見：オシムヘンの出場試合は<b>相手が強かった</b>（相手の最終勝点 平均 {bal['opp_pts_on']:.0f} vs 不在時 {bal['opp_pts_off']:.0f}）。"
+        f"つまり素朴な比較は彼に<b>不利</b>だった。相手の強さとホーム（{bal['home_share_on']*100:.0f}% vs {bal['home_share_off']*100:.0f}%）を"
+        f"補正すると、オシムヘン効果は ×{P_['irr_on']} [{P_['irr_on_ci'][0]}–{P_['irr_on_ci'][1]}]（p={P_['p_on']:.2f}）へ<b>上昇</b>。"
+        f"相手の強さ自体も有意（+1SDで得点 ×{P_['irr_opp']}, p={P_['p_opp']:.3f}）でモデルの妥当性を裏づける。"
+        f"過分散はなく（Pearson分散比 {OD['pearson_disp']}）、過分散補正（準ポアソン）でも p={OD['quasi_p_on']:.3f} と結論は変わらない。", BODY))
+
+    P(PageBreak())
+    P(Paragraph("6. 結論と実務的示唆", H2))
     P(Paragraph(
-        "● <b>効果の性質はフィニッシュ：</b>チャンスは作れている。欠けるのは決定力。"
+        f"● <b>方向は堅牢、だが確証には一歩届かない：</b>試合平均・分レベル・相手補正のいずれでも効果はプラス"
+        f"（相手補正後 ×{P_['irr_on']}、分レベル ×{ML['rr']}）。しかし12試合の欠場では95%区間が境界を含み、"
+        "多重検定補正後も有意には至らない。過大評価も過小評価もすべきでない。", BULLET))
+    P(Paragraph(
+        "● <b>効果の性質は攻撃・フィニッシュ：</b>失点率は動かず（プラセボ）、チャンスは作れており、落ちるのは決定力。"
         "→ 代替案は『創出型』ではなく『仕留められるストライカー』が理にかなう。", BULLET))
     P(Paragraph(
-        "● <b>意思決定への含意：</b>移籍・年俸交渉で『12試合の落ち込み』を根拠に大きく動くのは危険。"
-        "シグナルは弱く、追加データ（次シーズン、CL含む）で更新すべき。"
+        "● <b>分析設計の教訓：</b>素朴なon/off平均は、彼が強い相手と対戦していたことで<b>効果を過小評価</b>していた。"
+        "相手補正・分レベル露出・プラセボ検証を重ねて初めて、効果の『大きさ・在り処・頑健性』が見える。", BULLET))
+    P(Paragraph(
+        "● <b>意思決定への含意：</b>移籍・年俸交渉で『12試合の落ち込み』を根拠に大きく動くのは依然リスキー。"
+        "シグナルは方向として強まったが確証は追加データ（次シーズン、CL含む）で更新すべき。"
         "『分からないことを分からないと示す』ことこそ、分析の価値である。", BULLET))
     P(Spacer(1, 4))
     P(Paragraph("補足：オシムヘン個人の貢献（あり試合内）", H2))
@@ -159,12 +179,15 @@ def build(res, sans, serif):
         f"（得点関与率 {o['involve']*100:.0f}%）。個人の生産性は高く、上記の『効果はありそう』という方向性とは矛盾しない。", SMALL))
     P(Paragraph("限界とデータ出典", H2))
     P(Paragraph(
-        f"● <b>因果の限界：</b>試合レベルのon/offは疑似実験であり、真のランダム化ではない。"
-        "対戦相手の質・けがの文脈・戦術変更を完全には統制していない（ホームのみ補正）。"
-        f"欠場{res['n_off']}試合の小標本が最大の制約。分単位の出場/退場データは無く試合単位。<br/>"
+        f"● <b>因果の限界：</b>on/offは疑似実験であり真のランダム化ではない。相手の強さ（最終勝点）とホームは補正したが、"
+        "けがの文脈・戦術変更・チームメイトの入替は完全には統制していない。<br/>"
+        "● <b>分レベルの近似：</b>ピッチ上の区間は各試合の『先発/途中出場＋出場分数』から推定（正確な交代分ではない）。"
+        "ロスタイムは前後半末に丸めた。失点ログは分付きで得られたため守備プラセボに使用（得点77・失点30はGF/GAと一致）。<br/>"
+        f"● <b>最大の制約は依然、欠場{res['n_off']}試合の小標本</b>。分レベルで検出力は上がったが確証には不足。<br/>"
         "● データ：FBref（ガラタサライ 2025-26 スュペル・リグ、ユーザーCSV export：日程・シュート(自/相手)・"
-        "オシムヘン試合ログ）。手法：ブートストラップCI＋並べ替え検定＋ポアソンGLM（statsmodels）。"
-        "生成：01_analyze → 02_report。", SMALL))
+        "ゴールログ(得点/失点・分)・オシムヘン試合ログ）＋Wikipedia最終順位表（相手の強さ, 自動取得・データと整合を確認）。"
+        "手法：分レベル率比（露出オフセット・条件付き二項検定）＋ブートストラップCI＋並べ替え検定(FDR補正)＋"
+        "相手補正ポアソンGLM＋過分散診断（statsmodels）。生成：00_fetch_opponents → 01_analyze → 02_report。", SMALL))
     doc.build(st); return out
 
 

@@ -1,33 +1,114 @@
 {
   "min_pa": 250,
   "n_pairs": 1106,
-  "n_train": 694,
-  "n_test": 225,
-  "test_pair": "2024→2025",
+  "features": [
+    "est_woba",
+    "woba",
+    "est_woba_minus_woba_diff",
+    "est_slg",
+    "est_ba",
+    "brl_percent",
+    "avg_hit_speed",
+    "ev95percent",
+    "anglesweetspotpercent",
+    "age"
+  ],
+  "cv": "walk-forward (targets 2023,2024,2025)",
+  "fold_targets": [
+    2023,
+    2024,
+    2025
+  ],
   "model_scores": {
     "ナイーブ(今季wOBA)": {
-      "rmse": 0.0332,
-      "mae": 0.026,
-      "r2": -0.0267
+      "rmse": 0.0355,
+      "mae": 0.028,
+      "r2": 0.0095
     },
     "xwOBA基準": {
-      "rmse": 0.0325,
-      "mae": 0.0255,
-      "r2": 0.0148
+      "rmse": 0.0332,
+      "mae": 0.0264,
+      "r2": 0.13
     },
     "Ridge回帰": {
-      "rmse": 0.0279,
-      "mae": 0.0221,
-      "r2": 0.2734
+      "rmse": 0.0306,
+      "mae": 0.024,
+      "r2": 0.2643
     },
     "勾配ブースティング": {
-      "rmse": 0.0298,
-      "mae": 0.0238,
-      "r2": 0.1691
+      "rmse": 0.0319,
+      "mae": 0.0249,
+      "r2": 0.1987
     }
   },
+  "fold_detail": [
+    {
+      "fold": 2023,
+      "model": "ナイーブ(今季wOBA)",
+      "rmse": 0.0343
+    },
+    {
+      "fold": 2023,
+      "model": "xwOBA基準",
+      "rmse": 0.0317
+    },
+    {
+      "fold": 2023,
+      "model": "Ridge回帰",
+      "rmse": 0.0319
+    },
+    {
+      "fold": 2023,
+      "model": "勾配ブースティング",
+      "rmse": 0.0342
+    },
+    {
+      "fold": 2024,
+      "model": "ナイーブ(今季wOBA)",
+      "rmse": 0.039
+    },
+    {
+      "fold": 2024,
+      "model": "xwOBA基準",
+      "rmse": 0.0353
+    },
+    {
+      "fold": 2024,
+      "model": "Ridge回帰",
+      "rmse": 0.0323
+    },
+    {
+      "fold": 2024,
+      "model": "勾配ブースティング",
+      "rmse": 0.0323
+    },
+    {
+      "fold": 2025,
+      "model": "ナイーブ(今季wOBA)",
+      "rmse": 0.0332
+    },
+    {
+      "fold": 2025,
+      "model": "xwOBA基準",
+      "rmse": 0.0325
+    },
+    {
+      "fold": 2025,
+      "model": "Ridge回帰",
+      "rmse": 0.0276
+    },
+    {
+      "fold": 2025,
+      "model": "勾配ブースティング",
+      "rmse": 0.0291
+    }
+  ],
   "best_model": "Ridge回帰",
-  "pi80": 0.036,
+  "pi80": 0.038,
+  "naive_rmse": 0.0355,
+  "best_rmse": 0.0306,
+  "improve_pct": 13.8,
+  "age_gain_pct": -0.1,
   "stickiness": {
     "wOBA(結果)": 0.453,
     "xwOBA(実力)": 0.646,
@@ -37,97 +118,145 @@
   "importance": [
     {
       "feat": "est_woba",
-      "imp": 0.313
-    },
-    {
-      "feat": "est_slg",
-      "imp": 0.131
-    },
-    {
-      "feat": "anglesweetspotpercent",
-      "imp": 0.106
-    },
-    {
-      "feat": "avg_hit_speed",
-      "imp": 0.092
-    },
-    {
-      "feat": "est_ba",
-      "imp": 0.09
-    },
-    {
-      "feat": "brl_percent",
-      "imp": 0.084
-    },
-    {
-      "feat": "est_woba_minus_woba_diff",
-      "imp": 0.068
+      "imp": 0.36
     },
     {
       "feat": "woba",
-      "imp": 0.063
+      "imp": 0.092
+    },
+    {
+      "feat": "avg_hit_speed",
+      "imp": 0.091
+    },
+    {
+      "feat": "est_slg",
+      "imp": 0.077
+    },
+    {
+      "feat": "anglesweetspotpercent",
+      "imp": 0.074
+    },
+    {
+      "feat": "brl_percent",
+      "imp": 0.072
     },
     {
       "feat": "ev95percent",
-      "imp": 0.054
+      "imp": 0.069
+    },
+    {
+      "feat": "est_woba_minus_woba_diff",
+      "imp": 0.057
+    },
+    {
+      "feat": "age",
+      "imp": 0.056
+    },
+    {
+      "feat": "est_ba",
+      "imp": 0.052
     }
   ],
+  "aging": [
+    {
+      "lab": "20-23",
+      "dw": 0.00046078431372549334,
+      "n": 102
+    },
+    {
+      "lab": "24-26",
+      "dw": -0.002724358974358974,
+      "n": 312
+    },
+    {
+      "lab": "27-29",
+      "dw": -0.005657817109144543,
+      "n": 339
+    },
+    {
+      "lab": "30-32",
+      "dw": -0.01037117903930131,
+      "n": 229
+    },
+    {
+      "lab": "33-40",
+      "dw": -0.011336065573770494,
+      "n": 122
+    }
+  ],
+  "survivorship": {
+    "year": 2024,
+    "n_eligible": 324,
+    "n_retained": 225,
+    "n_dropped": 99,
+    "drop_rate": 0.306,
+    "woba_retained": 0.323,
+    "woba_dropped": 0.296
+  },
   "buy_low": [
     {
       "name": "Oswald Peraza",
       "woba": 0.214,
       "est_woba": 0.248,
-      "pred_next": 0.272,
-      "delta": 0.058
+      "pred_next": 0.276,
+      "delta": 0.062,
+      "confident": true
     },
     {
       "name": "Joc Pederson",
       "woba": 0.276,
       "est_woba": 0.315,
-      "pred_next": 0.323,
-      "delta": 0.047
+      "pred_next": 0.321,
+      "delta": 0.045,
+      "confident": true
     },
     {
       "name": "Jacob Young",
       "woba": 0.264,
       "est_woba": 0.297,
-      "pred_next": 0.306,
-      "delta": 0.042
+      "pred_next": 0.307,
+      "delta": 0.043,
+      "confident": true
     },
     {
       "name": "Jordan Walker",
       "woba": 0.26,
       "est_woba": 0.278,
-      "pred_next": 0.299,
-      "delta": 0.039
+      "pred_next": 0.302,
+      "delta": 0.042,
+      "confident": true
     },
     {
       "name": "Andrés Giménez",
       "woba": 0.269,
       "est_woba": 0.308,
-      "pred_next": 0.306,
-      "delta": 0.037
+      "pred_next": 0.311,
+      "delta": 0.042,
+      "confident": true
+    },
+    {
+      "name": "Cole Young",
+      "woba": 0.274,
+      "est_woba": 0.297,
+      "pred_next": 0.312,
+      "delta": 0.038,
+      "confident": false
+    },
+    {
+      "name": "Logan O'Hoppe",
+      "woba": 0.273,
+      "est_woba": 0.301,
+      "pred_next": 0.305,
+      "delta": 0.032,
+      "confident": false
     },
     {
       "name": "Oneil Cruz",
       "woba": 0.295,
       "est_woba": 0.324,
       "pred_next": 0.325,
-      "delta": 0.03
-    },
-    {
-      "name": "Logan O'Hoppe",
-      "woba": 0.273,
-      "est_woba": 0.301,
-      "pred_next": 0.302,
-      "delta": 0.029
-    },
-    {
-      "name": "Cole Young",
-      "woba": 0.274,
-      "est_woba": 0.297,
-      "pred_next": 0.302,
-      "delta": 0.028
+      "delta": 0.03,
+      "confident": false
     }
   ],
   "sell_high": [
@@ -135,60 +264,65 @@
       "name": "Nick Kurtz",
       "woba": 0.419,
       "est_woba": 0.372,
-      "pred_next": 0.341,
-      "delta": -0.078
+      "pred_next": 0.352,
+      "delta": -0.067,
+      "confident": true
     },
     {
       "name": "Aaron Judge",
       "woba": 0.463,
       "est_woba": 0.46,
-      "pred_next": 0.394,
-      "delta": -0.069
+      "pred_next": 0.397,
+      "delta": -0.066,
+      "confident": true
     },
     {
       "name": "George Springer",
       "woba": 0.408,
       "est_woba": 0.404,
-      "pred_next": 0.35,
-      "delta": -0.058
+      "pred_next": 0.348,
+      "delta": -0.06,
+      "confident": true
     },
     {
       "name": "Miguel Andujar",
       "woba": 0.354,
       "est_woba": 0.298,
-      "pred_next": 0.301,
-      "delta": -0.053
+      "pred_next": 0.304,
+      "delta": -0.05,
+      "confident": true
     },
     {
       "name": "Kyle Stowers",
       "woba": 0.386,
       "est_woba": 0.375,
-      "pred_next": 0.335,
-      "delta": -0.051
+      "pred_next": 0.338,
+      "delta": -0.048,
+      "confident": true
     },
     {
-      "name": "Jacob Wilson",
-      "woba": 0.348,
-      "est_woba": 0.304,
-      "pred_next": 0.297,
-      "delta": -0.051
-    },
-    {
-      "name": "Cal Raleigh",
-      "woba": 0.392,
-      "est_woba": 0.371,
-      "pred_next": 0.341,
-      "delta": -0.051
+      "name": "Freddie Freeman",
+      "woba": 0.37,
+      "est_woba": 0.35,
+      "pred_next": 0.327,
+      "delta": -0.043,
+      "confident": true
     },
     {
       "name": "Zach McKinstry",
       "woba": 0.333,
       "est_woba": 0.305,
-      "pred_next": 0.288,
-      "delta": -0.045
+      "pred_next": 0.29,
+      "delta": -0.043,
+      "confident": true
+    },
+    {
+      "name": "Jacob Wilson",
+      "woba": 0.348,
+      "est_woba": 0.304,
+      "pred_next": 0.305,
+      "delta": -0.043,
+      "confident": true
     }
-  ],
-  "naive_rmse": 0.0332,
-  "best_rmse": 0.0279,
-  "improve_pct": 16.0
+  ]
 }

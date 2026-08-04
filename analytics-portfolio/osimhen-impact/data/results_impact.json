@@ -17,7 +17,9 @@
         122.4
       ],
       "p_perm": 0.1873,
-      "sig": false
+      "p_fdr": 0.4056,
+      "sig": false,
+      "sig_fdr": false
     },
     "sh_pg": {
       "label": "シュート/試合",
@@ -34,7 +36,9 @@
         46.7
       ],
       "p_perm": 0.5953,
-      "sig": false
+      "p_fdr": 0.5953,
+      "sig": false,
+      "sig_fdr": false
     },
     "conv": {
       "label": "決定率 (G/Sh)",
@@ -51,7 +55,9 @@
         93.8
       ],
       "p_perm": 0.2704,
-      "sig": false
+      "p_fdr": 0.4056,
+      "sig": false,
+      "sig_fdr": false
     },
     "ppg": {
       "label": "勝点/試合",
@@ -68,7 +74,9 @@
         118.2
       ],
       "p_perm": 0.2265,
-      "sig": false
+      "p_fdr": 0.4056,
+      "sig": false,
+      "sig_fdr": false
     },
     "poss": {
       "label": "支配率 (%)",
@@ -85,7 +93,9 @@
         1.4
       ],
       "p_perm": 0.1693,
-      "sig": false
+      "p_fdr": 0.4056,
+      "sig": false,
+      "sig_fdr": false
     },
     "oppsh_pg": {
       "label": "被シュート/試合",
@@ -102,25 +112,74 @@
         58.3
       ],
       "p_perm": 0.5448,
-      "sig": false
+      "p_fdr": 0.5953,
+      "sig": false,
+      "sig_fdr": false
     }
   },
-  "poisson": {
-    "irr_on": 1.301,
-    "irr_on_ci": [
-      0.791,
-      2.141
+  "minute_level": {
+    "exp_on_min": 1707.0,
+    "exp_off_min": 1353.0,
+    "exp_on_90": 19.0,
+    "exp_off_90": 15.0,
+    "goals_on": 47,
+    "goals_off": 30,
+    "total_goals": 77,
+    "rate_on": 2.478,
+    "rate_off": 1.996,
+    "rr": 1.242,
+    "rr_ci": [
+      0.785,
+      1.963
     ],
-    "p_on": 0.2998,
-    "irr_home": 1.441,
+    "p_binom": 0.3619,
+    "sig": false,
+    "conc_on": 16,
+    "conc_off": 14,
+    "total_conc": 30,
+    "crate_on": 0.844,
+    "crate_off": 0.931,
+    "crr": 0.906,
+    "crr_ci": [
+      0.442,
+      1.856
+    ],
+    "cp_binom": 0.855,
+    "csig": false
+  },
+  "poisson": {
+    "irr_on": 1.447,
+    "irr_on_ci": [
+      0.876,
+      2.39
+    ],
+    "p_on": 0.1493,
+    "irr_home": 1.44,
     "irr_home_ci": [
-      0.911,
-      2.279
-    ]
+      0.912,
+      2.274
+    ],
+    "controls_opponent": true,
+    "irr_opp": 0.765,
+    "irr_opp_ci": [
+      0.595,
+      0.983
+    ],
+    "p_opp": 0.0361
+  },
+  "overdispersion": {
+    "pearson_disp": 0.667,
+    "quasi_on_ci": [
+      0.96,
+      2.179
+    ],
+    "quasi_p_on": 0.0774
   },
   "balance": {
     "home_share_on": 0.545,
-    "home_share_off": 0.417
+    "home_share_off": 0.417,
+    "opp_pts_on": 46.27,
+    "opp_pts_off": 40.5
   },
   "osimhen": {
     "g": 15,
