@@ -1,0 +1,200 @@
+{
+  "season": "2024-25",
+  "n": 297,
+  "top_index": [
+    {
+      "PLAYER_NAME": "Alperen Sengun",
+      "TEAM_ABBREVIATION": "HOU",
+      "hustle_index": 11.3,
+      "DEFLECTIONS": 2.44,
+      "SCREEN_ASSISTS": 3.33,
+      "BOX_OUTS": 2.63,
+      "CONTESTED_SHOTS": 9.05
+    },
+    {
+      "PLAYER_NAME": "Domantas Sabonis",
+      "TEAM_ABBREVIATION": "SAC",
+      "hustle_index": 10.8,
+      "DEFLECTIONS": 1.8,
+      "SCREEN_ASSISTS": 5.99,
+      "BOX_OUTS": 2.99,
+      "CONTESTED_SHOTS": 7.31
+    },
+    {
+      "PLAYER_NAME": "Toumani Camara",
+      "TEAM_ABBREVIATION": "POR",
+      "hustle_index": 9.97,
+      "DEFLECTIONS": 2.72,
+      "SCREEN_ASSISTS": 1.22,
+      "BOX_OUTS": 1.03,
+      "CONTESTED_SHOTS": 5.0
+    },
+    {
+      "PLAYER_NAME": "Draymond Green",
+      "TEAM_ABBREVIATION": "GSW",
+      "hustle_index": 9.67,
+      "DEFLECTIONS": 2.65,
+      "SCREEN_ASSISTS": 1.82,
+      "BOX_OUTS": 1.57,
+      "CONTESTED_SHOTS": 9.1
+    },
+    {
+      "PLAYER_NAME": "Nikola Jokić",
+      "TEAM_ABBREVIATION": "DEN",
+      "hustle_index": 9.59,
+      "DEFLECTIONS": 3.8,
+      "SCREEN_ASSISTS": 4.36,
+      "BOX_OUTS": 2.51,
+      "CONTESTED_SHOTS": 5.51
+    },
+    {
+      "PLAYER_NAME": "Walker Kessler",
+      "TEAM_ABBREVIATION": "UTA",
+      "hustle_index": 9.34,
+      "DEFLECTIONS": 1.59,
+      "SCREEN_ASSISTS": 2.88,
+      "BOX_OUTS": 2.57,
+      "CONTESTED_SHOTS": 12.93
+    },
+    {
+      "PLAYER_NAME": "Anthony Davis",
+      "TEAM_ABBREVIATION": "DAL",
+      "hustle_index": 9.26,
+      "DEFLECTIONS": 2.14,
+      "SCREEN_ASSISTS": 3.14,
+      "BOX_OUTS": 1.9,
+      "CONTESTED_SHOTS": 9.61
+    },
+    {
+      "PLAYER_NAME": "Jakob Poeltl",
+      "TEAM_ABBREVIATION": "TOR",
+      "hustle_index": 9.0,
+      "DEFLECTIONS": 2.7,
+      "SCREEN_ASSISTS": 3.89,
+      "BOX_OUTS": 2.04,
+      "CONTESTED_SHOTS": 8.91
+    },
+    {
+      "PLAYER_NAME": "Isaiah Hartenstein",
+      "TEAM_ABBREVIATION": "OKC",
+      "hustle_index": 8.93,
+      "DEFLECTIONS": 2.32,
+      "SCREEN_ASSISTS": 4.33,
+      "BOX_OUTS": 2.63,
+      "CONTESTED_SHOTS": 8.49
+    },
+    {
+      "PLAYER_NAME": "Victor Wembanyama",
+      "TEAM_ABBREVIATION": "SAS",
+      "hustle_index": 8.83,
+      "DEFLECTIONS": 3.37,
+      "SCREEN_ASSISTS": 1.39,
+      "BOX_OUTS": 0.65,
+      "CONTESTED_SHOTS": 10.7
+    },
+    {
+      "PLAYER_NAME": "Bam Adebayo",
+      "TEAM_ABBREVIATION": "MIA",
+      "hustle_index": 8.83,
+      "DEFLECTIONS": 3.06,
+      "SCREEN_ASSISTS": 3.37,
+      "BOX_OUTS": 2.76,
+      "CONTESTED_SHOTS": 5.77
+    },
+    {
+      "PLAYER_NAME": "Dyson Daniels",
+      "TEAM_ABBREVIATION": "ATL",
+      "hustle_index": 7.83,
+      "DEFLECTIONS": 5.89,
+      "SCREEN_ASSISTS": 0.43,
+      "BOX_OUTS": 0.33,
+      "CONTESTED_SHOTS": 6.07
+    }
+  ],
+  "leaders": {
+    "ディフレクション": [
+      {
+        "PLAYER_NAME": "Dyson Daniels",
+        "DEFLECTIONS": 5.9
+      },
+      {
+        "PLAYER_NAME": "Kelly Oubre Jr.",
+        "DEFLECTIONS": 4.2
+      },
+      {
+        "PLAYER_NAME": "Paul George",
+        "DEFLECTIONS": 3.9
+      }
+    ],
+    "コンテスト": [
+      {
+        "PLAYER_NAME": "Brook Lopez",
+        "CONTESTED_SHOTS": 13.6
+      },
+      {
+        "PLAYER_NAME": "Walker Kessler",
+        "CONTESTED_SHOTS": 12.9
+      },
+      {
+        "PLAYER_NAME": "Victor Wembanyama",
+        "CONTESTED_SHOTS": 10.7
+      }
+    ],
+    "ルーズボール": [
+      {
+        "PLAYER_NAME": "Paul George",
+        "LOOSE_BALLS_RECOVERED": 1.2
+      },
+      {
+        "PLAYER_NAME": "Josh Hart",
+        "LOOSE_BALLS_RECOVERED": 1.1
+      },
+      {
+        "PLAYER_NAME": "Dyson Daniels",
+        "LOOSE_BALLS_RECOVERED": 1.0
+      }
+    ],
+    "チャージ誘発": [
+      {
+        "PLAYER_NAME": "Toumani Camara",
+        "CHARGES_DRAWN": 0.4
+      },
+      {
+        "PLAYER_NAME": "Brandin Podziemski",
+        "CHARGES_DRAWN": 0.3
+      },
+      {
+        "PLAYER_NAME": "Jalen Brunson",
+        "CHARGES_DRAWN": 0.3
+      }
+    ],
+    "スクリーンアシスト": [
+      {
+        "PLAYER_NAME": "Domantas Sabonis",
+        "SCREEN_ASSISTS": 6.0
+      },
+      {
+        "PLAYER_NAME": "Rudy Gobert",
+        "SCREEN_ASSISTS": 4.8
+      },
+      {
+        "PLAYER_NAME": "Nikola Jokić",
+        "SCREEN_ASSISTS": 4.4
+      }
+    ],
+    "ボックスアウト": [
+      {
+        "PLAYER_NAME": "Domantas Sabonis",
+        "BOX_OUTS": 3.0
+      },
+      {
+        "PLAYER_NAME": "Bam Adebayo",
+        "BOX_OUTS": 2.8
+      },
+      {
+        "PLAYER_NAME": "Karl-Anthony Towns",
+        "BOX_OUTS": 2.8
+      }
+    ]
+  }
+}

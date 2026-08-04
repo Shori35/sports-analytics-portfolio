@@ -43,3 +43,9 @@ analysis_id,sport,analysis,technique,data_source,is_signature
 42,baseball,True-talent (empirical Bayes),Beta-binomial shrinkage,MLB Stats API,0
 43,baseball,League trends forecast,ARIMA time-series forecast,MLB Stats API,0
 44,nfl,Receiver value (air vs YAC),aDOT / YAC / EPA-per-target,nflverse,0
+45,basketball,EuroLeague player value,PIR / per-40 / efficiency,EuroLeague API,0
+46,basketball,NBA hustle index,z-scored intangibles composite,nba_api,0
+47,basketball,B.League efficiency,league-wide off/def rating,RealGM,0
+48,football,CL ball-in-play,effective playing time / continuity,StatsBomb,0
+49,baseball,NPB team efficiency,Pythagorean (Japan),npb.jp,0
+50,baseball,NPB league style,"small-ball, NPB vs MLB",npb.jp + MLB API,0

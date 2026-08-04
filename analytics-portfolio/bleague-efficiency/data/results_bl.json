@@ -1,0 +1,75 @@
+{
+  "season": "2025-26",
+  "n": 26,
+  "lg_ORtg": 111.2,
+  "lg_DRtg": 111.5,
+  "corr_ts_ortg": 0.882,
+  "top": [
+    {
+      "Team": "Nagasaki Velca",
+      "ORtg": 118.0,
+      "DRtg": 102.6,
+      "eDiff": 15.4,
+      "Pace": 76.2
+    },
+    {
+      "Team": "Gunma Crane Thunders",
+      "ORtg": 119.9,
+      "DRtg": 106.0,
+      "eDiff": 13.9,
+      "Pace": 68.8
+    },
+    {
+      "Team": "Nagoya Diamond Dolphins",
+      "ORtg": 110.2,
+      "DRtg": 100.6,
+      "eDiff": 9.7,
+      "Pace": 74.8
+    },
+    {
+      "Team": "Chiba Jets",
+      "ORtg": 116.5,
+      "DRtg": 107.1,
+      "eDiff": 9.4,
+      "Pace": 72.1
+    },
+    {
+      "Team": "Aishin Sea Horses",
+      "ORtg": 118.1,
+      "DRtg": 110.4,
+      "eDiff": 7.7,
+      "Pace": 70.3
+    }
+  ],
+  "bottom": [
+    {
+      "Team": "Toyama Grouses",
+      "ORtg": 106.5,
+      "DRtg": 115.8,
+      "eDiff": -9.3
+    },
+    {
+      "Team": "Kawasaki Brave Thunders",
+      "ORtg": 104.0,
+      "DRtg": 115.5,
+      "eDiff": -11.5
+    },
+    {
+      "Team": "Akita Northern Happinets",
+      "ORtg": 99.9,
+      "DRtg": 117.1,
+      "eDiff": -17.2
+    }
+  ],
+  "kyoto": [
+    {
+      "Team": "Kyoto Hannaryz",
+      "ORtg": 104.1,
+      "DRtg": 113.2,
+      "eDiff": -9.1,
+      "Pace": 71.2,
+      "TS%": 0.53,
+      "TOV%": 17.3
+    }
+  ]
+}

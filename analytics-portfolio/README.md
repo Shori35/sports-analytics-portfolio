@@ -65,6 +65,12 @@ Analizlerin ötesinde uçtan-uca veri iş akışı:
 | ⚾📊 **Baseball — True Talent (Bayes)** | Empirical Bayes shrinkage: küçük örneklem .400'ü düzelt; Judge gerçek zirve | MLB Stats API | ✅ **Tamamlandı** |
 | ⚾📈 **Baseball — Trend Tahmini (ARIMA)** | Strikeout çağı 2000-2025 + ARIMA öngörü; %16.5→%23.4 zirve→plato | MLB Stats API | ✅ **Tamamlandı** |
 | 🏈 **NFL — Alıcı Değeri (Air/YAC)** | aDOT vs YAC arketipleri, EPA/target; Nacua en verimli, RB'ler YAC kralı | nflverse (nfl_data_py) | ✅ **Tamamlandı** |
+| 🏀🇹🇷 **EuroLeague — Oyuncu Değeri (PIR)** | PIR / 40-dk verim / hacim×TS%; Vezenkov lider, Hayes-Davis Türk kulüpleri başı | EuroLeague API | ✅ **Tamamlandı** |
+| 🏀 **NBA — Hustle Index** | 6 çaba metriği (deflection/screen/box-out…) z-skor bileşik; Şengün lider | stats.nba.com (nba_api) | ✅ **Tamamlandı** |
+| ⚽⏱️ **Football — CL Topun Oyunda Kalma** | 15 CL finali: efektif oyun süresi (~%63) + durak yapısı (faul/taç en çok) | StatsBomb Open Data | ✅ **Tamamlandı** |
+| ⚾🇯🇵 **NPB — Takım Verimi (Pythagorean)** | Japon beyzbolu 12 takım: averaj→beklenen galibiyet, şans; Hawks +217 | npb.jp | ✅ **Tamamlandı** |
+| ⚾🇯🇵 **NPB — Lig Stili (Small-ball)** | Seri vs Pasifik + NPB vs MLB: bant %8× fazla, güç yarısı, temas fazla | npb.jp + MLB API | ✅ **Tamamlandı** |
+| 🏀🇯🇵 **B.League — Lig Verimi** | 26 Japon takımı off/def rating; Nagasaki lider, Kyoto zayıf (−9.1) | RealGM (in-app browser) | ✅ **Tamamlandı** |
 
 ## Ortam
 
@@ -95,7 +101,13 @@ analytics-portfolio/
 ├── mlb-playoff-sim/       # ✅ Playoff Monte Carlo (Elo tabanlı)
 ├── mlb-true-talent/       # ✅ Empirical Bayes true-talent
 ├── mlb-trends-forecast/   # ✅ ARIMA lig trend tahmini
+├── npb-team-efficiency/   # ✅ NPB (Japon beyzbol) Pythagorean
+├── npb-league-style/      # ✅ NPB small-ball (Seri/Pasifik, NPB vs MLB)
 ├── nfl-receiving/         # ✅ NFL alıcı değeri (air/YAC)
+├── nba-hustle/            # ✅ NBA hustle index
+├── euroleague-players/    # ✅ EuroLeague oyuncu değeri (PIR)
+├── bleague-efficiency/    # ✅ B.League lig-geneli verim
+├── football-ball-in-play/ # ✅ CL topun oyunda kalma süresi
 ├── kyoto-hannaryz/        # ✅ B.League takım analizi (Japonca)
 ├── nfl-qb-epa/            # ✅ NFL QB EPA/CPOE (4. branş)
 ├── nfl-4th-down/          # ✅ NFL 4. down karar analizi (EPA)

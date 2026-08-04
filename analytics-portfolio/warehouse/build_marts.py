@@ -75,6 +75,12 @@ catalog = [
     ("baseball", "True-talent (empirical Bayes)", "Beta-binomial shrinkage", "MLB Stats API"),
     ("baseball", "League trends forecast", "ARIMA time-series forecast", "MLB Stats API"),
     ("nfl", "Receiver value (air vs YAC)", "aDOT / YAC / EPA-per-target", "nflverse"),
+    ("basketball", "EuroLeague player value", "PIR / per-40 / efficiency", "EuroLeague API"),
+    ("basketball", "NBA hustle index", "z-scored intangibles composite", "nba_api"),
+    ("basketball", "B.League efficiency", "league-wide off/def rating", "RealGM"),
+    ("football", "CL ball-in-play", "effective playing time / continuity", "StatsBomb"),
+    ("baseball", "NPB team efficiency", "Pythagorean (Japan)", "npb.jp"),
+    ("baseball", "NPB league style", "small-ball, NPB vs MLB", "npb.jp + MLB API"),
 ]
 dim = pd.DataFrame(catalog, columns=["sport", "analysis", "technique", "data_source"])
 dim.insert(0, "analysis_id", range(1, len(dim) + 1))

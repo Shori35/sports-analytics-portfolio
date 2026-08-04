@@ -1,0 +1,28 @@
+{
+  "n_finals": 15,
+  "years": [
+    2000,
+    2019
+  ],
+  "avg_bip_min": 65.2,
+  "avg_eff_pct": 62.8,
+  "min_bip": {
+    "label": "AC Milan v Liverpool (2007)",
+    "bip_min": 53.38333333333333,
+    "eff_pct": 0.569219832948285
+  },
+  "max_bip": {
+    "label": "Real Madri v Atlético M (2016)",
+    "bip_min": 83.55,
+    "eff_pct": 0.6574426229508197
+  },
+  "trend_slope_per_yr": -0.1,
+  "trend_p": 0.591,
+  "avg_dead_by_type": {
+    "スローイン": 9.5,
+    "コーナー": 4.8,
+    "ゴールキック": 7.5,
+    "フリーキック": 13.4,
+    "キックオフ": 3.3
+  }
+}

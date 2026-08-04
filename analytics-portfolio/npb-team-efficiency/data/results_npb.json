@@ -1,0 +1,72 @@
+{
+  "season": 2024,
+  "k": 1.83,
+  "corr_rundiff_wins": 0.955,
+  "pyth_mae": 3.03,
+  "luckiest": [
+    {
+      "team": "Eagles",
+      "league": "Pacific",
+      "W": 67,
+      "exp_W": 59.2,
+      "luck_W": 7.8
+    },
+    {
+      "team": "Dragons",
+      "league": "Central",
+      "W": 60,
+      "exp_W": 52.4,
+      "luck_W": 7.6
+    },
+    {
+      "team": "Marines",
+      "league": "Pacific",
+      "W": 71,
+      "exp_W": 68.2,
+      "luck_W": 2.8
+    }
+  ],
+  "unluckiest": [
+    {
+      "team": "Giants",
+      "league": "Central",
+      "W": 77,
+      "exp_W": 79.9,
+      "luck_W": -2.9
+    },
+    {
+      "team": "Tigers",
+      "league": "Central",
+      "W": 74,
+      "exp_W": 77.5,
+      "luck_W": -3.5
+    },
+    {
+      "team": "Hawks",
+      "league": "Pacific",
+      "W": 91,
+      "exp_W": 96.9,
+      "luck_W": -5.9
+    }
+  ],
+  "best_rundiff": [
+    {
+      "team": "Hawks",
+      "league": "Pacific",
+      "run_diff": 217,
+      "W": 91
+    },
+    {
+      "team": "Giants",
+      "league": "Central",
+      "run_diff": 81,
+      "W": 77
+    },
+    {
+      "team": "Tigers",
+      "league": "Central",
+      "run_diff": 65,
+      "W": 74
+    }
+  ]
+}
