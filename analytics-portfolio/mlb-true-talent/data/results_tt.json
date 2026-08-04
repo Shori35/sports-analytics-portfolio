@@ -1,0 +1,194 @@
+{
+  "season": 2025,
+  "n": 673,
+  "prior_mean": 0.253,
+  "alpha": 73.7,
+  "beta": 217.2,
+  "K_ab": 291.0,
+  "true_talent_top": [
+    {
+      "player": "Aaron Judge",
+      "H": 179,
+      "AB": 541,
+      "avg": 0.331,
+      "shrunk": 0.304,
+      "ci_lo": 0.278,
+      "ci_hi": 0.33
+    },
+    {
+      "player": "Bo Bichette",
+      "H": 181,
+      "AB": 582,
+      "avg": 0.311,
+      "shrunk": 0.292,
+      "ci_lo": 0.267,
+      "ci_hi": 0.317
+    },
+    {
+      "player": "Jacob Wilson",
+      "H": 151,
+      "AB": 486,
+      "avg": 0.311,
+      "shrunk": 0.289,
+      "ci_lo": 0.263,
+      "ci_hi": 0.316
+    },
+    {
+      "player": "George Springer",
+      "H": 154,
+      "AB": 498,
+      "avg": 0.309,
+      "shrunk": 0.289,
+      "ci_lo": 0.262,
+      "ci_hi": 0.315
+    },
+    {
+      "player": "Jonathan Aranda",
+      "H": 117,
+      "AB": 370,
+      "avg": 0.316,
+      "shrunk": 0.289,
+      "ci_lo": 0.26,
+      "ci_hi": 0.318
+    },
+    {
+      "player": "Trea Turner",
+      "H": 179,
+      "AB": 589,
+      "avg": 0.304,
+      "shrunk": 0.287,
+      "ci_lo": 0.262,
+      "ci_hi": 0.313
+    },
+    {
+      "player": "Miguel Andujar",
+      "H": 102,
+      "AB": 321,
+      "avg": 0.318,
+      "shrunk": 0.287,
+      "ci_lo": 0.257,
+      "ci_hi": 0.318
+    },
+    {
+      "player": "Jeremy Peña",
+      "H": 150,
+      "AB": 493,
+      "avg": 0.304,
+      "shrunk": 0.285,
+      "ci_lo": 0.259,
+      "ci_hi": 0.312
+    },
+    {
+      "player": "Yandy Díaz",
+      "H": 175,
+      "AB": 583,
+      "avg": 0.3,
+      "shrunk": 0.285,
+      "ci_lo": 0.26,
+      "ci_hi": 0.31
+    },
+    {
+      "player": "Nico Hoerner",
+      "H": 178,
+      "AB": 599,
+      "avg": 0.297,
+      "shrunk": 0.283,
+      "ci_lo": 0.258,
+      "ci_hi": 0.308
+    }
+  ],
+  "raw_leaders": [
+    {
+      "player": "Tomás Nido",
+      "H": 12,
+      "AB": 35,
+      "avg": 0.343,
+      "shrunk": 0.263
+    },
+    {
+      "player": "Bryce Johnson",
+      "H": 26,
+      "AB": 76,
+      "avg": 0.342,
+      "shrunk": 0.272
+    },
+    {
+      "player": "Jonny DeLuca",
+      "H": 19,
+      "AB": 57,
+      "avg": 0.333,
+      "shrunk": 0.266
+    },
+    {
+      "player": "Joey Loperfido",
+      "H": 32,
+      "AB": 96,
+      "avg": 0.333,
+      "shrunk": 0.273
+    },
+    {
+      "player": "Richie Palacios",
+      "H": 14,
+      "AB": 42,
+      "avg": 0.333,
+      "shrunk": 0.263
+    },
+    {
+      "player": "Aaron Judge",
+      "H": 179,
+      "AB": 541,
+      "avg": 0.331,
+      "shrunk": 0.304
+    }
+  ],
+  "biggest_illusions": [
+    {
+      "player": "Luis Campusano",
+      "H": 0,
+      "AB": 21,
+      "avg": 0.0,
+      "shrunk": 0.236,
+      "shift": 0.236
+    },
+    {
+      "player": "Nicky Lopez",
+      "H": 1,
+      "AB": 24,
+      "avg": 0.042,
+      "shrunk": 0.237,
+      "shift": 0.196
+    },
+    {
+      "player": "Ji Hwan Bae",
+      "H": 1,
+      "AB": 20,
+      "avg": 0.05,
+      "shrunk": 0.24,
+      "shift": 0.19
+    },
+    {
+      "player": "Jose Siri",
+      "H": 2,
+      "AB": 32,
+      "avg": 0.062,
+      "shrunk": 0.234,
+      "shift": 0.172
+    },
+    {
+      "player": "Jonny DeLuca",
+      "H": 19,
+      "AB": 57,
+      "avg": 0.333,
+      "shrunk": 0.266,
+      "shift": -0.067
+    },
+    {
+      "player": "Joey Loperfido",
+      "H": 32,
+      "AB": 96,
+      "avg": 0.333,
+      "shrunk": 0.273,
+      "shift": -0.06
+    }
+  ]
+}

@@ -71,6 +71,10 @@ catalog = [
     ("basketball", "EuroLeague efficiency", "Four Factors, off/def rating", "EuroLeague API"),
     ("baseball", "Elo power ratings", "Elo rating + prediction validation", "MLB Stats API"),
     ("baseball", "Pitch-clock effect", "2023 rule natural experiment", "MLB Stats API"),
+    ("baseball", "Playoff Monte Carlo", "postseason simulation from Elo", "MLB Stats API"),
+    ("baseball", "True-talent (empirical Bayes)", "Beta-binomial shrinkage", "MLB Stats API"),
+    ("baseball", "League trends forecast", "ARIMA time-series forecast", "MLB Stats API"),
+    ("nfl", "Receiver value (air vs YAC)", "aDOT / YAC / EPA-per-target", "nflverse"),
 ]
 dim = pd.DataFrame(catalog, columns=["sport", "analysis", "technique", "data_source"])
 dim.insert(0, "analysis_id", range(1, len(dim) + 1))

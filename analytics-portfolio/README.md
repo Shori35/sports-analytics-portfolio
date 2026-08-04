@@ -61,6 +61,10 @@ Analizlerin ötesinde uçtan-uca veri iş akışı:
 | 🏀🇹🇷 **Basketball — EuroLeague Efficiency** | Off/def verim + Four Factors; Efes verim elifi (2.) ama 6., Fenerbahçe kazanıyor (2024-25) | EuroLeague API | ✅ **Tamamlandı** |
 | ⚾ **Baseball — Elo Güç Reytingi** | Maç-maç Elo; sezon gidişat + tahmin doğrulama (ev-baseline'ı geçer, r=0.95) | MLB Stats API | ✅ **Tamamlandı** |
 | ⚾ **Baseball — Pitch-Clock Etkisi** | 2023 kural doğal deneyi: maç −28 dk, çalma +%50, ofans sabit | MLB Stats API | ✅ **Tamamlandı** |
+| ⚾🎲 **Baseball — Playoff Monte Carlo** | Elo'dan postseason simülasyonu (20k); Brewers %19.8 favori, kısa seri belirsizliği | MLB Stats API + Elo | ✅ **Tamamlandı** |
+| ⚾📊 **Baseball — True Talent (Bayes)** | Empirical Bayes shrinkage: küçük örneklem .400'ü düzelt; Judge gerçek zirve | MLB Stats API | ✅ **Tamamlandı** |
+| ⚾📈 **Baseball — Trend Tahmini (ARIMA)** | Strikeout çağı 2000-2025 + ARIMA öngörü; %16.5→%23.4 zirve→plato | MLB Stats API | ✅ **Tamamlandı** |
+| 🏈 **NFL — Alıcı Değeri (Air/YAC)** | aDOT vs YAC arketipleri, EPA/target; Nacua en verimli, RB'ler YAC kralı | nflverse (nfl_data_py) | ✅ **Tamamlandı** |
 
 ## Ortam
 
@@ -88,6 +92,10 @@ analytics-portfolio/
 ├── euroleague-efficiency/ # ✅ EuroLeague verim + Four Factors (Türk ekipleri)
 ├── mlb-elo/               # ✅ MLB Elo güç reytingi
 ├── mlb-pitch-clock/       # ✅ MLB pitch-clock (2023) etkisi
+├── mlb-playoff-sim/       # ✅ Playoff Monte Carlo (Elo tabanlı)
+├── mlb-true-talent/       # ✅ Empirical Bayes true-talent
+├── mlb-trends-forecast/   # ✅ ARIMA lig trend tahmini
+├── nfl-receiving/         # ✅ NFL alıcı değeri (air/YAC)
 ├── kyoto-hannaryz/        # ✅ B.League takım analizi (Japonca)
 ├── nfl-qb-epa/            # ✅ NFL QB EPA/CPOE (4. branş)
 ├── nfl-4th-down/          # ✅ NFL 4. down karar analizi (EPA)

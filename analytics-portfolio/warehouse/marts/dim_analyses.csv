@@ -39,3 +39,7 @@ analysis_id,sport,analysis,technique,data_source,is_signature
 38,basketball,EuroLeague efficiency,"Four Factors, off/def rating",EuroLeague API,0
 39,baseball,Elo power ratings,Elo rating + prediction validation,MLB Stats API,0
 40,baseball,Pitch-clock effect,2023 rule natural experiment,MLB Stats API,0
+41,baseball,Playoff Monte Carlo,postseason simulation from Elo,MLB Stats API,0
+42,baseball,True-talent (empirical Bayes),Beta-binomial shrinkage,MLB Stats API,0
+43,baseball,League trends forecast,ARIMA time-series forecast,MLB Stats API,0
+44,nfl,Receiver value (air vs YAC),aDOT / YAC / EPA-per-target,nflverse,0

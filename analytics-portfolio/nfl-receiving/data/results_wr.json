@@ -1,0 +1,235 @@
+{
+  "season": 2025,
+  "min_tgt": 55,
+  "n": 105,
+  "lg_adot": 8.9,
+  "lg_yac_per_rec": 4.5,
+  "top_epa": [
+    {
+      "name": "P.Nacua",
+      "team": "LA",
+      "tgt": 166,
+      "epa_per_target": 0.7,
+      "adot": 9.43,
+      "yac_per_rec": 5.16,
+      "rec_yards": 1715.0
+    },
+    {
+      "name": "S.Diggs",
+      "team": "NE",
+      "tgt": 102,
+      "epa_per_target": 0.69,
+      "adot": 8.54,
+      "yac_per_rec": 4.16,
+      "rec_yards": 1013.0
+    },
+    {
+      "name": "G.Kittle",
+      "team": "SF",
+      "tgt": 69,
+      "epa_per_target": 0.67,
+      "adot": 6.67,
+      "yac_per_rec": 4.42,
+      "rec_yards": 628.0
+    },
+    {
+      "name": "A.Pierce",
+      "team": "IND",
+      "tgt": 84,
+      "epa_per_target": 0.66,
+      "adot": 18.96,
+      "yac_per_rec": 3.7,
+      "rec_yards": 1003.0
+    },
+    {
+      "name": "G.Pickens",
+      "team": "DAL",
+      "tgt": 137,
+      "epa_per_target": 0.64,
+      "adot": 11.29,
+      "yac_per_rec": 5.15,
+      "rec_yards": 1429.0
+    },
+    {
+      "name": "C.Loveland",
+      "team": "CHI",
+      "tgt": 82,
+      "epa_per_target": 0.59,
+      "adot": 9.1,
+      "yac_per_rec": 4.31,
+      "rec_yards": 713.0
+    },
+    {
+      "name": "C.Watson",
+      "team": "GB",
+      "tgt": 55,
+      "epa_per_target": 0.59,
+      "adot": 17.76,
+      "yac_per_rec": 3.37,
+      "rec_yards": 611.0
+    },
+    {
+      "name": "J.Smith-Njigba",
+      "team": "SEA",
+      "tgt": 163,
+      "epa_per_target": 0.56,
+      "adot": 11.25,
+      "yac_per_rec": 4.44,
+      "rec_yards": 1793.0
+    },
+    {
+      "name": "J.Williams",
+      "team": "DET",
+      "tgt": 102,
+      "epa_per_target": 0.55,
+      "adot": 12.64,
+      "yac_per_rec": 6.66,
+      "rec_yards": 1109.0
+    },
+    {
+      "name": "T.McLaurin",
+      "team": "WAS",
+      "tgt": 60,
+      "epa_per_target": 0.53,
+      "adot": 13.98,
+      "yac_per_rec": 2.45,
+      "rec_yards": 582.0
+    }
+  ],
+  "top_yards": [
+    {
+      "name": "J.Smith-Njigba",
+      "team": "SEA",
+      "rec_yards": 1793.0,
+      "air_yards_total": 1265.0,
+      "yac": 528.0,
+      "target_share": 0.36
+    },
+    {
+      "name": "P.Nacua",
+      "team": "LA",
+      "rec_yards": 1715.0,
+      "air_yards_total": 1049.0,
+      "yac": 666.0,
+      "target_share": 0.29
+    },
+    {
+      "name": "G.Pickens",
+      "team": "DAL",
+      "rec_yards": 1429.0,
+      "air_yards_total": 950.0,
+      "yac": 479.0,
+      "target_share": 0.23
+    },
+    {
+      "name": "J.Chase",
+      "team": "CIN",
+      "rec_yards": 1412.0,
+      "air_yards_total": 772.0,
+      "yac": 640.0,
+      "target_share": 0.3
+    },
+    {
+      "name": "A.St. Brown",
+      "team": "DET",
+      "rec_yards": 1401.0,
+      "air_yards_total": 831.0,
+      "yac": 570.0,
+      "target_share": 0.31
+    },
+    {
+      "name": "T.McBride",
+      "team": "ARI",
+      "rec_yards": 1239.0,
+      "air_yards_total": 656.0,
+      "yac": 583.0,
+      "target_share": 0.27
+    },
+    {
+      "name": "Z.Flowers",
+      "team": "BAL",
+      "rec_yards": 1211.0,
+      "air_yards_total": 753.0,
+      "yac": 458.0,
+      "target_share": 0.29
+    },
+    {
+      "name": "C.Olave",
+      "team": "NO",
+      "rec_yards": 1163.0,
+      "air_yards_total": 874.0,
+      "yac": 289.0,
+      "target_share": 0.28
+    },
+    {
+      "name": "N.Collins",
+      "team": "HOU",
+      "rec_yards": 1117.0,
+      "air_yards_total": 793.0,
+      "yac": 324.0,
+      "target_share": 0.22
+    },
+    {
+      "name": "J.Williams",
+      "team": "DET",
+      "rec_yards": 1109.0,
+      "air_yards_total": 676.0,
+      "yac": 433.0,
+      "target_share": 0.19
+    }
+  ],
+  "deep": [
+    {
+      "name": "A.Pierce",
+      "team": "IND",
+      "adot": 19.0
+    },
+    {
+      "name": "C.Watson",
+      "team": "GB",
+      "adot": 17.8
+    },
+    {
+      "name": "A.Mitchell",
+      "team": "IND",
+      "adot": 14.9
+    },
+    {
+      "name": "B.Thomas",
+      "team": "JAX",
+      "adot": 14.5
+    },
+    {
+      "name": "D.Mooney",
+      "team": "ATL",
+      "adot": 14.2
+    }
+  ],
+  "yac_kings": [
+    {
+      "name": "B.Robinson",
+      "team": "ATL",
+      "yac_per_rec": 10.8
+    },
+    {
+      "name": "J.Taylor",
+      "team": "IND",
+      "yac_per_rec": 9.4
+    },
+    {
+      "name": "A.Jeanty",
+      "team": "LV",
+      "yac_per_rec": 8.2
+    },
+    {
+      "name": "D.Achane",
+      "team": "MIA",
+      "yac_per_rec": 8.1
+    },
+    {
+      "name": "J.Gibbs",
+      "team": "DET",
+      "yac_per_rec": 7.9
+    }
+  ]
+}

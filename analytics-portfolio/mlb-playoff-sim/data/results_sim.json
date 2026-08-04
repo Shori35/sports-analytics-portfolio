@@ -1,0 +1,126 @@
+{
+  "season": 2025,
+  "n_sim": 20000,
+  "odds": [
+    {
+      "team": "Brewers",
+      "league": "NL",
+      "seed": 1,
+      "elo": 1564.0,
+      "wins": 97,
+      "reach_LCS": 0.59,
+      "reach_WS": 0.333,
+      "champ": 0.198
+    },
+    {
+      "team": "Phillies",
+      "league": "NL",
+      "seed": 2,
+      "elo": 1554.0,
+      "wins": 96,
+      "reach_LCS": 0.564,
+      "reach_WS": 0.284,
+      "champ": 0.156
+    },
+    {
+      "team": "Blue Jays",
+      "league": "AL",
+      "seed": 1,
+      "elo": 1544.0,
+      "wins": 94,
+      "reach_LCS": 0.493,
+      "reach_WS": 0.282,
+      "champ": 0.135
+    },
+    {
+      "team": "Mariners",
+      "league": "AL",
+      "seed": 2,
+      "elo": 1535.0,
+      "wins": 90,
+      "reach_LCS": 0.577,
+      "reach_WS": 0.265,
+      "champ": 0.114
+    },
+    {
+      "team": "Yankees",
+      "league": "AL",
+      "seed": 4,
+      "elo": 1559.0,
+      "wins": 94,
+      "reach_LCS": 0.308,
+      "reach_WS": 0.184,
+      "champ": 0.095
+    },
+    {
+      "team": "Dodgers",
+      "league": "NL",
+      "seed": 3,
+      "elo": 1551.0,
+      "wins": 93,
+      "reach_LCS": 0.301,
+      "reach_WS": 0.149,
+      "champ": 0.082
+    },
+    {
+      "team": "Cubs",
+      "league": "NL",
+      "seed": 4,
+      "elo": 1540.0,
+      "wins": 92,
+      "reach_LCS": 0.246,
+      "reach_WS": 0.117,
+      "champ": 0.057
+    },
+    {
+      "team": "Red Sox",
+      "league": "AL",
+      "seed": 5,
+      "elo": 1544.0,
+      "wins": 89,
+      "reach_LCS": 0.199,
+      "reach_WS": 0.107,
+      "champ": 0.051
+    },
+    {
+      "team": "Guardians",
+      "league": "AL",
+      "seed": 3,
+      "elo": 1518.0,
+      "wins": 88,
+      "reach_LCS": 0.266,
+      "reach_WS": 0.11,
+      "champ": 0.042
+    },
+    {
+      "team": "Padres",
+      "league": "NL",
+      "seed": 5,
+      "elo": 1527.0,
+      "wins": 90,
+      "reach_LCS": 0.165,
+      "reach_WS": 0.072,
+      "champ": 0.033
+    },
+    {
+      "team": "Reds",
+      "league": "NL",
+      "seed": 6,
+      "elo": 1510.0,
+      "wins": 83,
+      "reach_LCS": 0.135,
+      "reach_WS": 0.047,
+      "champ": 0.02
+    },
+    {
+      "team": "Tigers",
+      "league": "AL",
+      "seed": 6,
+      "elo": 1496.0,
+      "wins": 87,
+      "reach_LCS": 0.157,
+      "reach_WS": 0.052,
+      "champ": 0.018
+    }
+  ]
+}
