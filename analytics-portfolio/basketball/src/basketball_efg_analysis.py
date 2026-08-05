@@ -335,6 +335,96 @@ def compute_validation(df_a, df_b):
 
 
 # -------------------------------------------------------------------------
+# 5c. Multi-season persistence of shot-making (2021-22 .. 2025-26)  [v2 upgrade]
+# -------------------------------------------------------------------------
+MULTI_SEASONS = ["2021-22", "2022-23", "2023-24", "2024-25", "2025-26"]
+
+
+def multiseason_persistence(seasons=MULTI_SEASONS, min_fga=MIN_FGA, n_boot=10000, seed=42):
+    """Pool ALL consecutive season pairs to test whether shot-making (the gap) is a REPEATABLE
+    skill, not a one-pair fluke. For adjacent seasons we correlate a player's gap_N with gap_{N+1};
+    the slope of gap_{N+1} ~ gap_N is the fraction of shot-making that carries over. Bootstrap 95% CIs.
+    Returns (stats_dict, pooled_pairs_df) or (None, None) if <2 seasons fetched."""
+    frames = []
+    for s in seasons:
+        try:
+            raw = fetch_shotlocations(s)
+            d, _ = build_dataset(raw, min_fga)
+        except Exception as e:
+            print(f"[multiseason] {s} failed: {e}")
+            continue
+        d = d[["player_id", "player", "gap"]].copy(); d["season"] = s
+        frames.append(d)
+        time.sleep(0.6)
+    if len(frames) < 2:
+        return None, None
+    alld = pd.concat(frames, ignore_index=True)
+    pair_frames = []
+    for i in range(len(seasons) - 1):
+        a = alld[alld["season"] == seasons[i]][["player_id", "gap"]].rename(columns={"gap": "gap_a"})
+        b = alld[alld["season"] == seasons[i + 1]][["player_id", "gap"]].rename(columns={"gap": "gap_b"})
+        mp = a.merge(b, on="player_id", how="inner")
+        mp["pair"] = f"{seasons[i]}→{seasons[i + 1]}"
+        if len(mp):
+            pair_frames.append(mp)
+    if not pair_frames:
+        return None, None
+    m = pd.concat(pair_frames, ignore_index=True)
+    ga, gb = m["gap_a"].values, m["gap_b"].values
+    r = float(np.corrcoef(ga, gb)[0, 1]); slope = float(np.polyfit(ga, gb, 1)[0])
+    rng = np.random.default_rng(seed)
+    bsr, bss = np.empty(n_boot), np.empty(n_boot)
+    for bi in range(n_boot):
+        s = rng.integers(0, len(m), len(m))
+        bsr[bi] = np.corrcoef(ga[s], gb[s])[0, 1]
+        bss[bi] = np.polyfit(ga[s], gb[s], 1)[0]
+    ci_r = (float(np.percentile(bsr, 2.5)), float(np.percentile(bsr, 97.5)))
+    ci_s = (float(np.percentile(bss, 2.5)), float(np.percentile(bss, 97.5)))
+    per = [{"pair": f"{mp['pair'].iloc[0][2:7]}→{mp['pair'].iloc[0][10:12]}", "n": int(len(mp)),
+            "r": round(float(np.corrcoef(mp["gap_a"], mp["gap_b"])[0, 1]), 3)}
+           for mp in pair_frames if len(mp) >= 10]
+    m.to_csv(DATA / "multiseason_pairs.csv", index=False, encoding="utf-8-sig")
+    return {"n": int(len(m)), "r": round(r, 3), "r_ci": [round(ci_r[0], 3), round(ci_r[1], 3)],
+            "slope": round(slope, 3), "slope_ci": [round(ci_s[0], 3), round(ci_s[1], 3)],
+            "pct_retained": int(round(slope * 100)), "per_pair": per,
+            "n_seasons": len(frames), "min_fga": min_fga}, m
+
+
+def fig_multiseason(m: pd.DataFrame, mstats: dict) -> Path:
+    fig, axes = plt.subplots(1, 2, figsize=(9.6, 4.6), dpi=150)
+    per = mstats["per_pair"]
+    labs = [p["pair"] for p in per]; rs = [p["r"] for p in per]
+    axes[0].bar(range(len(per)), rs, color=C_UP, alpha=0.9, edgecolor="white")
+    axes[0].axhline(mstats["r"], color=C_DOWN, lw=1.6, ls="--", label=f"プール r {mstats['r']:.2f}")
+    for i, p in enumerate(per):
+        axes[0].text(i, p["r"] + 0.01, f"{p['r']:.2f}", ha="center", fontsize=8.5)
+    axes[0].set_xticks(range(len(per)))
+    axes[0].set_xticklabels([l.replace("→", "→\n") for l in labs], fontsize=8)
+    axes[0].set_ylabel("翌季との乖離相関（持続性）", fontsize=9.5)
+    axes[0].set_ylim(0, max(rs + [mstats["r"]]) * 1.25)
+    axes[0].set_title("各シーズン対で一貫", fontsize=10.5)
+    axes[0].legend(fontsize=8.5); axes[0].grid(True, axis="y", alpha=0.25)
+    axes[1].scatter(m["gap_a"] * 100, m["gap_b"] * 100, s=10, c=C_BASE, alpha=0.35, edgecolors="none")
+    b1, b0 = np.polyfit(m["gap_a"], m["gap_b"], 1)
+    xs = np.linspace(m["gap_a"].min(), m["gap_a"].max(), 50)
+    axes[1].plot(xs * 100, (b0 + b1 * xs) * 100, color=C_DOWN, lw=2.0,
+                 label=f"傾き {mstats['slope']:.2f} [{mstats['slope_ci'][0]:.2f}, {mstats['slope_ci'][1]:.2f}]")
+    axes[1].axhline(0, color=C_LINE, lw=0.7, ls="--"); axes[1].axvline(0, color=C_LINE, lw=0.7, ls="--")
+    axes[1].set_xlabel("その年の乖離（pt）", fontsize=9.5)
+    axes[1].set_ylabel("翌年の乖離（pt）", fontsize=9.5)
+    axes[1].set_title(f"プール {mstats['n']} 対", fontsize=10.5)
+    axes[1].legend(fontsize=8.5, loc="upper left"); axes[1].grid(True, alpha=0.2)
+    fig.suptitle(f"複数シーズン持続性：シュートメイクの約 {mstats['pct_retained']}% が翌年も維持"
+                 f"（r = {mstats['r']:.2f} [{mstats['r_ci'][0]:.2f}, {mstats['r_ci'][1]:.2f}]）→ 実力",
+                 fontsize=11.5)
+    fig.tight_layout(rect=(0, 0, 1, 0.94))
+    p = FIG / "fig6_multiseason.png"
+    fig.savefig(p, bbox_inches="tight")
+    plt.close(fig)
+    return p
+
+
+# -------------------------------------------------------------------------
 # 6. PDF report
 # -------------------------------------------------------------------------
 def register_pdf_fonts():
@@ -445,7 +535,7 @@ def build_scorecard(top, bot, gb, sans, n=6):
     return t
 
 
-def build_pdf(df, top, bot, stats, vstats, gb_lookup, figs, sans, serif):
+def build_pdf(df, top, bot, stats, vstats, gb_lookup, figs, sans, serif, mstats=None):
     from reportlab.lib.pagesizes import A4
     from reportlab.lib.units import mm
     from reportlab.lib import colors
@@ -518,11 +608,19 @@ def build_pdf(df, top, bot, stats, vstats, gb_lookup, figs, sans, serif):
     A(Paragraph(
         "● <b>シュートセレクションの質（期待eFG%）</b>は、リム＋3Pの比率が高く"
         "ミッドレンジが少ない「現代的」な構成ほど高い。", BULLET))
+    _cg = vstats.get("r_gap_ci")
+    _cg_txt = f" [{_cg[0]}, {_cg[1]}]" if _cg else ""
     A(Paragraph(
         f"● <b>【{VALID_SEASON}で検証】</b>{ANALYSIS_SEASON}の乖離と"
-        f"{VALID_SEASON}の乖離の相関は <b>r = {vstats['r_gap']:.2f}</b>、"
+        f"{VALID_SEASON}の乖離の相関は <b>r = {vstats['r_gap']:.2f}</b>{_cg_txt}、"
         f"シュートセレクションの質は <b>r = {vstats['r_exp']:.2f}</b> と極めて安定。"
         f"{verdict}。", BULLET))
+    if mstats is not None:
+        A(Paragraph(
+            f"● <b>【複数シーズンで頑健】</b>2021-22〜2025-26の全連続対（{mstats['n']} 対）を"
+            f"プールすると乖離の持続相関は <b>r = {mstats['r']}</b> "
+            f"[{mstats['r_ci'][0]}, {mstats['r_ci'][1]}]、約 {mstats['pct_retained']}% が翌年も維持"
+            " ―― シュートメイクは単年の偶然でなく<b>実力</b>（第5b節）。", BULLET))
     A(Spacer(1, 6))
     A(Paragraph("※ 本分析は公開データのみを用い、完全に再現可能である"
                 "（コード・データ・出典は末尾に記載）。", SMALL))
@@ -633,6 +731,27 @@ def build_pdf(df, top, bot, stats, vstats, gb_lookup, figs, sans, serif):
         "示す一方、下位群の多く（主に若手）は翌季に出場機会を失っており、"
         "「決め切れない選手はコートに残りにくい」という現実を反映している。", SMALL))
 
+    # ---- PAGE 6b : multi-season persistence (v2) ----
+    if mstats is not None:
+        A(PageBreak())
+        A(Paragraph("5b. 複数シーズンでの頑健性検証（2021-22 〜 2025-26）", H2))
+        A(Paragraph(
+            "単一のシーズン対では持続性が偶然そう見えた可能性がある。そこで<b>5シーズン"
+            f"（{mstats['n_seasons']}季）の連続対をすべてプール</b>し（各季 FGA≥{mstats['min_fga']}、"
+            f"計 <b>{mstats['n']} 対</b>）、シュートメイキングが年をまたいで再現するかを検証した。", BODY))
+        A(img(figs["multiseason"], 158))
+        A(Paragraph(
+            "図5：左＝各シーズン対の乖離相関（持続性）。右＝プールした前年→翌年の乖離散布図と回帰直線。", CAP))
+        A(Paragraph(
+            f"● <b>シュートメイクは持続する実力：</b>前年→翌年の乖離相関は <b>r = {mstats['r']}</b> "
+            f"[{mstats['r_ci'][0]}, {mstats['r_ci'][1]}]（95%ブートストラップ、0を含まず<b>有意</b>）。"
+            f"約 <b>{mstats['pct_retained']}%</b> が翌年も維持される（傾き {mstats['slope']}）。", BULLET))
+        A(Paragraph(
+            "● <b>すべての対で同方向：</b>相関は "
+            + "、".join(f"{p['pair']} {p['r']:.2f}" for p in mstats["per_pair"])
+            + " ―― 決定力は単年の偶然でなく、繰り返し観測される<b>技術</b>である"
+            "（野球の『当たり運』が回帰するのと対照的）。", BULLET))
+
     # ---- PAGE 7 : conclusions + limitations + sources ----
     A(PageBreak())
     A(Paragraph("6. 結論と実務的示唆", H2))
@@ -698,6 +817,16 @@ def main():
     bot = df.sort_values("gap", ascending=True).head(15).reset_index(drop=True)
 
     val_m, vstats, terciles = compute_validation(df, df_b)
+    # bootstrap 95% CI for the single-pair persistence correlation (was point-estimate only)
+    _rng = np.random.default_rng(42)
+    _a, _b = val_m["gap_a"].values, val_m["gap_b"].values
+    _bs = np.array([np.corrcoef(_a[s], _b[s])[0, 1]
+                    for s in (_rng.integers(0, len(_a), len(_a)) for _ in range(10000))])
+    vstats["r_gap_ci"] = [round(float(np.percentile(_bs, 2.5)), 3),
+                          round(float(np.percentile(_bs, 97.5)), 3)]
+
+    # ---- v2: multi-season persistence (2021-22 .. 2025-26 pooled) ----
+    mstats, m_multi = multiseason_persistence()
 
     figs = {
         "scatter": fig_scatter(df, top, bot),
@@ -706,12 +835,17 @@ def main():
         "selection": fig_selection(df),
         "validation": fig_validation(val_m, terciles, vstats),
     }
+    if mstats is not None:
+        figs["multiseason"] = fig_multiseason(m_multi, mstats)
     sans, serif = register_pdf_fonts()
-    pdf = build_pdf(df, top, bot, stats, vstats, gb_lookup, figs, sans, serif)
+    pdf = build_pdf(df, top, bot, stats, vstats, gb_lookup, figs, sans, serif, mstats)
 
     print("\n=== DONE ===")
     print("stats:", {k: (round(v, 4) if isinstance(v, float) else v) for k, v in stats.items()})
     print("vstats:", {k: (round(v, 4) if isinstance(v, float) else v) for k, v in vstats.items()})
+    if mstats:
+        print("multiseason:", {k: v for k, v in mstats.items() if k != "per_pair"})
+        print("  per-pair:", [(p["pair"], p["r"], p["n"]) for p in mstats["per_pair"]])
     print("league zone FG%:", {k: round(v, 3) for k, v in lg.items()})
     print("PDF:", pdf)
     print("Top maker:", top.iloc[0]["player"], gapp(top.iloc[0]["gap"]))

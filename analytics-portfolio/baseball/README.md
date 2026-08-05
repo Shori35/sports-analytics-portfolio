@@ -1,4 +1,4 @@
-# ⚾ Baseball Analizi — MLB xwOBA Sapma Analizi (2025)
+# ⚾ Baseball Analizi (v2) — MLB xwOBA Sapma Analizi (2025) + Çok-Sezon Regresyon
 
 Spor analitiği portfolyosunun **baseball modülü**. Gerçek MLB Statcast verisiyle,
 tamamen tekrar üretilebilir bir sabermetrik analiz + otomatik üretilen **5 sayfalık
@@ -25,12 +25,19 @@ Japonca PDF rapor**.
 ### ✅ 2026 Out-of-Sample Doğrulama (iki sezonda da nitelikli 180 oyuncu)
 - 2025 "şanssız üçte biri" 2026'da wOBA'da **+.004 yükseldi**, "şanslı üçte biri" **−.015 düştü**
   (monotonik) → **ortalamaya dönüş hipotezi doğrulandı**.
-- 2025 sapması ↔ 2026 wOBA değişimi: **r = 0.29** (pozitif).
-- Öngörü gücü: 2025 **xwOBA** → 2026 wOBA (r = 0.42) ≥ 2025 wOBA → 2026 wOBA (r = 0.42).
+- 2025 sapması ↔ 2026 wOBA değişimi: **r = 0.29** (95%CI [0.14, 0.41], bootstrap → **anlamlı**).
 - Bireysel: şanssız üst seçimlerin **5/6'sı** yükseldi, şanslıların **4/6'sı** düştü.
 
-> Not: Rakamlar koddan otomatik gelir; farklı sezonla çalıştırılırsa güncellenir.
-> 2026 sezonu devam ettiği için doğrulama sayıları sezon ilerledikçe değişebilir.
+### 🆕 v2: Çok-Sezonlu Regresyon-to-Mean Titizliği (2021-2026, 1106 sezon-çifti)
+Tek yıllık (üstelik yarım 2026) doğrulama şansa açık. Bu yüzden **2021-2026'nın tüm ardışık
+sezon-çiftlerini havuzladım** (imza wOBA projesinin verisini yeniden kullanarak):
+- **Sapmanın ~%78'i ertesi yıl geri dönüyor** (regresyon eğimi **0.779**, 95%CI [0.67, 0.89]).
+- Havuzlanmış korelasyon **r = 0.39** [0.34, 0.44] — güven aralığı 0'ı içermiyor, **anlamlı**.
+- **5 sezon-çiftinin hepsinde aynı yönde** (eğim 0.62–0.91) → tek yılın tesadüfü değil, her yıl
+  tekrarlanan yapısal bir regresyon. Bu, "şanssız oyuncu ucuzken al" kararına **nicel** temel verir.
+
+> Not: Rakamlar koddan otomatik gelir. 2025→2026 çifti 2026 devam ettiği için kısmidir; asıl
+> sağlamlık tamamlanmış 4 çiftten (2021→22 … 2024→25) gelir.
 
 ---
 
@@ -51,7 +58,8 @@ baseball/
 │   ├── fig2_hist.png                #   Sapma dağılımı
 │   ├── fig3_bars.png                #   Şanslı/şanssız TOP10
 │   ├── fig4_quality.png             #   Barrel% vs sapma
-│   └── fig5_validation.png          #   2026 out-of-sample doğrulama
+│   ├── fig5_validation.png          #   2026 out-of-sample doğrulama
+│   └── fig6_multiseason.png         #   🆕 2021-2026 çok-sezon regresyon-to-mean (eğim+CI)
 ├── report/
 │   └── baseball_xwoba_report.pdf    # ✅ NİHAİ TESLİMAT — 7 sayfa Japonca PDF
 ├── requirements.txt
@@ -104,10 +112,10 @@ Farklı sezon için `src/baseball_xwoba_analysis.py` içindeki `SEASON = 2025` d
 
 ## 🚀 Olası Geliştirmeler
 
-- Çok yıllı veriyle "sapma → sonraki sezon wOBA değişimi" regresyon modeli kurup
-  tahmini nicelleştirmek.
+- ✅ **(v2'de yapıldı)** Çok yıllı veriyle "sapma → sonraki sezon wOBA değişimi" regresyonu +
+  bootstrap CI ile nicelleştirme (%78 geri dönüş).
 - NPB verisine uyarlama (spray angle / savunma pozisyonu ile).
-- Sezon sonunda (2026 tamamlanınca) doğrulamayı yeniden çalıştırmak.
+- PA-güvenilirliği ile ağırlıklandırma (düşük-PA sapmaları gürültülü).
 
 ---
 *Spor Analitiği Portfolyosu · Baseball modülü · Veri: MLB Statcast*

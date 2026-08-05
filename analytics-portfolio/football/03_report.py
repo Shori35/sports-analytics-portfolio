@@ -198,12 +198,16 @@ def build_pdf(res, sans, serif):
         f"（{worst['team']}、{int(worst['G'])}得点／xG {float(worst['xG']):.1f}、"
         f"{float(worst['gap']):+.1f}）。", BULLET))
     A(Paragraph(
-        f"● <b>検証（本分析の核）：</b>グループステージでの「決定力」は"
-        f"決勝トーナメントに<b>ほとんど持続しなかった</b>"
-        f"（相関 r = {pers['r']:.2f}、n = {pers['n_teams']}）。"
-        "つまり単一大会でのフィニッシュ収支の大半は"
-        "<b>再現性の低い変動（運・小標本）</b>で説明され、"
-        "「決定力」を安定した実力として読むのは危険である。", BULLET))
+        f"● <b>有意性検定（各選手）：</b>各選手のシュートを xG 確率でコイン投げするモンテカルロ検定では、"
+        f"xGを上回った{res['n_players_qualified']}名の候補のうち<b>偶然を超えた（有意）のは "
+        f"{res['n_sig_over']}名（{disp(top['player'])}）のみ</b>、下振れ側は {res['n_sig_under']}名。"
+        "大半の「決定力」は<b>小標本の偶然の範囲内</b>だった。", BULLET))
+    A(Paragraph(
+        f"● <b>検証（本分析の核）：</b>大会全体の収支 {t['gap']:+.1f} すら偶然の範囲"
+        f"（p = {res['tournament']['sim_p']:.2f}）で、グループの「決定力」は決勝トーナメントに"
+        f"<b>ほとんど持続しなかった</b>（r = {pers['r']:.2f}、n = {pers['n_teams']}）。"
+        "単一大会のフィニッシュ収支の大半は<b>再現性の低い変動</b>であり、"
+        "「決定力」を安定した実力と読むのは危険である。", BULLET))
     A(Spacer(1, 6))
     A(Paragraph("※ xGはStatsBombのモデル値。フィニッシュ分析は<b>PK戦・試合中のPKをともに除外</b>"
                 "（決定力とは別技術のため）。得点はシュート由来のみで、オウンゴールは含まない（詳細は末尾）。", SMALL))
@@ -267,9 +271,33 @@ def build_pdf(res, sans, serif):
         "PKの名手が「決定力上位」に見えてしまう。PKは別技術のため本分析では除外しており、"
         "上図はより純粋な<b>オープンプレーでのフィニッシュ</b>を表す。", SMALL))
 
+    # ---- PAGE 4b : Monte Carlo significance (v2) ----
+    A(PageBreak())
+    A(Paragraph("4. 決定力は『偶然』を超えたか（モンテカルロ有意性検定）", H2))
+    A(Paragraph(
+        "上位・下位の顔ぶれは作れるが、選手ごとのシュート数は数本〜十数本と少ない。"
+        "そこで<b>各選手の実際のシュートを、その xG を確率とするコイン投げ</b>で "
+        f"{20000:,} 回シミュレーションし、観測された収支が「xGモデルの偶然」で"
+        "どれだけ起こりうるかを検定した。灰帯＝偶然で起こりうる収支の90%範囲。", BODY))
+    A(img(os.path.join(FIG, "fig10_player_significance.png"), 158))
+    A(Paragraph("図5：各選手の収支（点）と、偶然で起こりうる範囲（灰帯90%）。"
+                "点が帯の外に出た選手だけが『偶然を超えた』（✓＝有意）。", CAP))
+    A(Paragraph(
+        f"● xGを上回った{res['n_players_qualified']}名の候補のうち、偶然を超えて"
+        f"「本当に決めた」と言えるのは<b>{res['n_sig_over']}名（{disp(top['player'])}）だけ</b>。"
+        f"J. アルバレスやモラタらの上振れも、下振れの{disp(worst['player'])}らも、"
+        "大半は<b>帯の内側＝小標本の偶然の範囲</b>にとどまった。", BULLET))
+    A(img(os.path.join(FIG, "fig9_tournament_sim.png"), 150))
+    A(Paragraph("図6：大会全体の総得点をシミュレーションした帰無分布と、実際の得点（赤線）。", CAP))
+    A(Paragraph(
+        f"● 大会全体でも、実際の得点 {t['goals']} は帰無分布の95%区間 "
+        f"[{res['tournament']['sim_ci'][0]}, {res['tournament']['sim_ci'][1]}] の内側にあり、"
+        f"収支 {t['gap']:+.1f} は<b>統計的に有意ではない（p = {res['tournament']['sim_p']:.2f}）</b>。"
+        "「世界最高峰だから1割上振れた」という見かけの効率も、偶然の範囲で説明できてしまう。", BULLET))
+
     # ---- PAGE 5 : validation ----
     A(PageBreak())
-    A(Paragraph("4. 検証：フィニッシュ収支は次の局面に持続するか", H2))
+    A(Paragraph("5. 検証：フィニッシュ収支は次の局面に持続するか", H2))
     A(img(os.path.join(FIG, "fig4_persistence.png"), 135))
     A(Paragraph("図4：決勝トーナメント進出16チームの、グループ（横軸）と"
                 "決勝トーナメント（縦軸）の1本あたり収支。点の大きさ＝決勝Tのシュート数。", CAP))
@@ -288,15 +316,15 @@ def build_pdf(res, sans, serif):
 
     # ---- PAGE 6 : conclusion ----
     A(PageBreak())
-    A(Paragraph("5. 結論", H2))
+    A(Paragraph("6. 結論", H2))
     A(Paragraph(
-        f"● 2022年W杯全体（PK除く）では、得点（{t['goals']}）はxG（{t['xg']}）を"
-        f"約1割上回った（{t['gap']:+.1f}）。世界最高峰の選手による、"
-        "やや高めの決定効率を示す。", BULLET))
+        f"● 2022年W杯全体（PK除く）では得点（{t['goals']}）はxG（{t['xg']}）を約1割上回ったが"
+        f"（{t['gap']:+.1f}）、モンテカルロ検定では<b>偶然の範囲</b>（p = {res['tournament']['sim_p']:.2f}）。"
+        "見かけの高効率も統計的には有意でない。", BULLET))
     A(Paragraph(
-        "● チーム・選手の「決定力ランキング」は作れるが、"
-        f"その収支は次の局面に持続せず（r = {pers['r']:.2f}）、"
-        "大半が<b>小標本の変動</b>で説明される。", BULLET))
+        "● 「決定力ランキング」は作れるが、偶然を超えた選手は"
+        f"{res['n_players_qualified']}名中 <b>{res['n_sig_over']}名のみ</b>、"
+        f"収支は次の局面にも持続せず（r = {pers['r']:.2f}）、大半が<b>小標本の変動</b>で説明される。", BULLET))
     A(Paragraph(
         "● 実務的な示唆：単一大会の「決めた/外した」で選手・戦術を評価するのは危険。"
         "<b>xGはショットの質（チャンス創出）を測る指標として最も信頼でき</b>、"
@@ -318,6 +346,8 @@ def build_pdf(res, sans, serif):
         "（オウンゴールは対象外）。<br/>"
         "● 単一大会のため試合数・シュート数が少なく、選手単位の収支は特に不安定。"
         "相関検定は16チーム・グループ8本以上を対象とした小標本の結果である。<br/>"
+        "● 有意性検定：各シュートを xG 確率とする独立ベルヌーイ試行のモンテカルロ"
+        f"（{20000:,}反復、両側p、90%『偶然帯』）。<br/>"
         "● データ：StatsBomb Open Data（FIFA World Cup 2022、competition 43 / season 106）。<br/>"
         "● 生成コード：01_fetch_shots.py → 02_analyze.py → 03_report.py。"
         "保存データから再実行で完全に再現可能。", SMALL))

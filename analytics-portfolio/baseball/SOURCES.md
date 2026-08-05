@@ -30,6 +30,15 @@
   sapmaların sonraki sezonda küçülme eğilimi. xwOBA − wOBA sapması bu dönüşün
   yaygın bir öngörü göstergesidir.
 
+## 🆕 v2: Çok-Sezonlu Titizlik (2021-2026)
+- **Ek veri (yeniden kullanım):** `../mlb-woba-forecast/data/hitter_seasons.csv` (imza wOBA
+  projesinin 2021-2026 Statcast verisi). Tek yıllık doğrulamayı çok-sezona genişletmek için.
+- **Havuzlanmış çiftler:** her ardışık sezon için (≥250 PA) `gap_N = xwOBA−wOBA`,
+  `Δ = wOBA_{N+1}−wOBA_N`. 1106 çift, 5 sezon-çifti.
+- **Regresyon eğimi (Δ ~ gap):** sapmanın ne kadarının geri döndüğü (0.779 ≈ %78).
+- **Bootstrap %95 GA** (10,000 yeniden örnekleme) eğim ve korelasyon için → anlamlılık.
+- Tek yıllık `r(gap, Δ)` için de bootstrap CI eklendi ([0.14, 0.41]).
+
 ## Üretilen Dosyalar (bu analizden)
 | Dosya | İçerik |
 |-------|--------|

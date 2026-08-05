@@ -46,11 +46,19 @@ Bu modül iki turnuvayı kapsar: **2022 (xG'li, StatsBomb)** ve **2026 (xG'siz, 
   karşılaştırmak için normalize edilmiş fark. Kalıcılık testinde kullanıldı.
 - **Kalıcılık (persistence):** Grup aşaması 1本あたり収支 ile eleme turu 1本あたり収支
   arasındaki Pearson korelasyonu (yalnızca eleme turuna kalan 16 takım; grup ≥ 8 şut).
+- **🆕 Monte Carlo bitiricilik anlamlılığı:** Bir birime (oyuncu/takım/turnuva) ait şutlar,
+  her biri kendi xG'sini olasılık alan **bağımsız Bernoulli denemesi** olarak 20,000 kez
+  simüle edilir. Gözlenen gol sayısının simülasyon dağılımındaki konumundan **çift-taraflı
+  p-değeri**, ve収支'nin **%90 "şans bandı"** (5.–95. persentil) elde edilir. Nokta bandın
+  dışındaysa "xG modelinin şansını aştı" (anlamlı). Bu, tek turnuvanın küçük örnekleminde
+  "gerçek bitiricilik mi, şans mı?" sorusuna entity-bazında yanıt verir.
 
 ## Ana Bulgular (özet, penaltısız)
 - Turnuva geneli (PK hariç): 152 gol / 137.9 xG (収支 **+14.1**, ~%10 aşırı-performans).
   Penaltı dahil bağlam: 169 gol / 155.9 xG.
 - En yüksek 収支: Mbappé (+3.3); en düşük: Lautaro Martínez (−2.1, açık oyunda 0 gol / 2.1 xG).
+- **Monte Carlo:** xG'yi aşan 28 oyuncudan yalnız **1'i** (Mbappé, p=0.06) şansı aştı; turnuva
+  geneli +14.1 bile anlamlı değil (p=0.18). "Bitiricilik" büyük ölçüde küçük-örneklem şansı.
 - **Kalıcılık r ≈ 0.04 (p = 0.87, n = 16)** → grup aşaması finishing'i eleme turunu
   öngörmüyor; büyük ölçüde **şans/varyans** (ortalamaya dönüş; üst grup +0.096 → +0.009).
 
@@ -70,8 +78,10 @@ Bu modül iki turnuvayı kapsar: **2022 (xG'li, StatsBomb)** ve **2026 (xG'siz, 
 | `data/wc2026_player_shooting.csv` | 2026: Oyuncu şut istatistikleri (1039 oyuncu) |
 | `data/results_2026.json` | 2026: Hesaplanan tüm sonuçlar |
 | `fig/fig1-4_*.png` | 2022: xG vs gol / takım / oyuncu / kalıcılık |
+| `fig/fig9_tournament_sim.png` | 🆕 2022: turnuva-toplamı Monte Carlo boş dağılımı |
+| `fig/fig10_player_significance.png` | 🆕 2022: oyuncu 収支 vs %90 şans bandı (anlamlılık) |
 | `fig/fig5-8_*.png` | 2026: genel / quadrant / takım収支 / başarı korelasyonu |
-| `report/football_xg_report.pdf` | ✅ 2022 Japonca rapor (6 sayfa) |
+| `report/football_xg_report.pdf` | ✅ 2022 Japonca rapor (7 sayfa) |
 | `report/football_2026_report.pdf` | ✅ 2026 Japonca rapor (6 sayfa) |
 
 > Veriler kamuya açık kaynaklardan; erişim: 2026-07.

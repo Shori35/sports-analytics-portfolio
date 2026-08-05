@@ -31,14 +31,14 @@ def save(df, name):
 
 # ---------------- dim_analyses: portfolio catalog ----------------
 catalog = [
-    ("baseball", "xwOBA luck/regression", "expected stats, out-of-sample validation", "Statcast/pybaseball"),
+    ("baseball", "xwOBA luck/regression", "multi-season regression-to-mean + bootstrap CI", "Statcast/pybaseball"),
     ("baseball", "Bat tracking 2026", "swing speed vs power/contact", "Baseball Savant"),
     ("baseball", "Pitcher ERA vs xERA", "luck/regression", "Baseball Savant"),
     ("baseball", "Pitch arsenal", "whiff/stuff by pitch type", "Baseball Savant"),
     ("baseball", "Plate discipline", "chase & contact", "Statcast"),
     ("baseball", "Fielding OAA", "outs above average (defense)", "Baseball Savant"),
     ("baseball", "wOBA forecast [SIGNATURE]", "walk-forward CV, PA-weighted, aging, pred-interval", "Statcast/pybaseball"),
-    ("basketball", "eFG shot quality", "expected vs actual eFG", "nba_api"),
+    ("basketball", "eFG shot quality", "expected vs actual eFG, multi-season persistence + CI", "nba_api"),
     ("basketball", "Lakers on/off", "lineup efficiency splits", "nba_api"),
     ("basketball", "Lakers shot profile", "zone offense/defense", "nba_api"),
     ("basketball", "Alperen Sengun deep-dive", "percentiles, on/off, comps", "nba_api"),
@@ -48,7 +48,7 @@ catalog = [
     ("basketball", "Kyoto Hannaryz (B.League)", "team efficiency", "RealGM"),
     ("basketball", "Clutch reputation vs reality", "clutch volume x efficiency", "nba_api"),
     ("basketball", "Aging curves", "delta method, 12 seasons", "nba_api"),
-    ("football", "WC2022 xG finishing", "G-xG skill vs luck", "StatsBomb"),
+    ("football", "WC2022 xG finishing", "G-xG skill vs luck, Monte Carlo significance", "StatsBomb"),
     ("football", "WC2026 chance creation", "creation x finishing", "FBref"),
     ("football", "EURO2024 goals", "goal structure", "StatsBomb"),
     ("football", "Galatasaray 2025-26", "SL vs UCL + Osimhen on/off", "FBref"),

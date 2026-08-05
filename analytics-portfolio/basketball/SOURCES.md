@@ -28,12 +28,21 @@
 - **Regression to the Mean / Persistence:** Tek sezonluk sapmaların bir kısmı yetenek
   (kalıcı), bir kısmı varyans (regrese olur). Bu çalışma ikisini ayırır.
 
-## Bu Analizin Baseball ile Paralelliği
+## 🆕 v2: Çok-Sezonlu Kalıcılık (2021-22 → 2025-26)
+- **Ek veri:** aynı uç noktadan (leaguedashplayershotlocations) 2021-22, 2022-23, 2023-24
+  sezonları da çekilir (2024-25, 2025-26 zaten var). Her sezon için gap hesaplanır.
+- **Havuzlanmış ardışık çiftler:** gap_N ↔ gap_{N+1}; persistence korelasyonu ve eğim
+  (gap'in ne kadarının korunduğu). 834 çift, 4 sezon-çifti.
+- **Bootstrap %95 GA** (10,000) persistence r ve eğim için → anlamlılık. Tek çift r için de CI.
+- Çıktı: `data/multiseason_pairs.csv`, `figures/fig6_multiseason.png`.
+
+## Bu Analizin Baseball ile Paralelliği (ve zıtlığı)
 | Baseball (xwOBA) | Basketball (bu çalışma) |
 |---|---|
 | xwOBA (kontak kalitesinden beklenen) | Beklenen eFG% (şut konumundan beklenen) |
 | wOBA (gerçek sonuç) | Gerçek eFG% |
 | Gap = xwOBA − wOBA (şans) | Gap = gerçek − beklenen eFG% (şut yapıcılığı) |
+| Gap **~%78 geri döner** (şans) | Gap **~%57 korunur** (yetenek) — çok-sezon + CI ile gösterildi |
 
 ## Üretilen Dosyalar
 | Dosya | İçerik |

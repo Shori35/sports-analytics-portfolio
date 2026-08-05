@@ -66,6 +66,24 @@ df = df_all[df_all["type"] != "Penalty"].copy()
 
 res = {}
 
+# --- Monte Carlo finishing significance: goals ~ sum of independent Bernoulli(xg) ---
+# For any set of shots, is the observed over/under-performance beyond what chance (the xG model
+# itself) would produce? We simulate each shot as a coin-flip weighted by its xG, S times.
+_rng = np.random.default_rng(42)
+_S = 20000
+
+
+def finish_sig(xg_arr, obs_goals):
+    """Return (two-sided p-value, 5th, 95th pct of simulated gap) for a set of shot xGs."""
+    xg_arr = np.asarray(xg_arr, dtype=float)
+    if len(xg_arr) == 0:
+        return 1.0, 0.0, 0.0
+    draws = (_rng.random((_S, len(xg_arr))) < xg_arr).sum(axis=1)
+    exp = float(xg_arr.sum())
+    p = min(1.0, 2.0 * min(float(np.mean(draws >= obs_goals)), float(np.mean(draws <= obs_goals))))
+    lo, hi = np.percentile(draws - exp, [5, 95])
+    return float(p), float(lo), float(hi)
+
 # ---------------------------------------------------------------- tournament totals
 # Primary = non-penalty (finishing). Also keep all-shots totals for context.
 tot_g, tot_xg, n_shots = int(df["goal"].sum()), float(df["xg"].sum()), len(df)
@@ -78,6 +96,14 @@ res["tournament_all"] = {"shots": len(df_all), "goals": int(df_all["goal"].sum()
                          "xg": round(float(df_all["xg"].sum()), 1),
                          "gap": round(float(df_all["goal"].sum() - df_all["xg"].sum()), 1)}
 
+# tournament-total finishing significance (is +gap beyond chance across all non-pen shots?)
+_tdraws = (_rng.random((_S, n_shots)) < df["xg"].values).sum(axis=1)
+res["tournament"]["sim_mean"] = round(float(_tdraws.mean()), 1)
+res["tournament"]["sim_ci"] = [round(float(np.percentile(_tdraws, 2.5))),
+                               round(float(np.percentile(_tdraws, 97.5)))]
+res["tournament"]["sim_p"] = round(min(1.0, 2.0 * min(float(np.mean(_tdraws >= tot_g)),
+                                                       float(np.mean(_tdraws <= tot_g)))), 4)
+
 # penalties for context (each in-game pen ~0.79 xG, distorts finishing)
 pens = df_all[df_all["type"] == "Penalty"]
 res["penalties"] = {"n": int(len(pens)), "goals": int(pens["goal"].sum()),
@@ -87,11 +113,18 @@ res["penalties"] = {"n": int(len(pens)), "goals": int(pens["goal"].sum()),
 team = (df.groupby("team")
           .agg(shots=("goal", "size"), G=("goal", "sum"), xG=("xg", "sum"))
           .reset_index())
+team["gap_exact"] = team["G"] - team["xG"]
 team["xG"] = team["xG"].round(2)
 team["gap"] = (team["G"] - team["xG"]).round(2)
-team = team.sort_values("gap", ascending=False).reset_index(drop=True)
+# per-team finishing significance
+xg_by_team = {k: g["xg"].values for k, g in df.groupby("team")}
+_ts = [finish_sig(xg_by_team[t], gg) for t, gg in zip(team["team"], team["G"])]
+team["p_finish"] = [round(s[0], 4) for s in _ts]
+team["sig"] = [bool(ge < s[1] or ge > s[2]) for ge, s in zip(team["gap_exact"], _ts)]
+team = team.drop(columns=["gap_exact"]).sort_values("gap", ascending=False).reset_index(drop=True)
 res["team_over"] = team.head(6).to_dict("records")
 res["team_under"] = team.tail(6).sort_values("gap").to_dict("records")
+res["n_sig_teams"] = int(team["sig"].sum())
 
 # ---------------------------------------------------------------- player level (min xG)
 MIN_XG = 1.0  # non-penalty xG threshold (28 players qualify)
@@ -99,14 +132,24 @@ pl = (df.groupby(["player", "team"])
         .agg(shots=("goal", "size"), G=("goal", "sum"), xG=("xg", "sum"))
         .reset_index())
 pl = pl[pl["xG"] >= MIN_XG].copy()
+pl["gap_exact"] = pl["G"] - pl["xG"]
 pl["xG"] = pl["xG"].round(2)
 pl["gap"] = (pl["G"] - pl["xG"]).round(2)
-pl = pl.sort_values("gap", ascending=False).reset_index(drop=True)
+# per-player finishing significance (Monte Carlo on each player's own shot xGs)
+xg_by_player = {k: g["xg"].values for k, g in df.groupby("player")}
+_ps = [finish_sig(xg_by_player[p], gg) for p, gg in zip(pl["player"], pl["G"])]
+pl["p_finish"] = [round(s[0], 4) for s in _ps]
+pl["band_lo"] = [round(s[1], 2) for s in _ps]
+pl["band_hi"] = [round(s[2], 2) for s in _ps]
+pl["sig"] = [bool(ge < s[1] or ge > s[2]) for ge, s in zip(pl["gap_exact"], _ps)]
+pl = pl.drop(columns=["gap_exact"]).sort_values("gap", ascending=False).reset_index(drop=True)
 pl["name"] = pl["player"].map(display_name)
 res["min_xg"] = MIN_XG
 res["player_over"] = pl.head(8).to_dict("records")
 res["player_under"] = pl.tail(8).sort_values("gap").to_dict("records")
 res["n_players_qualified"] = int(len(pl))
+res["n_sig_over"] = int(((pl["gap"] > 0) & pl["sig"]).sum())
+res["n_sig_under"] = int(((pl["gap"] < 0) & pl["sig"]).sum())
 
 # ---------------------------------------------------------------- PERSISTENCE test
 # For teams that reached the knockout rounds, does group-stage finishing gap predict
@@ -215,6 +258,42 @@ ax.legend(fontsize=9)
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig4_persistence.png"), dpi=150,
                                 bbox_inches="tight"); plt.close()
 
+# Fig 9 (NEW): tournament-total finishing significance — Monte Carlo null distribution
+fig, ax = plt.subplots(figsize=(7.8, 4.0))
+ax.hist(_tdraws, bins=40, color="#c9d3df", edgecolor="white")
+ax.axvline(tot_xg, color=GREY, lw=1.6, ls="--", label=f"xG合計 {tot_xg:.0f}")
+ax.axvline(tot_g, color=RED, lw=2.4, label=f"実際の得点 {tot_g}")
+ax.set_yticks([])
+ax.set_xlabel("シミュレーション上の総得点（各シュートを xG 確率でコイン投げ）")
+ax.set_title("⑨ 大会全体：フィニッシュ収支は偶然の範囲か？\n"
+             f"帰無分布の平均 {res['tournament']['sim_mean']}、95%区間 "
+             f"[{res['tournament']['sim_ci'][0]}, {res['tournament']['sim_ci'][1]}]、"
+             f"実際 {tot_g}（p = {res['tournament']['sim_p']:.2f}）", fontsize=11)
+ax.legend(fontsize=9)
+plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig9_tournament_sim.png"), dpi=150,
+                                bbox_inches="tight"); plt.close()
+
+# Fig 10 (NEW): per-player finishing vs 90% luck band (who beat CHANCE, not just xG)
+sel = pd.concat([pl.head(8), pl.tail(8)]).drop_duplicates(["player", "team"]).sort_values("gap")
+fig, ax = plt.subplots(figsize=(8.8, 6.2))
+for i, (_, r) in enumerate(sel.iterrows()):
+    ax.plot([r["band_lo"], r["band_hi"]], [i, i], color=GREY, lw=6, alpha=0.35,
+            solid_capstyle="round", zorder=1)
+    sigf = bool(r["sig"]); col = TEAL if r["gap"] > 0 else RED
+    ax.plot(r["gap"], i, "o", ms=9, color=col, alpha=1.0 if sigf else 0.35,
+            markeredgecolor="white", zorder=3)
+labels = [f"{display_name(p)} ({t}){' ✓' if s else ''}"
+          for p, t, s in zip(sel["player"], sel["team"], sel["sig"])]
+ax.axvline(0, color="#333", lw=0.9)
+ax.set_yticks(range(len(sel))); ax.set_yticklabels(labels, fontsize=8.6)
+ax.set_xlabel("フィニッシュ収支 得点 − xG（点）／ 灰帯＝偶然で起こりうる範囲(90%)")
+ax.set_title("⑩ その決定力は『偶然』を超えたか？\n"
+             "点が灰帯の外＝xGモデルの偶然では説明しにくい（✓＝有意）／帯の中＝小標本の範囲内",
+             fontsize=11.5)
+ax.margins(y=0.04)
+plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig10_player_significance.png"), dpi=150,
+                                bbox_inches="tight"); plt.close()
+
 with open(os.path.join(DATA, "results.json"), "w", encoding="utf-8") as f:
     json.dump(res, f, ensure_ascii=False, indent=2, default=str)
 
@@ -229,4 +308,8 @@ print("=== PLAYER UNDER ===")
 for r in res["player_under"][:5]: print("  ", r["player"], r["G"], r["xG"], r["gap"])
 print("=== PERSISTENCE ===", res["persistence"])
 print("=== TERCILES ===", res["terciles"])
-print("\nCharts + results.json written.")
+print("=== TOURNAMENT SIM ===", {k: res["tournament"][k] for k in ["gap", "sim_mean", "sim_ci", "sim_p"]})
+print(f"=== SIGNIFICANCE === players over sig {res['n_sig_over']}, under sig {res['n_sig_under']} "
+      f"of {res['n_players_qualified']} | teams sig {res['n_sig_teams']}")
+print("  player_over p:", [(display_name(r["player"]), r["gap"], r["p_finish"], r["sig"]) for r in res["player_over"][:5]])
+print("\nCharts (incl fig9, fig10) + results.json written.")

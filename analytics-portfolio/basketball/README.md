@@ -1,4 +1,4 @@
-# 🏀 Basketball Analizi — NBA Şut Verimliliği (Beklenen vs. Gerçek eFG%)
+# 🏀 Basketball Analizi (v2) — NBA Şut Verimliliği (Beklenen vs. Gerçek eFG%) + Çok-Sezon Kalıcılık
 
 Spor analitiği portfolyosunun **basketball modülü**. Gerçek NBA verisiyle
 (stats.nba.com / nba_api), tamamen tekrar üretilebilir bir şut-verimliliği analizi +
@@ -24,13 +24,21 @@ otomatik üretilen **7 sayfalık Japonca PDF rapor**.
 
 ### ✅ 2025-26 Out-of-Sample Doğrulama (iki sezonda da FGA≥300: 207 oyuncu)
 - **Şut yapıcılığı kalıcılığı:** gap 2024-25 ↔ gap 2025-26 korelasyonu **r = 0.57**
-  → gap'in **gerçek bir yetenek bileşeni** var (baseball'daki şans-ağırlıklı gap'ten farklı).
+  (95%CI [0.48, 0.65], bootstrap → **anlamlı**) → gap'in **gerçek bir yetenek bileşeni** var.
 - **Şut seçimi kalıcılığı:** beklenen eFG% korelasyonu **r = 0.85** → "nereden attığın" neredeyse
   sabit bir stil tercihi.
-- **Kısmi regresyon:** 2024-25 yüksek-gap grubu 2025-26'da +4.87 → **+2.96'ya** geriledi;
-  düşük grup −4.14 → **−1.99'a** yükseldi (sıra korunur, merkeze doğru büzülür).
-- **Cross-sport içgörü:** Baseball'da gap büyük ölçüde şanstı (güçlü regresyon); basketbolda
-  şut yapıcılığı **kısmen kalıcı yetenek** — iki spor arasında anlamlı bir fark.
+- **Kısmi regresyon:** yüksek-gap grubu 2025-26'da +4.87 → **+2.96'ya** geriledi; düşük grup
+  −4.14 → **−1.99'a** yükseldi (sıra korunur, merkeze doğru büzülür).
+
+### 🆕 v2: Çok-Sezonlu Kalıcılık (2021-22 → 2025-26, 834 sezon-çifti)
+Tek sezon-çifti şansa açık olabilir. **5 sezonun tüm ardışık çiftlerini havuzladım** (her sezon
+ek çekilerek):
+- **Şut-yapıcılık kalıcı bir beceri:** havuzlanmış persistence **r = 0.58** [0.53, 0.63] (anlamlı);
+  gap'in **~%57'si** ertesi yıl da korunuyor (eğim 0.57).
+- **4 sezon-çiftinin hepsinde aynı** (r 0.57–0.59) → tek yılın tesadüfü değil.
+- **Cross-sport içgörü (güçlendi):** Baseball'da "gap" büyük ölçüde şanstı ve **~%78 geri döner**;
+  basketbolda şut-yapıcılığın **~%57'si kalıcı yetenektir**. İki spor arasındaki bu fark artık
+  her ikisinde de çok-sezon + bootstrap CI ile **istatistiksel olarak** gösteriliyor.
 
 > Not: Rakamlar koddan otomatik gelir; sezon/filtre değişince güncellenir.
 
@@ -53,7 +61,8 @@ basketball/
 │   ├── fig2_hist.png                #   Gap dağılımı
 │   ├── fig3_bars.png                #   En iyi/en kötü şut yapıcılar
 │   ├── fig4_selection.png           #   Atış diyeti vs şut seçimi kalitesi
-│   └── fig5_validation.png          #   2025-26 out-of-sample doğrulama
+│   ├── fig5_validation.png          #   2025-26 out-of-sample doğrulama
+│   └── fig6_multiseason.png         #   🆕 2021-26 çok-sezon kalıcılık (r+CI)
 ├── report/
 │   └── basketball_efg_report.pdf    # ✅ NİHAİ TESLİMAT — 7 sayfa Japonca PDF
 ├── README.md
@@ -97,9 +106,10 @@ yeniden üretilir.
 
 ## 🚀 Olası Geliştirmeler
 
+- ✅ **(v2'de yapıldı)** Çok-sezon (2021-26) kalıcılık + bootstrap CI ile şut-yapıcılığın
+  yetenek bileşenini nicelleştirme (%57 korunuyor, r=0.58).
 - Tracking verisiyle (savunmacı mesafesi) "gerçek beklenen değeri" inceltmek.
 - Oyuncu gelişim eğrilerine (yaşa göre gap) uygulamak.
-- Takım seviyesinde şut seçimi ve verimlilik ilişkisi.
 
 ---
 *Spor Analitiği Portfolyosu · Basketball modülü · Veri: stats.nba.com (NBA resmi istatistik)*

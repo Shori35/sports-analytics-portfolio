@@ -1,4 +1,4 @@
-# ⚽🇯🇵 Football (Soccer) — Dünya Kupası Finishing Analizi
+# ⚽🇯🇵 Football (Soccer) v2 — Dünya Kupası Finishing Analizi (+ Monte Carlo anlamlılık)
 
 Spor analitiği portfolyosunun **futbol modülü**. Diğer sporlarla aynı **"beklenen vs
 gerçek"** çerçevesini kullanır. İki turnuva kapsanır:
@@ -26,12 +26,18 @@ Her ikisi de tamamen tekrar üretilebilir pipeline + otomatik **6 sayfalık Japo
   J. Álvarez, Morata, Rashford, Richarlison. En düşük → **Lautaro Martínez (−2.1,
   açık oyunda 0 gol)**, Lukaku (−1.7), Ronaldo (−1.2). *(Not: penaltılar dahil edilseydi
   Messi "decidedlik lideri" görünürdü — 5 penaltıda 4 gol; bu yüzden penaltısız bakıyoruz.)*
-- **Kalıcılık (analizin çekirdeği):** Grup aşaması 1-şut-başı 収支 ile eleme turu 収支
-  arasında korelasyon **r ≈ 0.04 (p = 0.87, n = 16)** → **neredeyse sıfır**. Grupta en
-  çok "decidedlik" gösteren üst grup, eleme turunda ortalamaya çöktü (+0.096 → +0.009).
-- **Sonuç:** Tek turnuvalık finishing 収支'nin büyük kısmı **şans/küçük örneklem
-  varyansı**. xG, şut *kalitesini* (şans üretimi) ölçmede en güvenilir gösterge; "decidedlik"i
-  kalıcı beceri saymak için çok daha fazla maç gerekir.
+- **🆕 v2 — Monte Carlo anlamlılık (her şut ~ Bernoulli(xg), 20k tekrar):**
+  - **Oyuncu:** xG'yi aşan 28 aday içinde "şansı gerçekten aşan" (anlamlı) **yalnızca 1**:
+    Mbappé (p=0.06). J. Álvarez (p=0.20), Morata (p=0.14) dahil herkes **kendi %90 şans bandının
+    içinde**. Under tarafında (Lautaro 0/2.12 dahil) **0** anlamlı.
+  - **Turnuva geneli:** +14.1 収支 bile **anlamlı değil** (p=0.18; %95 sim aralığı [118, 158]
+    gözlenen 152'yi içeriyor). "En iyiler olduğu için %10 aştı" görünümü, xG modelinin kendi
+    rastgeleliğiyle açıklanabiliyor.
+- **Kalıcılık:** Grup 1-şut-başı 収支 ile eleme turu 収支 korelasyonu **r ≈ 0.04 (p=0.87, n=16)**
+  → neredeyse sıfır; grupta en çok "bitiren" grup elemede ortalamaya çöktü (+0.096 → +0.009).
+- **Sonuç:** Tek turnuvalık finishing 収支'nin büyük kısmı **şans/küçük örneklem varyansı** —
+  artık hem **entity-bazlı anlamlılık** hem **kalıcılık** ile gösteriliyor. xG, şut *kalitesini*
+  ölçmede güvenilir; "bitiricilik"i kalıcı beceri saymak için çok daha fazla maç gerekir.
 
 > **Spor-arası bağ:** Beyzbolun xwOBA farkı ve futbolun finishing 収支'si **şans-baskın
 > ve ortalamaya dönüyor**; basketbolun "şut yapma" becerisi ise **kısmen kalıcı**. Aynı
@@ -67,8 +73,8 @@ ardı eder). xG yayınlanınca 2022 ile birebir aynı analize güncellenmeli.*
 football/
 ├── 2022 (xG'li) — StatsBomb
 │   ├── 01_fetch_shots.py   # Tüm şutları çek (PK serisi hariç) → data/wc2022_*.csv
-│   ├── 02_analyze.py       # npxG 収支 + kalıcılık + grafik → fig/fig1-4, results.json
-│   └── 03_report.py        # → report/football_xg_report.pdf
+│   ├── 02_analyze.py       # npxG 収支 + Monte Carlo anlamlılık + kalıcılık → fig1-4,9,10, results.json
+│   └── 03_report.py        # → report/football_xg_report.pdf (7 sayfa)
 ├── 2026 (xG'siz) — FBref
 │   ├── 04_fetch_2026.py    # FBref'ten sonuç/şut/SoT çek → data/wc2026_*.csv
 │   ├── 05_analyze_2026.py  # çansa yaratma×bitiricilik + başarı korelasyonu → fig/fig5-8
@@ -130,7 +136,11 @@ indirir (ilk çalıştırmada otomatik).
    PK serisi (`period 5`) **ve** maç-içi penaltılar (`type == 'Penalty'`) çıkarıldı →
    analiz açık-oyun + serbest vuruş şutları (npxG) üzerinde.
 2. **Metrik:** 収支 = npG − npxG (oyuncu/takım). Pozitif = xG üstünde bitirdi.
-3. **Kalıcılık testi (2022):** Eleme turuna kalan 16 takım için grup 1-şut-başı 収支 vs
+3. **🆕 Monte Carlo anlamlılık (2022):** Her oyuncu/takım/turnuva için, o birime ait şutları
+   kendi xG'leriyle Bernoulli deneyi olarak 20,000 kez simüle edip gözlenen 収支'nin "xG modelinin
+   şansı" ile ne kadar olası olduğunu test eder (çift-taraflı p, %90 "şans bandı"). fig9 (turnuva)
+   + fig10 (oyuncu bantları).
+4. **Kalıcılık testi (2022):** Eleme turuna kalan 16 takım için grup 1-şut-başı 収支 vs
    eleme 1-şut-başı 収支 korelasyonu + tercile (üçlü grup) ortalamaya dönüş analizi.
 4. **2026 (xG'siz):** çansa yaratma (SoT/maç) ve bitiricilik (SoT dönüşümü) ayrı ayrı,
    turnuva ilerlemesiyle (GL=1 … şampiyon=7) Spearman ρ korelasyonu. Bitiricilik "収支"
@@ -146,9 +156,10 @@ indirir (ilk çalıştırmada otomatik).
 
 ## 🚀 Olası Geliştirmeler
 
+- ✅ **(v2'de yapıldı)** Oyuncu/takım/turnuva bazında Monte Carlo anlamlılık testi
+  (収支 şansı aşıyor mu?) — 28 oyuncudan yalnız 1'i anlamlı çıktı.
 - Post-shot xG (xGOT) ile "gerçek bitiricilik"i ayırma (ücretli veri gerekir).
-- Çok turnuvalı / lig-sezonu birikimiyle kalıcılığı yeniden ölçme (örneklem büyütme).
-- Şut konumu ısı haritaları ve xG modelinin şut-tipine göre kırılımı.
+- Çok turnuvalı birikimle (EURO2024, Copa2024) kalıcılığı yeniden ölçme (örneklem büyütme).
 
 ---
 *Spor Analitiği Portfolyosu · Futbol modülü · Veri: StatsBomb Open Data*

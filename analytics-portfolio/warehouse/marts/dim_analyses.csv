@@ -1,12 +1,12 @@
 analysis_id,sport,analysis,technique,data_source,is_signature
-1,baseball,xwOBA luck/regression,"expected stats, out-of-sample validation",Statcast/pybaseball,0
+1,baseball,xwOBA luck/regression,multi-season regression-to-mean + bootstrap CI,Statcast/pybaseball,0
 2,baseball,Bat tracking 2026,swing speed vs power/contact,Baseball Savant,0
 3,baseball,Pitcher ERA vs xERA,luck/regression,Baseball Savant,0
 4,baseball,Pitch arsenal,whiff/stuff by pitch type,Baseball Savant,0
 5,baseball,Plate discipline,chase & contact,Statcast,0
 6,baseball,Fielding OAA,outs above average (defense),Baseball Savant,0
 7,baseball,wOBA forecast [SIGNATURE],"walk-forward CV, PA-weighted, aging, pred-interval",Statcast/pybaseball,1
-8,basketball,eFG shot quality,expected vs actual eFG,nba_api,0
+8,basketball,eFG shot quality,"expected vs actual eFG, multi-season persistence + CI",nba_api,0
 9,basketball,Lakers on/off,lineup efficiency splits,nba_api,0
 10,basketball,Lakers shot profile,zone offense/defense,nba_api,0
 11,basketball,Alperen Sengun deep-dive,"percentiles, on/off, comps",nba_api,0
@@ -16,7 +16,7 @@ analysis_id,sport,analysis,technique,data_source,is_signature
 15,basketball,Kyoto Hannaryz (B.League),team efficiency,RealGM,0
 16,basketball,Clutch reputation vs reality,clutch volume x efficiency,nba_api,0
 17,basketball,Aging curves,"delta method, 12 seasons",nba_api,0
-18,football,WC2022 xG finishing,G-xG skill vs luck,StatsBomb,0
+18,football,WC2022 xG finishing,"G-xG skill vs luck, Monte Carlo significance",StatsBomb,0
 19,football,WC2026 chance creation,creation x finishing,FBref,0
 20,football,EURO2024 goals,goal structure,StatsBomb,0
 21,football,Galatasaray 2025-26,SL vs UCL + Osimhen on/off,FBref,0
