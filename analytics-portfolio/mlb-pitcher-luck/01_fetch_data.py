@@ -9,13 +9,14 @@ Sources (free, public):
   - pybaseball statcast_pitcher_exitvelo_barrels (2026): brl_percent (barrel% allowed),
     ev95percent (hard-hit% allowed), avg_hit_speed — the contact-quality skill behind xERA.
 """
-import os, io, warnings
+import os, io, time, warnings
 warnings.filterwarnings("ignore")
 import requests
 import pandas as pd
 from pybaseball import statcast_pitcher_exitvelo_barrels
 
 YEAR = 2026
+MULTI_YEARS = [2021, 2022, 2023, 2024, 2025, 2026]   # for multi-season ERA↔xERA regression
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 os.makedirs(DATA, exist_ok=True)
@@ -35,7 +36,24 @@ def main():
     bb = statcast_pitcher_exitvelo_barrels(YEAR, minBBE=50)
     bb.to_csv(os.path.join(DATA, "pitcher_exitvelo_2026.csv"), index=False, encoding="utf-8-sig")
     print(f"exitvelo/barrels (pitchers): {bb.shape}")
-    print("Done — saved 2 CSVs.")
+
+    # multi-season expected-stats (era / xera) for regression-to-the-mean of ERA-xERA
+    frames = []
+    for yr in MULTI_YEARS:
+        u = ("https://baseballsavant.mlb.com/leaderboard/expected_statistics?type=pitcher"
+             "&year=%d&position=&team=&filterType=bip&min=100&csv=true" % yr)
+        try:
+            rr = requests.get(u, headers=UA, timeout=90); rr.raise_for_status()
+            fx = pd.read_csv(io.StringIO(rr.text)); fx["year"] = yr
+            frames.append(fx[["player_id", "year", "pa", "era", "xera", "woba", "est_woba"]])
+            print(f"  {yr}: {len(fx)} pitchers")
+        except Exception as ex:
+            print(f"  {yr} failed: {type(ex).__name__}")
+        time.sleep(1.0)
+    multi = pd.concat(frames, ignore_index=True)
+    multi.to_csv(os.path.join(DATA, "pitcher_expected_multi.csv"), index=False, encoding="utf-8-sig")
+    print(f"multi-season expected-stats: {multi.shape} ({multi['year'].nunique()} seasons)")
+    print("Done — saved 3 CSVs.")
 
 
 if __name__ == "__main__":

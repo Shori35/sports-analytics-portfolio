@@ -1,9 +1,17 @@
-# ⚾ MLB 2026 — Atıcı Şans & Regresyon (ERA vs xERA)
+# ⚾ MLB (v2) — Atıcı Şans & Regresyon (ERA vs xERA) + Çok-Sezon Doğrulama
 
 Portfolyonun beyzbol modülüne **atıcı** tarafını ekleyen analiz (önceki ikisi vurucuydu).
 Portfolyonun "beklenen vs gerçek / ortalamaya dönüş" temasını atıcılara taşır:
 **ERA, şansa (BABIP, sıralama, strand-rate) çok bağlıdır; xERA (beklenen ERA) izin verilen
 top-kalitesinden hesaplanır ve gerçek beceriye daha yakındır.** ERA−xERA farkı = şans.
+
+### 🆕 v2 güçlendirmesi — çok-sezon regresyon-to-mean (2021-2026)
+Tek sezonun "şanslı/şanssız" etiketi doğruysa, sapma ertesi yıl kaybolmalı. 2021-2026'nın tüm
+ardışık çiftlerini (555 çift, ≥300 batter-faced) toplayıp doğruladım:
+- **ERA−xERA sapmasının ~%98'i ertesi yıl kayboluyor** (regresyon eğimi **−0.98**, bootstrap
+  95%CI [−1.13, −0.83]). Neredeyse **saf şans** — vurucu wOBA sapmasından (~%78) bile daha uçucu.
+- **xERA (r=0.35) ertesi yıl ERA'yı ERA'nın kendisinden (r=0.24) daha iyi öngörüyor.**
+- 5 sezon-çiftinin hepsinde güçlü negatif eğim (−0.76 … −1.30) → yapısal, tesadüf değil.
 
 > **Konu:** Hangi atıcılar "şanslı" (ERA'sı xERA'dan çok iyi → yükselmesi bekleniyor) veya
 > "şanssız" (ERA >> xERA → düzelmesi bekleniyor)? Ve kim gerçekten iyi (en düşük xERA)?
@@ -28,9 +36,9 @@ top-kalitesinden hesaplanır ve gerçek beceriye daha yakındır.** ERA−xERA f
 
 ```
 mlb-pitcher-luck/
-├── 01_fetch_data.py   # Savant expected-stats (pitcher, xERA) + pybaseball exitvelo → data/
-├── 02_analyze.py      # ERA-xERA şans + gerçek-elit + sürücü → fig/, results_pitcher.json
-├── 03_report.py       # → report/mlb_pitcher_luck_report.pdf (5 sayfa Japonca)
+├── 01_fetch_data.py   # Savant expected-stats (2026 + 2021-26 çok-sezon) + pybaseball exitvelo → data/
+├── 02_analyze.py      # ERA-xERA şans + gerçek-elit + çok-sezon regresyon (fig5) → results_pitcher.json
+├── 03_report.py       # → report/mlb_pitcher_luck_report.pdf (6 bölüm Japonca)
 ├── data/ · fig/ · report/ · README.md · SOURCES.md
 ```
 

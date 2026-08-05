@@ -19,6 +19,14 @@
 - **Yükseklik:** alçak (z<1.33) / yüksek (z≥1.33). 6 bölge = yatay × yükseklik.
 - **Gol oranı:** ilgili bölgede gol / toplam. **İsabet:** y∈[36,44] & z≤2.67.
 
+## 🆕 v2: Anlamlılık (bu fark gerçek mi?)
+- **Wilson %95 CI:** her zone gol oranına binom güven aralığı (küçük n'e sağlam; normal yaklaşımdan iyi).
+  Bir zone'un CI'sı genel orandan (%68) ayrıksa "gerçekten farklı" denir.
+- **Lojistik regresyon** (`statsmodels`, goal ~ yüksek + merkez): yükseklik ve merkez etkisi için
+  odds ratio + %95 CI + p. "Yüksek" OR=2.26 (p=0.011, anlamlı); "merkez" OR=1.2 (p=0.67, anlamsız).
+- **Global χ² bağımsızlık testi:** 6-zone × gol tablosu → yerleşim genelde önemli mi (p=0.019, evet).
+- **2-örneklem oran testi:** shootout vs maç-içi gol oranı farkı (z-testi) → p=0.69 (anlamsız).
+
 ## Önemli Sınırlar
 - Varış noktası, topun **ulaştığı** yerdir — kıcının **niyeti** değil (auta giden şut = sapmış niyet).
   Dolayısıyla "nereye nişan alındı" değil "nereye gitti" ölçülür.

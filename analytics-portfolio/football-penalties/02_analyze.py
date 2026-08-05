@@ -5,9 +5,12 @@ Where do players aim penalties, and which placements score? We map every penalty
 in the goal (y = side, z = height), split the goal into zones, and compute conversion per zone.
 Outputs fig/*.png + data/results_pen.json.
 """
-import os, json
+import os, json, warnings
+warnings.filterwarnings("ignore")
 import numpy as np
 import pandas as pd
+from scipy import stats
+import statsmodels.formula.api as smf
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -49,6 +52,47 @@ so = d[d["shootout"] == 1]["goal"].mean(); ig = d[d["shootout"] == 0]["goal"].me
 zt = d.groupby("zone").agg(n=("goal", "size"), rate=("goal", "mean")).reset_index()
 zt = zt[zt["n"] >= 12].sort_values("rate", ascending=False)
 
+
+# ---- (v2) is placement REAL? Wilson CIs + logistic model + global chi-square ----
+def wilson(k, n, z=1.96):
+    if n == 0:
+        return (0.0, 0.0)
+    p = k / n; den = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / den
+    h = z * np.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / den
+    return (max(0.0, c - h), min(1.0, c + h))
+
+
+zone_ci = d.groupby("zone").agg(n=("goal", "size"), scored=("goal", "sum")).reset_index()
+zone_ci["rate"] = zone_ci["scored"] / zone_ci["n"]
+zone_ci = zone_ci[zone_ci["n"] >= 12].copy()
+zone_ci[["lo", "hi"]] = zone_ci.apply(lambda r: pd.Series(wilson(r["scored"], r["n"])), axis=1)
+zone_ci = zone_ci.sort_values("rate", ascending=False).reset_index(drop=True)
+
+# logistic: does aiming HIGH help / CENTER hurt, beyond chance?
+d["high"] = (d["height"] == "高").astype(int)
+d["center"] = (d["side"] == "中央").astype(int)
+logit = smf.logit("goal ~ high + center", data=d).fit(disp=0)
+
+
+def orci(name):
+    return {"or": round(float(np.exp(logit.params[name])), 2),
+            "ci": [round(float(np.exp(logit.conf_int().loc[name, 0])), 2),
+                   round(float(np.exp(logit.conf_int().loc[name, 1])), 2)],
+            "p": round(float(logit.pvalues[name]), 4)}
+
+
+# global test: does the 6-zone split matter at all?
+ct = pd.crosstab(d["zone"], d["goal"])
+chi2, p_chi, dof, _ = stats.chi2_contingency(ct)
+# 2-proportion z-test: shootout vs in-game
+so_k, so_n = int(d[d["shootout"] == 1]["goal"].sum()), int((d["shootout"] == 1).sum())
+ig_k, ig_n = int(d[d["shootout"] == 0]["goal"].sum()), int((d["shootout"] == 0).sum())
+pp = (so_k + ig_k) / (so_n + ig_n)
+se_pp = np.sqrt(pp * (1 - pp) * (1 / so_n + 1 / ig_n))
+z_so = (so_k / so_n - ig_k / ig_n) / se_pp
+p_so = float(2 * (1 - stats.norm.cdf(abs(z_so))))
+
 res = {
     "n": int(len(d)), "n_goals": int(d["goal"].sum()), "conv": round(float(overall), 3),
     "on_frame_pct": round(float(on_frame), 3),
@@ -57,6 +101,12 @@ res = {
     "zone_best": zt.head(3).to_dict("records"), "zone_worst": zt.tail(3).to_dict("records"),
     "side_share": {s: round(float((d["side"] == s).mean()), 3) for s in ["左", "中央", "右"]},
     "height_share": {h: round(float((d["height"] == h).mean()), 3) for h in ["低", "高"]},
+    "or_high": orci("high"), "or_center": orci("center"),
+    "chi2": {"chi2": round(float(chi2), 2), "p": round(float(p_chi), 4), "dof": int(dof)},
+    "shootout_vs_ingame": {"so": round(so_k / so_n, 3), "ig": round(ig_k / ig_n, 3),
+                           "p": round(p_so, 4), "sig": bool(p_so < 0.05)},
+    "zone_ci": zone_ci.assign(lo=zone_ci["lo"].round(3), hi=zone_ci["hi"].round(3),
+                              rate=zone_ci["rate"].round(3))[["zone", "n", "rate", "lo", "hi"]].to_dict("records"),
 }
 with open(os.path.join(DATA, "results_pen.json"), "w", encoding="utf-8") as f:
     json.dump(res, f, ensure_ascii=False, indent=2, default=str)
@@ -115,8 +165,29 @@ ax.set_title("③ 着弾点の密度 ―― キッカーはどこを狙うか\n"
              "左右の下隅に集中（低く隅を突くのが定石）", fontsize=12)
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig3_density.png"), dpi=150, bbox_inches="tight"); plt.close()
 
+# ---- fig4 (NEW): zone conversion with Wilson 95% CI + logistic effects ----
+zc = res["zone_ci"][::-1]   # ascending for horizontal bars (best on top)
+fig, ax = plt.subplots(figsize=(9.4, 5.4))
+ys = range(len(zc))
+for y, r in zip(ys, zc):
+    lo, hi, rate = r["lo"], r["hi"], r["rate"]
+    col = GREEN if lo > overall else (RED if hi < overall else GREY)
+    ax.plot([lo * 100, hi * 100], [y, y], color=col, lw=3, solid_capstyle="round")
+    ax.plot(rate * 100, y, "o", color=col, ms=9, zorder=3)
+    ax.text(hi * 100 + 1.5, y, f"{rate*100:.0f}% (n={r['n']})", va="center", fontsize=8.6, color=col)
+ax.axvline(overall * 100, color="#333", lw=1.2, ls="--", label=f"全体 {overall*100:.0f}%")
+ax.set_yticks(list(ys)); ax.set_yticklabels([r["zone"] for r in zc], fontsize=11)
+ax.set_xlabel("決定率（%）＋ Wilson 95%信頼区間 ―― 区間が全体線を外れて初めて『有意』")
+oh, oc = res["or_high"], res["or_center"]
+ax.set_title(f"④ どのコースが本当に入るか（有意性）\n"
+             f"高め：OR {oh['or']}×（p={oh['p']:.3f}{'有意' if oh['p']<0.05 else '非有意'}）／"
+             f"中央：OR {oc['or']}×（p={oc['p']:.3f}{'有意' if oc['p']<0.05 else '非有意'}）／全体χ² p={res['chi2']['p']:.3f}",
+             fontsize=11)
+ax.legend(fontsize=9, loc="lower right"); ax.margins(x=0.16)
+plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig4_significance.png"), dpi=150, bbox_inches="tight"); plt.close()
+
 print(f"penalties {len(d)} | conv {overall*100:.0f}% | on-frame {on_frame*100:.0f}%")
-print(f"shootout {so*100:.0f}% ({res['n_shootout']}) vs in-game {ig*100:.0f}% ({res['n_ingame']})")
-print("side share:", res["side_share"], "| height:", res["height_share"])
-print("best zones:", [(r["zone"], round(r["rate"], 2), r["n"]) for r in res["zone_best"]])
-print("Charts + results_pen.json written.")
+print(f"shootout {so*100:.0f}% ({res['n_shootout']}) vs in-game {ig*100:.0f}% ({res['n_ingame']}) | p={res['shootout_vs_ingame']['p']:.3f}")
+print(f"logit high: OR {oh['or']} p={oh['p']:.3f} | center: OR {oc['or']} p={oc['p']:.3f} | chi2 p={res['chi2']['p']:.3f}")
+print("zone CIs:", [(r["zone"], round(r["rate"],2), round(r["lo"],2), round(r["hi"],2), r["n"]) for r in res["zone_ci"]])
+print("Charts (incl fig4) + results_pen.json written.")

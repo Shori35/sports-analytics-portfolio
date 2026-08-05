@@ -131,9 +131,57 @@ rr = res["corr_barrel_xera"]
 ax.set_title(f"④ 打球の質（被バレル%）が xERA を決める\nr = {rr['r']:.2f}", fontsize=12)
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig4_driver.png"), dpi=150, bbox_inches="tight"); plt.close()
 
+# ================================================================ (v2) MULTI-SEASON regression-to-mean
+# Does the ERA-xERA gap actually reverse next year? Pool all 2021-2026 consecutive pairs and fit
+# delta_ERA = slope * gap. A slope near -1 means ~the whole luck gap is given back next season.
+ms = pd.read_csv(os.path.join(DATA, "pitcher_expected_multi.csv"))
+ms = ms[ms["pa"] >= 300].copy(); ms["gap"] = ms["era"] - ms["xera"]
+_nx = ms[["player_id", "year", "era"]].rename(columns={"year": "yp", "era": "era_next"}); _nx["yp"] -= 1
+mp = ms.merge(_nx, left_on=["player_id", "year"], right_on=["player_id", "yp"], how="inner")
+mp["delta"] = mp["era_next"] - mp["era"]
+gaparr, deltarr = mp["gap"].values, mp["delta"].values
+slope = float(np.polyfit(gaparr, deltarr, 1)[0]); rgd = float(np.corrcoef(gaparr, deltarr)[0, 1])
+r_era_next = float(np.corrcoef(mp["era"], mp["era_next"])[0, 1])
+r_xera_next = float(np.corrcoef(mp["xera"], mp["era_next"])[0, 1])
+_rng = np.random.default_rng(42); _B = 10000
+_bs = np.array([np.polyfit(gaparr[s], deltarr[s], 1)[0]
+                for s in (_rng.integers(0, len(mp), len(mp)) for _ in range(_B))])
+sl_ci = [round(float(np.percentile(_bs, 2.5)), 3), round(float(np.percentile(_bs, 97.5)), 3)]
+per = [{"pair": f"{int(T)}→{int(T) + 1}", "n": int(len(g)),
+        "slope": round(float(np.polyfit(g["gap"], g["delta"], 1)[0]), 3)} for T, g in mp.groupby("year")]
+res["multiseason"] = {"n": int(len(mp)), "min_pa": 300, "slope": round(slope, 3), "slope_ci": sl_ci,
+                      "r_gap_delta": round(rgd, 3), "pct_reversed": int(round(-slope * 100)),
+                      "r_era_next": round(r_era_next, 3), "r_xera_next": round(r_xera_next, 3),
+                      "per_season": per}
+
+# fig5: multi-season regression-to-mean (pooled scatter + xERA-beats-ERA prediction)
+MS = res["multiseason"]
+fig, axes = plt.subplots(1, 2, figsize=(11, 4.7))
+axes[0].scatter(mp["gap"], mp["delta"], s=12, c=GREY, alpha=0.4, edgecolors="none")
+b1, b0 = np.polyfit(gaparr, deltarr, 1)
+xs2 = np.linspace(gaparr.min(), gaparr.max(), 50)
+axes[0].plot(xs2, b0 + b1 * xs2, color=RED, lw=2.1,
+             label=f"傾き {MS['slope']:.2f} [{MS['slope_ci'][0]:.2f}, {MS['slope_ci'][1]:.2f}]")
+axes[0].axhline(0, color="#333", lw=0.7, ls="--"); axes[0].axvline(0, color="#333", lw=0.7, ls="--")
+axes[0].set_xlabel("その年の ERA − xERA（＋＝不運）"); axes[0].set_ylabel("翌年の ERA 変化")
+axes[0].set_title(f"運の {MS['pct_reversed']}% は翌年に消える（{MS['n']}対, 2021-2026）", fontsize=11)
+axes[0].legend(fontsize=9, loc="upper right"); axes[0].grid(True, alpha=0.2)
+axes[1].bar(["今季ERA", "今季xERA"], [MS["r_era_next"], MS["r_xera_next"]], color=[GREY, NAVY], width=0.6)
+for i, v in enumerate([MS["r_era_next"], MS["r_xera_next"]]):
+    axes[1].text(i, v + 0.008, f"{v:.2f}", ha="center", fontsize=11, fontweight="bold")
+axes[1].set_ylabel("翌年ERAとの相関（高いほど予測的）")
+axes[1].set_ylim(0, max(MS["r_era_next"], MS["r_xera_next"]) * 1.25)
+axes[1].set_title("翌年ERAをよく当てるのは xERA（実力）", fontsize=11)
+for sp in ("top", "right"):
+    axes[1].spines[sp].set_visible(False)
+fig.suptitle("⑤ 検証：ERA−xERA の乖離はほぼ全て平均回帰（運）―― xERAが翌年をより予測", fontsize=12.5, y=1.03)
+plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig5_multiseason.png"), dpi=150, bbox_inches="tight"); plt.close()
+
 with open(os.path.join(DATA, "results_pitcher.json"), "w", encoding="utf-8") as f:
     json.dump(res, f, ensure_ascii=False, indent=2, default=str)
 
+print(f"MULTI-SEASON: {MS['n']} pairs | slope {MS['slope']} {MS['slope_ci']} -> {MS['pct_reversed']}% reversed | r(ERA→)={MS['r_era_next']} r(xERA→)={MS['r_xera_next']}")
+print("  per-season slopes:", [(p["pair"], p["slope"]) for p in per])
 print("mean|ERA-xERA|:", res["mean_abs_diff"])
 print("corr barrel~xera:", res["corr_barrel_xera"], "| xwoba~xera:", res["corr_xwoba_xera"])
 print("LUCKY (regress up):", [(r["short"], r["era"], r["xera"], r["diff"]) for r in res["lucky"][:5]])

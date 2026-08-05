@@ -1,22 +1,22 @@
 {
-  "n": 366,
-  "n_qual": 257,
+  "n": 362,
+  "n_qual": 262,
   "min_bip": 120,
   "mean_abs_diff": 0.76,
   "corr_barrel_xera": {
-    "r": 0.595,
+    "r": 0.603,
     "p": 0.0,
-    "n": 366
+    "n": 362
   },
   "corr_hardhit_xera": {
-    "r": 0.516,
+    "r": 0.51,
     "p": 0.0,
-    "n": 366
+    "n": 362
   },
   "corr_xwoba_xera": {
     "r": 0.991,
     "p": 0.0,
-    "n": 366
+    "n": 362
   },
   "lucky": [
     {
@@ -28,60 +28,60 @@
       "brl_percent": 13.9
     },
     {
+      "short": "Bieber",
+      "era": 5.11,
+      "xera": 7.45,
+      "diff": -2.342,
+      "est_woba": 0.404,
+      "brl_percent": 10.9
+    },
+    {
       "short": "Rodriguez",
       "era": 2.48,
-      "xera": 4.8,
-      "diff": -2.32,
+      "xera": 4.81,
+      "diff": -2.33,
       "est_woba": 0.336,
       "brl_percent": 8.8
     },
     {
       "short": "Kelly",
-      "era": 4.86,
-      "xera": 7.17,
-      "diff": -2.313,
+      "era": 5.04,
+      "xera": 7.18,
+      "diff": -2.142,
       "est_woba": 0.398,
       "brl_percent": 13.5
     },
     {
       "short": "Graceffo",
-      "era": 3.15,
-      "xera": 5.27,
-      "diff": -2.123,
-      "est_woba": 0.35,
+      "era": 3.04,
+      "xera": 5.1,
+      "diff": -2.064,
+      "est_woba": 0.345,
       "brl_percent": 10.9
     },
     {
       "short": "McGreevy",
-      "era": 3.57,
-      "xera": 5.66,
-      "diff": -2.091,
-      "est_woba": 0.361,
+      "era": 3.59,
+      "xera": 5.63,
+      "diff": -2.04,
+      "est_woba": 0.36,
       "brl_percent": 10.4
     },
     {
       "short": "Vásquez",
       "era": 4.45,
-      "xera": 6.48,
-      "diff": -2.027,
+      "xera": 6.49,
+      "diff": -2.037,
       "est_woba": 0.382,
       "brl_percent": 11.7
     },
     {
       "short": "Gómez",
-      "era": 3.26,
-      "xera": 5.07,
-      "diff": -1.808,
-      "est_woba": 0.344,
+      "era": 3.42,
+      "xera": 5.24,
+      "diff": -1.82,
+      "est_woba": 0.349,
       "brl_percent": 9.2
-    },
-    {
-      "short": "Martinez",
-      "era": 2.77,
-      "xera": 4.58,
-      "diff": -1.807,
-      "est_woba": 0.329,
-      "brl_percent": 7.4
     }
   ],
   "unlucky": [
@@ -94,20 +94,20 @@
       "brl_percent": 13.0
     },
     {
-      "short": "Sterner",
-      "era": 6.12,
-      "xera": 3.53,
-      "diff": 2.587,
-      "est_woba": 0.292,
-      "brl_percent": 9.2
+      "short": "Perkins",
+      "era": 6.72,
+      "xera": 4.02,
+      "diff": 2.699,
+      "est_woba": 0.31,
+      "brl_percent": 7.3
     },
     {
-      "short": "Perkins",
-      "era": 6.45,
-      "xera": 4.05,
-      "diff": 2.404,
-      "est_woba": 0.311,
-      "brl_percent": 7.3
+      "short": "Sterner",
+      "era": 6.12,
+      "xera": 3.54,
+      "diff": 2.577,
+      "est_woba": 0.292,
+      "brl_percent": 9.2
     },
     {
       "short": "Johnson",
@@ -120,18 +120,10 @@
     {
       "short": "Lopez",
       "era": 5.79,
-      "xera": 3.72,
-      "diff": 2.066,
-      "est_woba": 0.299,
+      "xera": 3.69,
+      "diff": 2.096,
+      "est_woba": 0.298,
       "brl_percent": 4.5
-    },
-    {
-      "short": "Canning",
-      "era": 6.65,
-      "xera": 4.83,
-      "diff": 1.816,
-      "est_woba": 0.337,
-      "brl_percent": 10.2
     },
     {
       "short": "Paddack",
@@ -142,46 +134,62 @@
       "brl_percent": 8.3
     },
     {
-      "short": "Freeland",
-      "era": 7.34,
-      "xera": 5.63,
-      "diff": 1.709,
-      "est_woba": 0.36,
-      "brl_percent": 11.4
+      "short": "Canning",
+      "era": 6.58,
+      "xera": 4.84,
+      "diff": 1.742,
+      "est_woba": 0.337,
+      "brl_percent": 10.2
+    },
+    {
+      "short": "Myers",
+      "era": 6.26,
+      "xera": 4.68,
+      "diff": 1.581,
+      "est_woba": 0.332,
+      "brl_percent": 5.9
     }
   ],
   "talent": [
     {
       "short": "Misiorowski",
-      "era": 1.57,
-      "xera": 1.96,
-      "diff": -0.385,
-      "est_woba": 0.218,
+      "era": 1.63,
+      "xera": 1.91,
+      "diff": -0.28,
+      "est_woba": 0.215,
       "brl_percent": 3.0
     },
     {
       "short": "Varland",
-      "era": 0.96,
-      "xera": 2.09,
-      "diff": -1.126,
-      "est_woba": 0.225,
+      "era": 1.11,
+      "xera": 2.2,
+      "diff": -1.088,
+      "est_woba": 0.231,
       "brl_percent": 2.4
     },
     {
       "short": "Taylor",
-      "era": 2.47,
-      "xera": 2.35,
-      "diff": 0.12,
-      "est_woba": 0.239,
+      "era": 2.4,
+      "xera": 2.33,
+      "diff": 0.066,
+      "est_woba": 0.238,
       "brl_percent": 7.1
     },
     {
       "short": "Rodriguez",
-      "era": 2.28,
-      "xera": 2.41,
-      "diff": -0.128,
-      "est_woba": 0.242,
+      "era": 2.44,
+      "xera": 2.35,
+      "diff": 0.088,
+      "est_woba": 0.239,
       "brl_percent": 3.0
+    },
+    {
+      "short": "Fried",
+      "era": 3.12,
+      "xera": 2.39,
+      "diff": 0.73,
+      "est_woba": 0.241,
+      "brl_percent": 1.6
     },
     {
       "short": "Latz",
@@ -192,36 +200,28 @@
       "brl_percent": 5.8
     },
     {
-      "short": "Fried",
-      "era": 3.23,
-      "xera": 2.51,
-      "diff": 0.72,
-      "est_woba": 0.247,
-      "brl_percent": 1.6
-    },
-    {
       "short": "Morejon",
-      "era": 3.14,
-      "xera": 2.59,
-      "diff": 0.55,
-      "est_woba": 0.251,
+      "era": 3.0,
+      "xera": 2.49,
+      "diff": 0.51,
+      "est_woba": 0.246,
       "brl_percent": 1.9
     },
     {
-      "short": "Okert",
-      "era": 2.19,
-      "xera": 2.63,
-      "diff": -0.436,
-      "est_woba": 0.253,
-      "brl_percent": 4.4
+      "short": "Wheeler",
+      "era": 2.49,
+      "xera": 2.59,
+      "diff": -0.104,
+      "est_woba": 0.251,
+      "brl_percent": 6.0
     },
     {
-      "short": "Wheeler",
-      "era": 2.53,
-      "xera": 2.65,
-      "diff": -0.116,
-      "est_woba": 0.254,
-      "brl_percent": 6.0
+      "short": "Rogers",
+      "era": 1.62,
+      "xera": 2.63,
+      "diff": -1.01,
+      "est_woba": 0.253,
+      "brl_percent": 1.3
     },
     {
       "short": "Miller",
@@ -231,5 +231,45 @@
       "est_woba": 0.255,
       "brl_percent": 6.1
     }
-  ]
+  ],
+  "multiseason": {
+    "n": 555,
+    "min_pa": 300,
+    "slope": -0.976,
+    "slope_ci": [
+      -1.126,
+      -0.829
+    ],
+    "r_gap_delta": -0.502,
+    "pct_reversed": 98,
+    "r_era_next": 0.238,
+    "r_xera_next": 0.35,
+    "per_season": [
+      {
+        "pair": "2021→2022",
+        "n": 121,
+        "slope": -0.964
+      },
+      {
+        "pair": "2022→2023",
+        "n": 113,
+        "slope": -1.303
+      },
+      {
+        "pair": "2023→2024",
+        "n": 119,
+        "slope": -0.91
+      },
+      {
+        "pair": "2024→2025",
+        "n": 106,
+        "slope": -0.76
+      },
+      {
+        "pair": "2025→2026",
+        "n": 96,
+        "slope": -0.952
+      }
+    ]
+  }
 }

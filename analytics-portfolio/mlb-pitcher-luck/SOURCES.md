@@ -16,6 +16,15 @@ veriyor (FanGraphs sayfa yapısı değişikliği). Bu yüzden analiz **Statcast-
 ERA vs **xERA** (Baseball Savant). xERA, izin verilen top-kalitesinden (被 exit velo/açı)
 türetilen beklenen ERA'dır.
 
+## 🆕 v2: Çok-Sezon Regresyon-to-Mean (2021-2026)
+- **Ek veri:** aynı Savant leaderboard'u 2021-2026 için (min=100) çekilir →
+  `data/pitcher_expected_multi.csv` (2,554 atıcı-sezon).
+- **Çiftler:** her ardışık sezon (≥300 batter-faced) `gap_N = ERA−xERA`, `Δ = ERA_{N+1}−ERA_N`.
+  555 çift, 5 sezon-çifti.
+- **Regresyon eğimi (Δ ~ gap):** ~−1 ise sapmanın tamamı ertesi yıl geri döner. Sonuç −0.98
+  (bootstrap 95%CI [−1.13, −0.83], 10,000 tekrar) → **~%98 geri dönüş = neredeyse saf şans**.
+- **Öngörü kıyası:** r(ERA_N, ERA_{N+1})=0.24 vs r(xERA_N, ERA_{N+1})=0.35 → xERA daha öngörülü.
+
 ## Metrik / Tanımlar
 - **xERA (期待ERA):** İzin verilen top-kalitesine dayalı beklenen ERA. Şansı (BABIP,
   sıralama, strand-rate) dışlar → gerçek beceriye yakın.
@@ -34,9 +43,11 @@ türetilen beklenen ERA'dır.
 |-------|--------|
 | `data/pitcher_expected_2026.csv` | Savant expected-stats (ERA/xERA/xwOBA), 366 atıcı |
 | `data/pitcher_exitvelo_2026.csv` | 被barrel%/被hard-hit% (pybaseball) |
-| `data/results_pitcher.json` | Şans/elit listeleri + korelasyonlar |
+| `data/pitcher_expected_multi.csv` | 🆕 2021-2026 ERA/xERA (çok-sezon regresyon için) |
+| `data/results_pitcher.json` | Şans/elit listeleri + korelasyonlar + multiseason |
 | `fig/fig1-4_*.png` | ERA-xERA haritası, şans/şanssız, gerçek-elit, sürücü |
-| `report/mlb_pitcher_luck_report.pdf` | ✅ Japonca rapor (5 sayfa) |
+| `fig/fig5_multiseason.png` | 🆕 çok-sezon regresyon-to-mean + xERA öngörü kıyası |
+| `report/mlb_pitcher_luck_report.pdf` | ✅ Japonca rapor (6 bölüm) |
 
 ## Sınırlamalar
 xERA top-kalitesi temelli; sıralama/savunma/park/sakatlık tam yansımaz; 2026 **sezon ortası**;

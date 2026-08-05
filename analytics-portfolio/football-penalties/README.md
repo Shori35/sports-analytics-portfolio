@@ -1,16 +1,23 @@
-# ⚽🥅 Penalty Placement & Conversion (Spatial)
+# ⚽🥅 Penalty Placement & Conversion (v2) — Mekansal + Anlamlılık
 
 Penaltı 1'e 1 psikolojik savaştır; **nereye nişan alındığı** sonucu büyük ölçüde belirler. Bu
 analiz 5 turnuvadan 272 penaltının **kaledeki varış noktasını** (yatay × yükseklik) mekansal
-olarak haritalar ve bölgeye göre gol oranını hesaplar. (Mekansal analiz tekniği.)
+olarak haritalar ve bölgeye göre gol oranını hesaplar.
+
+### 🆕 v2 güçlendirmesi — "bu fark gerçek mi?"
+Zone gol oranları çekici ama her zone'da n küçük (13-103). Hangi farkın gerçek olduğunu test ettim:
+- **Wilson %95 CI** her zone'a → sadece **sol-üst köşe** (%89) güven aralığı genel çizgiyi (%68)
+  net aşıyor; diğer zone farkları örtüşüyor (küçük örneklem).
+- **Lojistik regresyon** (goal ~ yüksek + merkez): **yükseğe nişan almak anlamlı** (OR **2.26**,
+  95%CI [1.21, 4.24], p=0.011) → gol oddsunu ~2 katına çıkarıyor. Global χ² p=0.019 (yerleşim önemli).
+- **Çürütülen aşırı-yorumlar:** "merkez kötü" (OR 1.2, p=0.67) ve "shootout baskısı düşürür"
+  (%67 vs %69, p=0.69) **istatistiksel olarak desteklenmiyor**.
 
 ## 📌 Ana Bulgular
-- **Genel gol oranı %68, isabet %94.** Seri (shootout) %67 ile maç-içi %69 neredeyse aynı.
-- **Kıcı köşe & alçak tercih ediliyor:** yatayda sol %48 / sağ %41'e karşı **merkez sadece %11**;
-  yükseklikte alçak %71. Kalecinin ulaşamadığı köşe standart taktik.
-- **En çok gol: üst köşe** (sol-üst %89) — kaleci neredeyse ulaşamaz (ama direkten kaçırma riski).
-- **Merkez az seçiliyor ama etkili:** merkez-alçak gol oranı yüksek (kaleci zıpladığı için), fakat
-  az deneniyor → "ortayı tutturmak cesaret ister" psikolojisi.
+- **Genel gol oranı %68, isabet %94.** Seri (%67) ile maç-içi (%69) farkı **anlamlı değil** (p=0.69).
+- **Kıcı köşe & alçak tercih ediliyor:** merkez sadece %11 seçiliyor; alçak %71.
+- **Yüksek = anlamlı avantaj** (OR 2.26, p=0.011); sol-üst köşe %89 tek başına anlamlı üstün.
+- **"Merkez kötü" kanıtlanamıyor:** az seçiliyor ama gol oranı düşüklüğü örneklem gürültüsü içinde.
 
 ## 📂 Çalıştırma
 ```
@@ -23,8 +30,10 @@ olarak haritalar ve bölgeye göre gol oranını hesaplar. (Mekansal analiz tekn
 1. **fig1_placement** — kale çerçevesinde varış noktaları (yeşil gol / kırmızı kurtarış / gri auta).
 2. **fig2_zone_conversion** — 6 bölgeye göre gol oranı ısı haritası.
 3. **fig3_density** — varış noktası yoğunluğu (hexbin) — nereye nişan alınıyor.
+4. **fig4_significance** 🆕 — zone gol oranları + Wilson %95 CI + lojistik (yüksek/merkez) + χ².
 
 ## ⚠️ Sınırlamalar
 Varış noktası topun ulaştığı yerdir, kıcının **niyeti** değil (kaçıran = nişan sapmış). Kalecinin
 zıpladığı yön / kıcının ayak tercihi kırılımı sınırlı. Seri ve maç-içi penaltılar birleştirildi
-(psikolojik bağlam farklı olabilir). Yön sabit-kamera referansı. *Detay: SOURCES.md*
+(fark anlamsız çıktı ama psikolojik bağlam farklı olabilir). Yön sabit-kamera referansı.
+*Detay: SOURCES.md*

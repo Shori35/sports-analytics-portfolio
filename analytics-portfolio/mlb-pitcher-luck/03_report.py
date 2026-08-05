@@ -134,6 +134,13 @@ def build_pdf(res, sans, serif):
         f"● <b>真の実力トップ（xERA最小）：</b>{tal[0]['short']}・{tal[1]['short']}・"
         f"{tal[2]['short']} ら。<b>xERAは被バレル%と強く連動</b>"
         f"（r = {cb['r']:.2f}）＝ハードコンタクトを防ぐ力が実力の核。", BULLET))
+    _ms = res.get("multiseason")
+    if _ms:
+        P(Paragraph(
+            f"● <b>【複数シーズンで検証済み】</b>2021-2026の全連続対（{_ms['n']}対）で、"
+            f"ERA−xERAの乖離は翌年<b>約{_ms['pct_reversed']}%が消える</b>"
+            f"（傾き {_ms['slope']} [{_ms['slope_ci'][0]}, {_ms['slope_ci'][1]}]）＝ほぼ純粋な運。"
+            f"翌年ERAの予測も xERA(r={_ms['r_xera_next']}) が ERA(r={_ms['r_era_next']}) を上回る。", BULLET))
     P(Spacer(1, 5))
     P(Paragraph("表1：回帰ウォッチ（幸運＝反動注意 ／ 不運＝買い時）", H2))
     P(watch_table(res, sans))
@@ -174,7 +181,25 @@ def build_pdf(res, sans, serif):
     P(Paragraph(
         "xERAは許した打球の質（被バレル％・被ハードヒット％）から算出されるため、"
         "運（打球の並び・守備・球場）を除いた<b>投手自身の抑止力</b>を反映する。", BODY))
-    P(Paragraph("5. 結論", H2))
+    # ---- multi-season validation (v2) ----
+    if _ms:
+        P(PageBreak())
+        P(Paragraph("5. 検証：乖離は本当に平均回帰するか（2021-2026）", H2))
+        P(Paragraph(
+            "単一シーズンの『幸運/不運』判定が正しいなら、乖離は翌年に消えるはず。そこで"
+            f"<b>2021-2026の全連続シーズン対</b>（両季300打者以上、{_ms['n']}対）をプールし、"
+            "『今季の乖離 → 翌年ERA変化』を推定した。", BODY))
+        P(img(os.path.join(FIG, "fig5_multiseason.png"), 175))
+        P(Paragraph("図5：左＝今季ERA−xERA と翌年ERA変化（回帰直線）。右＝翌年ERAとの相関（ERA vs xERA）。", CAP))
+        P(Paragraph(
+            f"● <b>乖離はほぼ全て運：</b>回帰の傾きは <b>{_ms['slope']}</b> "
+            f"[{_ms['slope_ci'][0]}, {_ms['slope_ci'][1]}]（ブートストラップ95%CI）＝乖離の"
+            f"<b>約{_ms['pct_reversed']}%が翌年に消える</b>。打者のwOBA乖離（約78%回帰）より"
+            "さらに運の比率が高く、投手のERAは特に当てにならない。", BULLET))
+        P(Paragraph(
+            f"● <b>xERAが翌年をより予測：</b>翌年ERAとの相関は xERA {_ms['r_xera_next']} > ERA {_ms['r_era_next']}。"
+            "5対すべてで傾きは強い負（-0.76〜-1.30）＝単年の偶然でなく毎年繰り返される構造。", BULLET))
+    P(Paragraph("6. 結論", H2))
     P(Paragraph(
         "● ERAの乖離（平均±0.76）は運。ERAが実力を過大/過小評価している投手を"
         "xERAで見抜ける。", BULLET))
@@ -191,8 +216,10 @@ def build_pdf(res, sans, serif):
         "● xERAは打球の質ベースで、配球の並び・守備力・球場・故障は完全には織り込まない。"
         "2026年は<b>シーズン途中</b>のため確定値ではない。乖離は相関・記述であり因果ではない。<br/>"
         "● リーダーボードは十分な打球数の投手に限定（bip≥120）。先発/救援を区別していない。<br/>"
-        "● データ：Baseball Savant 期待統計リーダーボード（xERA）＋ pybaseball"
-        "（statcast_pitcher_exitvelo_barrels）、2026。<br/>"
+        "● 検証（第5章）は Savant 期待統計を2021-2026で取得し、両季300打者以上の連続対を"
+        "プール（傾きはブートストラップ10,000反復のCI）。<br/>"
+        "● データ：Baseball Savant 期待統計リーダーボード（xERA, 2021-2026）＋ pybaseball"
+        "（statcast_pitcher_exitvelo_barrels, 2026）。<br/>"
         "● 生成コード：01_fetch_data.py → 02_analyze.py → 03_report.py。保存CSVから再現可能。", SMALL))
 
     doc.build(story)

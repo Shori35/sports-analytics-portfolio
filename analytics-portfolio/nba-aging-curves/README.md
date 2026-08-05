@@ -1,18 +1,25 @@
-# 🏀 NBA Aging Curves — Delta Method (2013-14 → 2024-25)
+# 🏀 NBA Aging Curves (v2) — Delta Method + Bootstrap CI (2013-14 → 2024-25)
 
 Oyuncular kaç yaşında zirveye çıkıp nasıl geriliyor? Yaşa göre basit ortalama **yanıltıcıdır**
 (ileri yaşta sadece iyi oyuncular kalır = hayatta kalma yanlılığı). Bu analiz **delta method**
 ile (aynı oyuncunun "bir sonraki sezona göre farkı"nı yaşa göre ortalayıp kümüle eder) bu
 yanlılığı azaltarak yaş-performans ilişkisini tahmin eder.
 
+### 🆕 v2 güçlendirmesi — belirsizlik
+Zirve yaşı tek bir sayı olarak verilmişti; oysa tahmindir. **Oyuncu-bazlı cluster bootstrap**
+(1500 tekrar) ile zirve yaşına **%95 CI** ve eğriye **güven bandı** eklendi:
+- **Toplam zirve 26 yaş, CI [25, 28]** — "20'li ortalar" güvenle söylenebilir.
+- **"Hacim erken, verim geç" bir EĞİLİM ama kanıtlanmış değil:** TS%'in sayıdan geç zirve
+  yapması p=0.069 → anlamlılık eşiğine ulaşmıyor (TS% zirve CI'sı geniş [27, 33]). Dürüst okuma.
+
 ## 📌 Ana Bulgular
-- **Toplam üretkenlik zirvesi ~26 yaş:** impact/36 (sayı+rib+asist+top çalma+blok−top kaybı)
-  20'li yaşların başında hızla yükselir, ~26'da tepe yapar.
-- **"Hacim erken, verim geç":** Sayı hacmi ~26'da (fiziksel), TS% verimi ~27'de zirve — ve
-  verim 30'lu yaşların başına dek yüksek kalır (teknik/tecrübe).
-- **Düşüş hızlanır:** Zirve sonrası gerileme yavaş başlar, 30 yaşından sonra ivmelenir.
-- **Uygulama:** Çok yıllık sözleşme/takas değerlendirmesinde oyuncunun yaşını bu eğriye koyup
-  "kalan değer"i tahmin etmek standart yaklaşımdır.
+- **Toplam üretkenlik zirvesi 26 yaş [CI 25-28]:** impact/36 20'li yaşların başında hızla
+  yükselir, 20'li ortalarda tepe yapar (bootstrap CI ile).
+- **"Hacim erken, verim geç" (eğilim):** Sayı hacmi ~26 [25-27], TS% verimi ~27 [27-33] — yön
+  bu ama fark istatistiksel olarak kesin değil (p=0.069).
+- **Düşüş hızlanır:** Zirve sonrası gerileme 30 yaşından sonra ivmelenir.
+- **Uygulama:** Çok yıllık sözleşme/takas değerlendirmesinde yaşı bu eğriye koyup "kalan değer"i
+  (belirsizliğiyle) tahmin etmek standart yaklaşımdır.
 
 ## 📂 Çalıştırma
 ```
@@ -29,4 +36,5 @@ yanlılığı azaltarak yaş-performans ilişkisini tahmin eder.
 ## ⚠️ Sınırlamalar
 Delta method hayatta kalma yanlılığını azaltır ama tamamen yok etmez (gerileyen oyuncu ertesi
 yıl eşiği tutmayıp çiftten düşer → düşüşü hafife alabilir). Her sezon ≥500 dk rotasyon oyuncusu;
-her yaş ≥20 çift. impact/36 basit box bileşimidir (pozisyon/savunma kalitesi yok). *Detay: SOURCES.md*
+her yaş ≥20 çift. CI'lar oyuncu-bazlı cluster bootstrap ile. impact/36 basit box bileşimidir
+(pozisyon/savunma kalitesi yok). *Detay: SOURCES.md*

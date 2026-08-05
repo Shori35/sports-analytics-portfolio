@@ -16,6 +16,14 @@ alt gruptur, dolayısıyla ortalama yükselir. Delta method bunu düzeltir:
 - Filtre: her sezon **≥500 dakika** (rotasyon oyuncusu); her yaş kutusu **≥20 çift**.
 - 3,155 ardışık-sezon çifti, 987 oyuncu, yaş aralığı 19-36.
 
+## 🆕 v2: Zirve Yaşına Belirsizlik (Cluster Bootstrap)
+- **Oyuncu-bazlı cluster bootstrap** (1500 tekrar): oyuncular yerine konarak (aynı oyuncunun tüm
+  çiftleri birlikte) yeniden örneklenir → her örnekte eğri ve zirve yaşı yeniden hesaplanır.
+  Bağımsız gözlem birimi = oyuncu (çift değil), bu yüzden CI aşırı-dar çıkmaz.
+- Çıktı: zirve yaşı **%95 CI** (composite [25,28], PTS/36 [25,27], TS% [27,33]) + eğriye güven bandı.
+- **Zirve-farkı testi:** TS% zirvesinin PTS/36'dan geç olma olasılığı bootstrap dağılımından
+  tek-taraflı p=0.069 → "efficiency geç zirve yapar" eğilimi anlamlılık eşiğine ulaşmıyor.
+
 ## Metrik Tanımları
 - **impact/36:** `(PTS + REB + AST + STL + BLK − TOV) / MIN × 36` — şeffaf, basit box katkısı.
 - **PTS/36:** sayı hacmi (fiziksel yetenek vekili).
