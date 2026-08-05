@@ -45,6 +45,95 @@
       "net": 8.2
     }
   },
+  "similar": [
+    {
+      "name": "Scottie Barnes",
+      "dist": 1.54,
+      "PTS": 18.1,
+      "AST": 5.9,
+      "REB": 7.5,
+      "USG_PCT": 0.226,
+      "AST_PCT": 0.255,
+      "TS_PCT": 0.577
+    },
+    {
+      "name": "Cooper Flagg",
+      "dist": 1.71,
+      "PTS": 21.0,
+      "AST": 4.5,
+      "REB": 6.7,
+      "USG_PCT": 0.264,
+      "AST_PCT": 0.212,
+      "TS_PCT": 0.548
+    },
+    {
+      "name": "LeBron James",
+      "dist": 2.01,
+      "PTS": 20.9,
+      "AST": 7.2,
+      "REB": 6.1,
+      "USG_PCT": 0.262,
+      "AST_PCT": 0.338,
+      "TS_PCT": 0.594
+    },
+    {
+      "name": "Jalen Johnson",
+      "dist": 2.06,
+      "PTS": 22.5,
+      "AST": 7.9,
+      "REB": 10.3,
+      "USG_PCT": 0.264,
+      "AST_PCT": 0.325,
+      "TS_PCT": 0.581
+    },
+    {
+      "name": "Paolo Banchero",
+      "dist": 2.11,
+      "PTS": 22.2,
+      "AST": 5.2,
+      "REB": 8.4,
+      "USG_PCT": 0.274,
+      "AST_PCT": 0.235,
+      "TS_PCT": 0.566
+    },
+    {
+      "name": "Deni Avdija",
+      "dist": 2.29,
+      "PTS": 24.2,
+      "AST": 6.7,
+      "REB": 6.9,
+      "USG_PCT": 0.285,
+      "AST_PCT": 0.316,
+      "TS_PCT": 0.6
+    }
+  ],
+  "profile_ci": {
+    "得点": {
+      "pct_lo": 72,
+      "pct_hi": 86
+    },
+    "アシスト": {
+      "pct_lo": 83,
+      "pct_hi": 92
+    },
+    "リバウンド": {
+      "pct_lo": 88,
+      "pct_hi": 94
+    },
+    "スティール": {
+      "pct_lo": 48,
+      "pct_hi": 91
+    },
+    "ブロック": {
+      "pct_lo": 82,
+      "pct_hi": 94
+    },
+    "TS%": {
+      "pct_lo": 7,
+      "pct_hi": 69
+    }
+  },
+  "n_games": 72,
   "sengun": {
     "pts": 20.4,
     "ast": 6.2,

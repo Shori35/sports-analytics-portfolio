@@ -99,8 +99,12 @@ def build(res, sans, serif):
         f"{tt[1]['team']}・{tt[2]['team']}が続く。優勝した{tt[0]['team']}が最も効果的に"
         "ボールを前進させたことと整合する。", BULLET))
     P(Paragraph(
-        "● <b>前進の『型』は分かれる：</b>クロースやエリクセンは<b>パス</b>で、"
-        "ムバッペやドクは<b>ドリブル運び</b>でxTを稼ぐ ―― 同じ貢献量でもスタイルが異なる。", BULLET))
+        "● <b>前進の『型』は分かれる：</b>クロースは<b>パス</b>で、"
+        "ヤマルやデンベレは<b>ドリブル運び</b>でxTを稼ぐ ―― 同じ貢献量でもスタイルが異なる。", BULLET))
+    P(Paragraph(
+        f"● <b>【検証済み】xTは現実を捉える：</b>チームの総xTは実際の <b>xG と r = {res['validation']['r_xg']}</b>、"
+        f"<b>得点と r = {res['validation']['r_goals']}</b>（{res['validation']['n_teams']}チーム）で強く相関。"
+        "ただし個人ランキングは単一大会では不確実で、上位陣の95%信頼区間は大きく重なる（順位を過信しない）。", BULLET))
     P(Spacer(1, 5))
     P(Paragraph("表1：総xT 上位10（EURO 2024, パス＋運び）", H2))
     P(player_table())
@@ -113,19 +117,35 @@ def build(res, sans, serif):
     P(Paragraph(
         "自陣ではボールを持っても得点期待はごく低く、相手PA内に近づくほど急激に価値が高まる。"
         "この非線形な価値勾配こそがxTの核心で、『どこへボールを動かしたか』を点数化できる。", BODY))
-    P(Paragraph("2. ボールを危険地帯へ運ぶ貢献（総xT）", H2))
+    P(Paragraph("2. ボールを危険地帯へ運ぶ貢献（総xT ＋ 95%信頼区間）", H2))
     P(img(os.path.join(FIG, "fig2_top_players.png"), 165))
-    P(Paragraph("図2：総xT上位15。ゴール／アシストに表れない前進の貢献を含む。", CAP))
+    P(Paragraph("図2：総xT上位15とマッチ・ブートストラップ95%CI（赤ひげ）。区間が重なる選手の順位差は誤差の範囲。", CAP))
+    P(Paragraph(
+        "ヤマルが最高値だが、上位陣の信頼区間は大きく重なる。単一大会（数試合）の個人xTは"
+        "本質的に不確実で、『1位 vs 2位』のような細かい順位差を実力差と読むべきではない ―― "
+        "点推定に不確実性を併記するのは分析者の基本姿勢である。", BODY))
 
     P(PageBreak())
     P(Paragraph("3. 前進のスタイル：パス型 vs ドリブル運び型", H2))
-    P(img(os.path.join(FIG, "fig3_pass_vs_carry.png"), 168))
+    P(img(os.path.join(FIG, "fig3_pass_vs_carry.png"), 165))
     P(Paragraph("図3：総xTのパス／ボール運び内訳。緑=パス、金=運び。", CAP))
     P(Paragraph(
-        "同じ総xTでも、その中身は選手ごとに大きく異なる。深い位置から縦パスで刺す司令塔型と、"
-        "自らボールを運んで前進するドリブラー型 ―― xTはこの<b>役割の違い</b>まで映し出す。"
-        "スカウティングでは、チームに不足している『型』を補う視点で読める。", BODY))
-    P(Paragraph("4. 結論", H2))
+        "同じ総xTでも中身は選手ごとに異なる。深い位置から縦パスで刺す司令塔型と、自らボールを運ぶ"
+        "ドリブラー型 ―― xTはこの<b>役割の違い</b>まで映す。編成では不足する『型』を補う視点で読める。", BODY))
+    P(Paragraph("4. 検証と頑健性：xT は現実を捉えているか", H2))
+    P(img(os.path.join(FIG, "fig4_validation.png"), 170))
+    P(Paragraph("図4：チーム総xT vs 実際の得点（左）と xG（右）。xTが高いチームほど実際に多く得点・創出。", CAP))
+    P(Paragraph(
+        f"モデルの妥当性検証：チームの総xTは実際の <b>xG と r = {res['validation']['r_xg']}</b>（ほぼ線形）、"
+        f"<b>得点と r = {res['validation']['r_goals']}</b> で強く相関した。"
+        "xTが単なる数式でなく<b>現実の得点力を捉えている</b>ことの直接的な証拠である"
+        "（フランスは高xT・低得点＝作ったが決めきれなかった好例）。", BODY))
+    P(img(os.path.join(FIG, "fig5_convergence.png"), 150))
+    P(Paragraph(f"図5：マルコフ反復の収束（対数）。{res['n_iter_conv']}回で最大変化 {res['conv_final']:.1e} まで縮小。", CAP))
+    P(Paragraph(
+        "xTは反復計算で求めるため、<b>解が一意に収束すること</b>を確認した。数十回で変化はほぼ消え、"
+        "得られたサーフェスが安定した推定値であることを示す（手法の健全性）。", BODY))
+    P(Paragraph("5. 結論", H2))
     P(Paragraph(
         "● <b>xTは過程を評価する：</b>ゴール／アシストの手前にある『前進の貢献』を定量化し、"
         "目立たないが重要な選手（後方の配球役など）を可視化する。", BULLET))
@@ -136,10 +156,12 @@ def build(res, sans, serif):
     P(Paragraph("限界とデータ出典", H2))
     P(Paragraph(
         f"● xTは本大会データのみから推定（12×8グリッド、{res['n_shots_used']}本のシュートで区画のシュート価値を"
-        "較正）。サンプルが限られるため区画推定にノイズがある。守備action・パスの難易度・受け手の状況は"
-        "捉えない（ボールの位置遷移ベース）。PK戦（第5ピリオド）は除外。<br/>"
+        "較正）。サンプルが限られるため区画推定にノイズがあり、<b>個人の総xTは信頼区間が広い</b>"
+        "（マッチ・ブートストラップで定量化）。守備action・パスの難易度・受け手の状況は捉えない。"
+        "PK戦（第5ピリオド）は除外。<br/>"
+        "● 検証：チーム総xT ↔ 実得点/xG の相関、および反復の収束で妥当性・健全性を確認。<br/>"
         "● データ：StatsBomb Open Data（competition 55 / season 282, 成功パス＋Carry＋Shot＋ロスト）。"
-        "手法：マルコフ連鎖の反復（shoot / move / possession-lost）。生成：01_fetch → 02_analyze → 03_report。", SMALL))
+        "手法：マルコフ連鎖の反復＋マッチ・ブートストラップCI＋チームレベル検証。生成：01_fetch → 02_analyze → 03_report。", SMALL))
     doc.build(st); return out
 
 

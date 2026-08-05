@@ -335,6 +335,76 @@ ax.set_xlabel("ゴール数（PK・OG除く／ログ集計）")
 ax.set_title("⑥ 得点者：リーグ + CL", fontsize=12); ax.legend(fontsize=9, loc="lower right")
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig6_scorers.png"), dpi=150, bbox_inches="tight"); plt.close()
 
+# ================================================================ (v2) SL vs CL statistical contrast
+# The descriptive gap "domestic king, European reality" needs inference: is each difference REAL,
+# or just noise from only 12 CL matches? Bootstrap 95% CI + permutation test on per-match metrics.
+def per_match(comp):
+    f = fx[comp]; sf = shoot[(comp, "For")].reset_index(drop=True); sa = shoot[(comp, "Against")].reset_index(drop=True)
+    n = min(len(f), len(sf), len(sa))
+    return {"gf": pd.to_numeric(f["GF"], errors="coerce").values[:n],
+            "ga": pd.to_numeric(f["GA"], errors="coerce").values[:n],
+            "poss": pd.to_numeric(f["Poss"], errors="coerce").values[:n],
+            "sh": pd.to_numeric(sf["Sh"], errors="coerce").values[:n],
+            "oppsh": pd.to_numeric(sa["Sh"], errors="coerce").values[:n]}
+
+
+SL = per_match("Süper Lig"); CL = per_match("Champions League")
+POOL = {k: np.concatenate([SL[k], CL[k]]) for k in SL}
+n_sl = len(SL["gf"]); n_cl = len(CL["gf"]); N = n_sl + n_cl
+
+
+def cstat(d, idx, m):
+    if m == "gf_pg":    return d["gf"][idx].mean()
+    if m == "ga_pg":    return d["ga"][idx].mean()
+    if m == "shotdiff": return (d["sh"][idx] - d["oppsh"][idx]).mean()
+    if m == "poss":     return d["poss"][idx].mean()
+    if m == "conv":     return d["gf"][idx].sum() / d["sh"][idx].sum()
+
+
+CMETRICS = [("gf_pg", "得点/試合"), ("shotdiff", "シュート差/試合"), ("conv", "決定率 (G/Sh)"),
+            ("poss", "支配率 (%)"), ("ga_pg", "失点/試合")]
+rng = np.random.default_rng(42); B = 10000
+i_sl = np.arange(n_sl); i_cl = np.arange(n_cl); i_all = np.arange(N)
+contrast = {}
+for m, lab in CMETRICS:
+    obs = cstat(SL, i_sl, m) - cstat(CL, i_cl, m)
+    bs = np.empty(B); pm = np.empty(B)
+    for b in range(B):
+        bs[b] = cstat(SL, rng.integers(0, n_sl, n_sl), m) - cstat(CL, rng.integers(0, n_cl, n_cl), m)
+        sh = rng.permutation(N)
+        pm[b] = cstat(POOL, sh[:n_sl], m) - cstat(POOL, sh[n_sl:], m)
+    lo, hi = np.percentile(bs, [2.5, 97.5])
+    sd = float(bs.std(ddof=1))
+    p = float(np.mean(np.abs(pm) >= abs(obs) - 1e-12))
+    base = cstat(CL, i_cl, m)
+    contrast[m] = {"label": lab, "sl": round(float(cstat(SL, i_sl, m)), 3), "cl": round(float(base), 3),
+                   "diff": round(float(obs), 3), "ci": [round(float(lo), 3), round(float(hi), 3)],
+                   "rel_pct": round(float(obs / base * 100), 1) if base else None,
+                   "z": round(float(obs / sd), 2) if sd else 0.0,
+                   "p": round(p, 4), "sig": bool(lo > 0 or hi < 0)}
+res["contrast"] = {"n_sl": n_sl, "n_cl": n_cl, "B": B, "metrics": contrast}
+
+# fig7: SL vs CL contrast — standardized effect (obs / bootstrap SD) with ±1.96 band + permutation p
+# (relative % breaks down here because some baselines are negative/near-zero, so we standardize.)
+fig, ax = plt.subplots(figsize=(9.8, 5.2))
+ys = np.arange(len(CMETRICS))[::-1]
+ax.axvspan(-1.96, 1.96, color="#e9e9e9", zorder=0, label="偶然の範囲（±1.96）")
+for y, (m, lab) in zip(ys, CMETRICS):
+    c = contrast[m]; z = c["z"]; sig = c["sig"]
+    col = GOLD if sig else GREY
+    ax.plot([z - 1.96, z + 1.96], [y, y], color=col, lw=3, solid_capstyle="round", zorder=2)
+    ax.plot(z, y, "o", color=col, ms=9, zorder=3)
+    side = "left" if z >= 0 else "right"
+    ax.text(z + (2.2 if z >= 0 else -2.2), y, f"リーグ {c['sl']:g} / CL {c['cl']:g}  (p={c['p']:.3f}{'*' if sig else ''})",
+            va="center", ha=side, fontsize=8.3, color=DRED if sig else "#666")
+ax.axvline(0, color="#333", lw=1)
+ax.set_yticks(ys); ax.set_yticklabels([lab for _, lab in CMETRICS], fontsize=10)
+ax.set_xlabel("標準化効果 = (リーグ − CL) / ブートストラップSD  ―― 灰帯の外＝有意（±1.96）")
+ax.set_title(f"⑦ 『国内王者・欧州の現実』は統計的に本物か（リーグ{n_sl}試合 vs CL{n_cl}試合）\n"
+             "シュート差・支配率の低下は有意、得点/失点/決定率は方向は明確だが12試合では未証明", fontsize=11)
+ax.set_xlim(-9, 9); ax.legend(loc="lower right", fontsize=8.5)
+plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig7_contrast.png"), dpi=150, bbox_inches="tight"); plt.close()
+
 with open(os.path.join(DATA, "results_gala.json"), "w", encoding="utf-8") as f:
     json.dump(res, f, ensure_ascii=False, indent=2, default=str)
 
@@ -347,4 +417,8 @@ for c in COMPS:
     print(f"TIMING {c}: scored avg {res['timing'][c]['For']['avg']} late75 {res['timing'][c]['For']['late75']} | "
           f"conceded avg {res['timing'][c]['Against']['avg']}")
 print("SCORERS SL:", list(res["scorers"]["Süper Lig"].items())[:5])
-print("Charts + results_gala.json written.")
+print(f"CONTRAST (SL {n_sl} vs CL {n_cl}):")
+for m, lab in CMETRICS:
+    c = contrast[m]
+    print(f"  {lab:16s} SL={c['sl']} CL={c['cl']} diff={c['diff']:+.3f} ({c['rel_pct']:+.0f}%) CI{c['ci']} p={c['p']:.3f} {'SIG' if c['sig'] else ''}")
+print("Charts (incl fig7 contrast) + results_gala.json written.")

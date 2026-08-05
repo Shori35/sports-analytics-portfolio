@@ -223,14 +223,37 @@ def build_pdf(res, sans, serif):
     P(img(os.path.join(FIG, "fig6_scorers.png"), 165))
     P(Paragraph("図6：得点者（PK・OG除く、ゴールログ集計）。金＝リーグ／臙脂＝UCL。", CAP))
 
+    # ---- PAGE : statistical contrast (v2) ----
+    P(PageBreak())
+    P(Paragraph("8. 統計的検証：リーグ vs UCL の差は本物か", H2))
+    ct = res["contrast"]; cm = ct["metrics"]
+    P(Paragraph(
+        f"『国内王者・欧州の現実』という差は目に見えるが、UCLは<b>わずか{ct['n_cl']}試合</b>。"
+        "各差が実力か、それとも小標本の偶然かを、試合単位のブートストラップ95%信頼区間と"
+        f"並べ替え検定（各{ct['B']:,}反復）で検証した。", BODY))
+    P(img(os.path.join(FIG, "fig7_contrast.png"), 172))
+    P(Paragraph("図7：標準化効果（リーグ−UCL）÷ ブートストラップSD。灰帯（±1.96）の外＝有意（金）。", CAP))
+    P(Paragraph(
+        f"● <b>『支配力』の低下は本物：</b>シュート差（p={cm['shotdiff']['p']:.3f}）と"
+        f"支配率（p={cm['poss']['p']:.3f}）はUCLで<b>有意に低下</b>。ガラタサライは欧州で"
+        "『押し込む』territory を統計的に失っている。", BULLET))
+    P(Paragraph(
+        f"● <b>『結果』の差は未証明：</b>得点（p={cm['gf_pg']['p']:.2f}）・失点（p={cm['ga_pg']['p']:.2f}）・"
+        f"決定率（p={cm['conv']['p']:.2f}）は方向こそUCL不利だが、{ct['n_cl']}試合では有意水準に届かない。"
+        "差はありそうだが『確実』とは言えない。", BULLET))
+    P(Paragraph(
+        "● <b>教訓：</b>目に見える大きな差でも、小標本では偶然と切り分けられないことがある。"
+        "支配は確実に落ち、フィニッシュ・守備の悪化は<b>示唆に留まる</b> ―― これが誠実な読み方だ。", BULLET))
+
     # ---- PAGE 6 : conclusion ----
     P(PageBreak())
-    P(Paragraph("8. 結論", H2))
+    P(Paragraph("9. 結論", H2))
     P(Paragraph(
         "● <b>二面性のシーズン：</b>ガラタサライは国内で圧倒的（得失差"
         f"{res['record'][sl]['gf']-res['record'][sl]['ga']:+d}、"
-        f"シュート差{sd[sl]:+.1f}）だが、UCLでは支配を失い（シュート差{sd[cl]:+.1f}）、"
-        "失点も倍増した。「レベルの壁」が数字で明確に表れている。", BULLET))
+        f"シュート差{sd[sl]:+.1f}）だが、UCLでは支配を<b>有意に</b>失い（シュート差{sd[cl]:+.1f}、"
+        f"p={cm['shotdiff']['p']:.3f}）、結果面の悪化は方向は明確だが小標本で未証明。"
+        "「レベルの壁」は territory で確実、finish では示唆に留まる。", BULLET))
     P(Paragraph(
         "● <b>課題：</b>欧州で勝ち進むには、①相手に許すシュートの抑制（守備の強度）、"
         "②押し込めない相手からの得点創出（決定率の維持）、③失点が集中する時間帯"
@@ -244,7 +267,8 @@ def build_pdf(res, sans, serif):
         "● <b>xG・シュート位置・体の部位のデータは無い</b>（スュペル・リグはFBrefで"
         "Opta系の高度データが未提供）。本分析は実測のシュート・得点・時間・スタイルに"
         "基づく比較であり、チャンスの「質」は評価していない。<br/>"
-        "● 単一シーズン（リーグ34＋UCL12試合）のため、特にUCLはサンプルが小さい。"
+        "● 単一シーズン（リーグ34＋UCL12試合）のため、特にUCLはサンプルが小さい"
+        "（第8章でブートストラップ／並べ替え検定により有意性を明示）。"
         "得点数には相手のオウンゴールを含む（得点者集計では除外）。<br/>"
         "● データ：FBref（Sports Reference）— Galatasaray 2025-26、ユーザーが取得した"
         "CSVエクスポート（fixtures / shooting / misc / standard / goal logs）。<br/>"

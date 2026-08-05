@@ -31,6 +31,16 @@ grid değeri kullanılmadı → tam tekrar üretilebilir):
 - **100-aksiyon başına xT:** verim (hacimden bağımsız).
 - Şut değeri kalibrasyonunda **penaltı seansı (period 5)** hariç tutuldu.
 
+## 🆕 v2: Doğrulama & Belirsizlik
+- **Model doğrulama:** takım toplam xT (moves) ile takımın gerçek **gol** ve **xG** toplamı
+  (shots, attack_team bazında) arasında Pearson korelasyonu → xT'nin dış geçerliliği.
+  Sonuç: r(xT, xG) = 0.93, r(xT, gol) = 0.72 (24 takım).
+- **Bootstrap %95 CI (cluster/maç-bazlı):** her top oyuncunun (maç × xT) matrisi üzerinden,
+  maçlar yerine konarak 3,000 kez yeniden örneklenip toplam xT'nin dağılımı → %2.5–97.5 CI.
+  Maç-bazlı (bağımsız gözlem = maç) olduğu için tek-turnuva belirsizliğini doğru yansıtır.
+- **Yakınsama tanısı:** her iterasyonda `max|Δ xT|` kaydedilir; 80 iterasyonda ~1e-7'ye iner
+  → çözümün tek noktaya yakınsadığı (sabit nokta) gösterilir.
+
 ## Önemli Sınırlar
 - xT sadece 51 maçlık örneklemle kalibre edildi → az veri olan bölgelerde tahmin gürültülüdür.
 - Model top **konum geçişine** dayanır: pasın zorluğunu, baskıyı, alıcının durumunu ölçmez.

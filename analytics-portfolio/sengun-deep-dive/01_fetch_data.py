@@ -7,10 +7,11 @@ comparison, plus Houston's on/off splits (Şengün on vs off court). Cached to d
 import os, time, warnings
 warnings.filterwarnings("ignore")
 import pandas as pd
-from nba_api.stats.endpoints import leaguedashplayerstats, teamplayeronoffdetails
+from nba_api.stats.endpoints import leaguedashplayerstats, teamplayeronoffdetails, playergamelog
 
 SEASON = "2025-26"
 ROX = 1610612745
+SENGUN = 1630578
 HERE = os.path.dirname(os.path.abspath(__file__)); DATA = os.path.join(HERE, "data"); os.makedirs(DATA, exist_ok=True)
 
 
@@ -35,6 +36,14 @@ def main():
         print("on/off frames saved:", oo[1].shape, oo[2].shape)
     except Exception as e:
         print("on/off FAILED:", type(e).__name__, e)
+    time.sleep(1)
+    # Şengün game-by-game log (for bootstrap CI on his season averages / percentiles)
+    try:
+        gl = playergamelog.PlayerGameLog(player_id=SENGUN, season=SEASON).get_data_frames()[0]
+        gl.to_csv(os.path.join(DATA, "sengun_gamelog.csv"), index=False, encoding="utf-8-sig")
+        print("gamelog:", gl.shape)
+    except Exception as e:
+        print("gamelog FAILED:", type(e).__name__, e)
     print("Done.")
 
 

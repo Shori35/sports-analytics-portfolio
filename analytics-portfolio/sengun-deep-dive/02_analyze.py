@@ -64,7 +64,42 @@ def grab(fr):
     return {"off": round(float(r["OFF_RATING"]), 1), "def": round(float(r["DEF_RATING"]), 1), "net": round(float(r["NET_RATING"]), 1)}
 onoff = {"on": grab(onc), "off": grab(offc)}
 
-res = {"profile": prof, "onoff": onoff,
+# ---- (v2 A) DATA-DRIVEN comps: nearest neighbours in standardized profile space ----
+FEATS = ["PTS", "AST", "REB", "STL", "BLK", "USG_PCT", "AST_PCT", "TS_PCT"]
+Xr = reg[FEATS].astype(float)
+mu = Xr.mean(); sd = Xr.std(ddof=0).replace(0, 1)
+Zr = (Xr - mu) / sd
+zs = ((s[FEATS].astype(float) - mu) / sd).values
+dist = np.sqrt(((Zr.values - zs) ** 2).sum(axis=1))
+regd = reg.copy(); regd["dist"] = dist
+sim = regd[regd["PLAYER_ID"] != SENGUN].nsmallest(6, "dist")
+similar = [{"name": r["PLAYER_NAME"], "dist": round(float(r["dist"]), 2),
+            "PTS": round(float(r["PTS"]), 1), "AST": round(float(r["AST"]), 1),
+            "REB": round(float(r["REB"]), 1), "USG_PCT": round(float(r["USG_PCT"]), 3),
+            "AST_PCT": round(float(r["AST_PCT"]), 3), "TS_PCT": round(float(r["TS_PCT"]), 3)}
+           for _, r in sim.iterrows()]
+
+# ---- (v2 B) BOOTSTRAP CI on season averages & percentile ranks (from game log) ----
+gl = pd.read_csv(os.path.join(DATA, "sengun_gamelog.csv"))
+for c in ["PTS", "AST", "REB", "STL", "BLK", "FGA", "FTA"]:
+    gl[c] = pd.to_numeric(gl[c], errors="coerce")
+ng = len(gl); rng = np.random.default_rng(42); Bn = 10000
+BOOT = [("得点", "PTS"), ("アシスト", "AST"), ("リバウンド", "REB"),
+        ("スティール", "STL"), ("ブロック", "BLK"), ("TS%", "TS")]
+regcol = {"PTS": reg["PTS"].values, "AST": reg["AST"].values, "REB": reg["REB"].values,
+          "STL": reg["STL"].values, "BLK": reg["BLK"].values, "TS": reg["TS_PCT"].values}
+bp = {jp: np.empty(Bn) for jp, _ in BOOT}
+for b in range(Bn):
+    g = gl.iloc[rng.integers(0, ng, ng)]
+    v = {"PTS": g["PTS"].mean(), "AST": g["AST"].mean(), "REB": g["REB"].mean(),
+         "STL": g["STL"].mean(), "BLK": g["BLK"].mean(),
+         "TS": g["PTS"].sum() / (2 * (g["FGA"].sum() + 0.44 * g["FTA"].sum()))}
+    for jp, col in BOOT:
+        bp[jp][b] = 100 * (regcol[col] < v[col]).mean()
+prof_ci = {jp: {"pct_lo": round(float(np.percentile(bp[jp], 2.5))),
+                "pct_hi": round(float(np.percentile(bp[jp], 97.5)))} for jp, _ in BOOT}
+
+res = {"profile": prof, "onoff": onoff, "similar": similar, "profile_ci": prof_ci, "n_games": ng,
        "sengun": {"pts": float(s["PTS"]), "ast": float(s["AST"]), "reb": float(s["REB"]),
                   "usg": float(s["USG_PCT"]), "ast_pct": float(s["AST_PCT"]), "ts": float(s["TS_PCT"]),
                   "gp": int(s["GP"]), "min": float(s["MIN"])},
@@ -80,11 +115,17 @@ colors = [RED if p >= 80 else (GOLD if p >= 60 else GREY) for p in pcts]
 ax.barh(range(len(labels)), pcts, color=colors)
 ax.set_yticks(range(len(labels))); ax.set_yticklabels(labels, fontsize=10)
 ax.set_xlim(0, 100); ax.axvline(50, color=GREY, ls="--", lw=0.8, label="リーグ中央値")
+# bootstrap 95% CI (game-log) on percentile rank, for metrics computable from the box score
+for i, jp in enumerate(labels):
+    if jp in prof_ci:
+        lo, hi = prof_ci[jp]["pct_lo"], prof_ci[jp]["pct_hi"]; p = prof[jp]["pct"]
+        ax.errorbar(p, i, xerr=[[max(p - lo, 0)], [max(hi - p, 0)]], fmt="none",
+                    ecolor="#222", elinewidth=1.3, capsize=3, zorder=6)
 for i, (jp, p) in enumerate(zip(labels, pcts)):
-    ax.text(min(p + 1.5, 96), i, f"{p:.0f}%タイル ({prof[jp]['val']:g})", va="center", fontsize=8)
-ax.set_xlabel("パーセンタイル（主力選手内、GP≥40・24分以上）")
+    ax.text(min(p + 2.5, 95), i, f"{p:.0f}%タイル ({prof[jp]['val']:g})", va="center", fontsize=8)
+ax.set_xlabel("パーセンタイル（主力選手内, GP≥40・24分以上）／ ひげ＝試合ログ・ブートストラップ95%CI")
 ax.set_title(f"① シェングンのプロフィール（{res['sengun']['gp']}試合, {res['sengun']['min']:.0f}分）\n"
-             "アシスト/AST%で『ビッグマン離れ』した数値", fontsize=12)
+             "アシスト/AST%で『ビッグマン離れ』した数値（信頼区間付き）", fontsize=12)
 ax.invert_yaxis(); ax.legend(fontsize=8, loc="lower right")
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig1_profile.png"), dpi=150, bbox_inches="tight"); plt.close()
 
@@ -135,6 +176,7 @@ ax.set_title("④ 『高使用×高アシスト』の希少なビッグ（灰＝
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig4_usg_ast.png"), dpi=150, bbox_inches="tight"); plt.close()
 
 print("profile:", {k: (v["val"], v["pct"]) for k, v in prof.items()})
+print("profile_ci (pct):", {k: (v["pct_lo"], v["pct_hi"]) for k, v in prof_ci.items()})
 print("onoff:", onoff)
-print("comparison:", res["comparison"])
+print(f"data-driven comps (n_games={ng}):", [(c["name"], c["dist"]) for c in similar])
 print("Charts + results_sengun.json written.")

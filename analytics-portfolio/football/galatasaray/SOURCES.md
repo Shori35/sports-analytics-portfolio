@@ -28,6 +28,15 @@ ileri verisi bu ligde yok). Dolayısıyla bu analiz **gerçek sayım istatistikl
 (şut, isabet, gol, kart, kros...) **+ gol zamanlaması** (Goal Logs) temellidir;
 chansın "kalitesi" (xG) değerlendirilmemiştir.
 
+## 🆕 v2: SL-vs-UCL İstatistiksel Kontrast
+- **Soru:** "iç sahada kral, Avrupa'da gerçeklik" farkı gerçek mi, yoksa 12 UCL maçının şansı mı?
+- **Yöntem (Osimhen imza projesiyle aynı):** her metrik için maç-bazlı **bootstrap %95 CI**
+  (iki kulvar bağımsız yeniden örneklenir) + **permütasyon testi** (kulvar etiketleri karıştırılıp
+  gözlenen fark ne kadar sıra dışı; 10,000 tekrar). Relatif-% bazı tabanlar negatif/sıfıra yakın
+  olduğu için **standartlaştırılmış etki** (fark ÷ bootstrap SD) ile görselleştirildi (fig7).
+- **Sonuç:** şut farkı (p=0.018) ve top hakimiyeti (p=0.001) UCL'de **anlamlı** düşüyor;
+  gol/yenen/dönüşüm farkları yön olarak UCL aleyhine ama 12 maçla **anlamlı değil**.
+
 ## Metrik Tanımları
 - **Dönüşüm (G/Sh):** gol / şut. **Şut farkı:** kendi şut − rakip şut (maç başı).
 - **Gol zamanlaması:** Goal Logs'taki dakika; 45+X → "45+", 90+X → "90+", >90 → "延長"
@@ -46,7 +55,8 @@ chansın "kalitesi" (xG) değerlendirilmemiştir.
 |-------|--------|
 | `data/results_gala.json` | Hesaplanan tüm sonuçlar (rapor girdisi) |
 | `fig/fig1-6_*.png` | Atak / savunma / şut farkı / zamanlama / stil / golcüler |
-| `report/galatasaray_2025_26_report.pdf` | ✅ Takım analizi — Japonca rapor (6 sayfa) |
+| `fig/fig7_contrast.png` | 🆕 SL-vs-UCL standartlaştırılmış etki + CI/permütasyon (anlamlılık) |
+| `report/galatasaray_2025_26_report.pdf` | ✅ Takım analizi — Japonca rapor (9 bölüm) |
 | `fig/onoff_fig1-4_*.png` | Osimhen on/off grafikleri (takım / sonuç / katkı / zaman çizelgesi) |
 | `data/results_osimhen.json` | Osimhen on/off hesap sonuçları |
 | `report/osimhen_onoff_report.pdf` | ✅ Osimhen ON/OFF — Japonca rapor (4 sayfa) |

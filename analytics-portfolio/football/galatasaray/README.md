@@ -1,8 +1,19 @@
-# 🔴🟡 Galatasaray 2025-26 — Süper Lig vs Şampiyonlar Ligi Analizi
+# 🔴🟡 Galatasaray 2025-26 (v2) — Süper Lig vs Şampiyonlar Ligi Analizi
 
 Futbol modülünün **kulüp analizi** parçası. Aynı takımın **iki farklı sahnede** (iç saha
 ligi vs Avrupa'nın zirvesi) nasıl değiştiğini karşılaştırır: atak, savunma, şut hâkimiyeti,
 **gol zamanlaması**, stil/disiplin ve golcüler — her biri ayrı grafiklerle.
+
+### 🆕 v2 güçlendirmesi — istatistiksel kontrast
+"İç sahada kral, Avrupa'da gerçeklik" farkı **gözle** net ama UCL yalnız 12 maç. Her farkın
+gerçek mi yoksa küçük-örneklem şansı mı olduğunu **maç-bazlı bootstrap %95 CI + permütasyon
+testiyle** (10,000'er tekrar, fig7) sınadım:
+- **Anlamlı düşenler:** şut farkı/maç (p=0.018) ve **top hakimiyeti** (p=0.001) → Gala Avrupa'da
+  "baskı kurma/territory" gücünü **istatistiksel olarak** kaybediyor.
+- **Kanıtlanamayanlar:** gol/maç (p=0.08), yenen/maç (p=0.05), dönüşüm (p=0.28) — yön UCL aleyhine
+  ama 12 maçla anlamlılığa ulaşmıyor. Fark var gibi ama "kesin" değil.
+- **Ders:** büyük görünen fark bile küçük örneklemde şanstan ayrılamayabilir — territory kesin,
+  finish/savunma **yalnız işaret**. (Osimhen imza projesindeki küçük-örneklem dersiyle paralel.)
 
 > **Veri notu:** Veriler **FBref'ten kullanıcının CSV export'larıyla** alındı (StatsBomb
 > J.League/Süper Lig'i kapsamıyor; FBref J1 CAPTCHA veriyordu). **xG / şut konumu / vücut
@@ -49,7 +60,7 @@ Osimhen Süper Lig'de **22 maç oynadı, 12 maç kaçırdı** — bu ayrım "var
 
 ```
 galatasaray/
-├── 12_analyze_galatasaray.py   # 6 FBref export'unu parse + 6 grafik → fig/, results_gala.json
+├── 12_analyze_galatasaray.py   # 6 FBref export'unu parse + 7 grafik (fig7=istatistiksel kontrast) → results_gala.json
 ├── 13_report_galatasaray.py    # → report/galatasaray_2025_26_report.pdf (takım analizi)
 ├── 14_osimhen_onoff.py         # Osimhen var/yok split + 4 grafik → fig/onoff_*, results_osimhen.json
 ├── 15_report_osimhen.py        # → report/osimhen_onoff_report.pdf
@@ -79,7 +90,8 @@ Sané→Osimhen, Yunus→Osimhen, Barış Alper→Yunus. Yaratım **dağınık**
 ## ⚠️ Sınırlamalar
 - **xG / şut konumu / kafa-ayak yok** (Süper Lig FBref'te ileri veriyle kapsanmıyor) →
   chans kalitesi değerlendirilmedi; analiz sayım-istatistiği + zamanlama temelli.
-- Tek sezon; özellikle UCL (12 maç) küçük örneklem. Gol sayıları kendi-kaleye golleri
+- Tek sezon; özellikle UCL (12 maç) küçük örneklem — v2'de bootstrap/permütasyonla anlamlılık
+  açıkça işaretlendi (territory anlamlı, sonuç farkları değil). Gol sayıları kendi-kaleye golleri
   içerir (golcü sıralamasında hariç). Süper Lig kaleci verisi (SoTA) FBref'te eksik.
 
 ---

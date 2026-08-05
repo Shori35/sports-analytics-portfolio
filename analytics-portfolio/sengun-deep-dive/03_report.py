@@ -74,7 +74,26 @@ def build(res, sans, serif):
             ("TOPPADDING", (0, 0), (-1, -1), 3.3), ("BOTTOMPADDING", (0, 0), (-1, -1), 3.3)]))
         return t
 
+    def similar_table():
+        header = ["類似選手（kNN）", "距離", "得点", "アシスト", "リバウンド", "AST%", "TS%"]
+        rows = [header]
+        for r in res.get("similar", [])[:6]:
+            nm = r["name"].split()[-1] if len(r["name"].split()) > 1 else r["name"]
+            rows.append([nm, f"{r['dist']:.2f}", f"{r['PTS']:.1f}", f"{r['AST']:.1f}",
+                         f"{r['REB']:.1f}", f"{r['AST_PCT']*100:.0f}", f"{r['TS_PCT']*100:.0f}"])
+        t = Table(rows, colWidths=[130, 46, 55, 66, 74, 48, 48], repeatRows=1)
+        t.setStyle(TableStyle([
+            ("FONTNAME", (0, 0), (-1, -1), sans), ("FONTSIZE", (0, 0), (-1, -1), 9),
+            ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor(NAVY)), ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+            ("ALIGN", (1, 0), (-1, -1), "CENTER"), ("ALIGN", (0, 0), (0, -1), "LEFT"),
+            ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#f2f2f2")]),
+            ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#ccc")),
+            ("TOPPADDING", (0, 0), (-1, -1), 3.3), ("BOTTOMPADDING", (0, 0), (-1, -1), 3.3)]))
+        return t
+
     s = res["sengun"]; oo = res["onoff"]
+    sims = res.get("similar", [])
+    sim_names = "・".join(c["name"].split()[-1] for c in sims[:4]) if sims else ""
     st = []; P = st.append
     P(Paragraph("アルペレン・シェングン 2025-26 徹底分析", H1))
     P(Paragraph("ヒューストンの司令塔センター ―― 『パスを捌くビッグマン』の価値と伸びしろ", H2))
@@ -95,7 +114,12 @@ def build(res, sans, serif):
         "ガード級。ヨキッチとサボニスの中間に位置する『高使用×高アシスト』の稀少なビッグ。", BULLET))
     P(Paragraph(
         f"● <b>伸びしろ＝効率：</b>TS% {s['ts']*100:.0f}% はリーグ30パーセンタイルと平均以下。"
-        "量とプレーメイクは一流だが、決定効率が次の課題。", BULLET))
+        "量とプレーメイクは一流だが、決定効率が次の課題（ただし試合ログの信頼区間は広い＝不確実）。", BULLET))
+    if sim_names:
+        P(Paragraph(
+            f"● <b>データ駆動の類似像＝『ポイント・フォワード』：</b>プロフィールを標準化した最近傍(kNN)は "
+            f"<b>{sim_names}</b> 型 ―― 伝統的センターより、ボールを持つ大型フォワード群に近い"
+            "（恣意的な比較でなく数値上の隣人）。", BULLET))
     P(Paragraph(
         f"● <b>On/Off（要注意の示唆）：</b>出場時は攻撃が向上（{oo['on']['off']}→ベンチ時{oo['off']['off']}）"
         f"する一方、チームのNetはベンチ時の方が高い（ON {oo['on']['net']:+.1f} / OFF {oo['off']['net']:+.1f}）。"
@@ -105,15 +129,25 @@ def build(res, sans, serif):
     P(cmp_table())
 
     P(PageBreak())
-    P(Paragraph("1. プロフィール（主力内パーセンタイル）", H2))
+    P(Paragraph("1. プロフィール（主力内パーセンタイル ＋ 信頼区間）", H2))
     P(img(os.path.join(FIG, "fig1_profile.png"), 165))
-    P(Paragraph("図1：主力選手内でのパーセンタイル。赤=80以上/金=60-80/灰=それ以下。", CAP))
+    P(Paragraph(f"図1：主力内パーセンタイル。ひげ＝{res.get('n_games', 72)}試合ログのブートストラップ95%CI"
+                "（箱スコアから計算できる指標のみ）。", CAP))
     P(Paragraph(
-        "得点・アシスト・リバウンド・ブロックで軒並み上位。唯一TS%（効率）が中位で、"
-        "『量と多才さ』は一流だが『決定効率』に伸びしろがあることを示す。", BODY))
-    P(Paragraph("2. プレーメイキング・ビッグ比較", H2))
-    P(img(os.path.join(FIG, "fig2_bigs.png"), 175))
-    P(Paragraph("図2：シェングン vs ヨキッチ vs サボニス。各指標は独立軸。", CAP))
+        "得点・アシスト・リバウンド・ブロックは<b>狭い信頼区間で確実に上位</b>。一方 TS%（効率）は"
+        "点推定で30パーセンタイル、しかも区間が広く（不確実だが概ね平均以下）、スティールも不安定。"
+        "『量と多才さ』は堅く一流、『決定効率』が伸びしろ ―― 不確実性まで含めて読む。", BODY))
+    P(Paragraph("2. 類似選手：恣意的比較 vs データ駆動(kNN)", H2))
+    P(img(os.path.join(FIG, "fig2_bigs.png"), 168))
+    P(Paragraph("図2：伝統的な『プレーメイキング・ビッグ』比較（シェングン vs ヨキッチ vs サボニス）。各指標は独立軸。", CAP))
+    P(Paragraph(
+        "上の3人は直感的な比較だが、恣意的でもある。そこで全主力を8指標で標準化し、"
+        "シェングンに<b>数値上最も近い選手（最近傍kNN）</b>を客観的に抽出した（下表）。", BODY))
+    P(Paragraph("表2：データ駆動の類似選手（標準化プロフィールの最近傍）", H2))
+    P(similar_table())
+    P(Paragraph(
+        "興味深いことに、隣人は伝統的センターではなく<b>ボールを持つ大型フォワード</b>（ポイント・フォワード）"
+        "が中心。シェングンの本質が『捌く大型プレーメーカー』であることを、恣意性なく裏づける。", SMALL))
 
     P(PageBreak())
     P(Paragraph("3. 『高使用×高アシスト』の希少性", H2))
@@ -142,10 +176,12 @@ def build(res, sans, serif):
     P(Spacer(1, 4))
     P(Paragraph("限界とデータ出典", H2))
     P(Paragraph(
-        "● パーセンタイルは主力（GP≥40・24分以上、166名）内。On/Offは記述的で、"
-        "併用ラインナップ・相手・サンプルに依存（因果ではない）。単一シーズン。<br/>"
+        "● パーセンタイルは主力（GP≥40・24分以上、166名）内。パーセンタイルの95%CIは"
+        f"シェングンの{res.get('n_games', 72)}試合ログを再標本化（箱スコア由来指標のみ）。"
+        "類似選手は8指標を標準化したユークリッド最近傍。On/Offは記述的で併用・相手・"
+        "サンプルに依存（因果ではない）。単一シーズン。<br/>"
         "● データ：stats.nba.com（nba_api: leaguedashplayerstats Base/Advanced, "
-        "teamplayeronoffdetails）。生成：01_fetch → 02_analyze → 03_report。", SMALL))
+        "teamplayeronoffdetails, playergamelog）。生成：01_fetch → 02_analyze → 03_report。", SMALL))
     doc.build(st); return out
 
 
