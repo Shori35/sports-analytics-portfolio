@@ -104,8 +104,9 @@ def build(res, sans, serif):
         "EPA は高い ―― ディープボール、スキーム、YAC（キャッチ後の獲得）、機動力で"
         "『正確性以上の価値』を生む別タイプのエリート。", BULLET))
     P(Paragraph(
-        "● <b>逆に危険信号：</b>正確性のわりに価値が出ないQB（下振れ残差）は、"
-        "サック・INT・状況の悪さで効率を失っている。伸びしろか、構造的問題かの見極めが必要。", BULLET))
+        "● <b>ただし順位は不確実：</b>EPAランキングのブートストラップ95%CIは広く重なり、"
+        "スプリットハーフ信頼性でも<b>成功率が最も再現的・CPOEは意外に不安定</b> ―― "
+        "細かい順位差を過信せず、幅を持って読むべき（第2・4章）。", BULLET))
     P(Spacer(1, 5))
     P(Paragraph("表1：EPA/ドロップバック 上位10（2025 レギュラーシーズン）", H2))
     P(qb_table())
@@ -120,9 +121,12 @@ def build(res, sans, serif):
         "右上（緑）＝正確かつ高価値の『エリート』。右下（紺）＝正確性は平均以下でも価値を出す"
         "『正確性を超える』タイプ（深投・スキーム・機動力）。左上（金）＝正確だが価値が低い"
         "（安全なチェックダウン中心）。左下（赤）＝不振。", BODY))
-    P(Paragraph("2. 効率ランキング（EPA/ドロップバック）", H2))
+    P(Paragraph("2. 効率ランキング ＋ 信頼区間", H2))
     P(img(os.path.join(FIG, "fig2_epa_rank.png"), 165))
-    P(Paragraph("図2：上位15名。色は図1の象限に対応。", CAP))
+    P(Paragraph("図2：上位15名のEPA/DBとプレー再標本ブートストラップ95%CI。色は図1の象限に対応。", CAP))
+    P(Paragraph(
+        "重要な但し書き：信頼区間は<b>広く、大きく重なる</b>。1シーズン数百プレーのEPAは誤差が大きく、"
+        "『1位 vs 5位』のような細かい順位差を実力差と読むのは危険 ―― ランキングは幅を持って解釈する。", BODY))
 
     P(PageBreak())
     P(Paragraph("3. 『正確性』は『価値』をどれだけ説明するか", H2))
@@ -131,21 +135,35 @@ def build(res, sans, serif):
     P(Paragraph(
         f"回帰の R²={res['r2']} は『正確性が価値の主要因だが、全てではない』ことを示す。"
         "残差（回帰線からの上下）が、そのQBのプレースタイル ―― 深いパス、YAC creation、"
-        "機動力、あるいはサック回避の巧拙 ―― を映す。スカウティングでは"
-        "『EPAが高いのは正確性ゆえか、それとも別の武器ゆえか』を切り分けることが重要。", BODY))
-    P(Paragraph("4. 結論", H2))
+        "機動力、サック回避の巧拙 ―― を映す。", BODY))
+    rl = res["reliability"]
+    P(Paragraph("4. どの指標が『実力』か：シーズン内の再現性", H2))
+    P(img(os.path.join(FIG, "fig4_reliability.png"), 158))
+    P(Paragraph("図4：偶数/奇数プレーで各QBを2分割し、両半分の相関からスプリットハーフ信頼性（Spearman-Brown補正）を算出。", CAP))
+    P(Paragraph(
+        f"どの指標を『実力』として信じるべきか？ プレーを偶数/奇数に分け、同一シーズン内で再現するかを測った。"
+        f"結果は直感に反する：<b>最も安定なのは成功率（{rl['success']['reliability']:.2f}）</b>、EPA/DBは中程度"
+        f"（{rl['EPA/db']['reliability']:.2f}）、そして<b>CPOE は最も不安定（{rl['CPOE']['reliability']:.2f}）</b>。"
+        "『正確性(CPOE)は安定した技術』という通説に反し、単一シーズンのCPOEはノイズが大きく、"
+        "その順位は当てにしづらい ―― <b>指標ごとに信頼度が違う</b>ことを踏まえて読む必要がある。", BODY))
+
+    P(PageBreak())
+    P(Paragraph("5. 結論", H2))
     P(Paragraph(
         "● <b>2軸で見る：</b>EPA（価値）だけでも CPOE（正確性）だけでも不十分。"
-        "両者の位置関係がQBのタイプと持続性を語る。", BULLET))
+        "両者の位置関係がQBのタイプを語る。", BULLET))
     P(Paragraph(
-        "● <b>正確性は再現しやすく、上振れ価値は文脈依存：</b>CPOEが高いQBは安定しやすい。"
-        "一方、正確性を超える価値は武器（深投/機動力）や周囲（OL/WR/スキーム）に依存する点に注意。", BULLET))
+        f"● <b>順位は幅で読む：</b>EPAランキングのCIは広く重なり、成功率が最も再現的"
+        f"（{rl['success']['reliability']:.2f}）でCPOEは意外に不安定（{rl['CPOE']['reliability']:.2f}）。"
+        "点推定の細かい順位差より、幅・再現性を踏まえた評価が実務的。", BULLET))
     P(Spacer(1, 4))
     P(Paragraph("限界とデータ出典", H2))
     P(Paragraph(
         "● ドロップバック＝パス企図＋サック（スクランブルは passer 不記載のため除外）。"
         "対象はレギュラーシーズンで≥{}DBの{}名。EPA/CPOEは nflfastR モデルによる推定値で、"
         "OL・レシーバー・対戦相手・スキームの影響を完全には分離しない（QB個人の純粋な能力ではない）。単一シーズン。<br/>"
+        "● 不確実性：EPA/DBのCIはプレー再標本ブートストラップ（4,000反復）。再現性は偶数/奇数プレー"
+        "分割のスプリットハーフ（Spearman-Brown補正）。<br/>"
         "● データ：nflverse / nfl_data_py（import_pbp_data, {}）。生成：01_fetch → 02_analyze → 03_report。".format(
             res["min_db"], res["n_qual"], res["season"]), SMALL))
     doc.build(st); return out

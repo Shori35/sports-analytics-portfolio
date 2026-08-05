@@ -15,6 +15,7 @@ from matplotlib import font_manager
 from sklearn.preprocessing import StandardScaler
 from sklearn.cluster import KMeans
 from sklearn.decomposition import PCA
+from sklearn.metrics import silhouette_score, adjusted_rand_score
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data"); FIG = os.path.join(HERE, "fig"); os.makedirs(FIG, exist_ok=True)
@@ -82,7 +83,40 @@ def shortnm(n):
     return str(n).split()[-1]
 
 
+# ---- (v2) CLUSTER VALIDITY: optimal-k (silhouette) + bootstrap Jaccard stability ----
+sil_by_k = {}
+for kk in range(2, 11):
+    lab = KMeans(n_clusters=kk, random_state=7, n_init=10).fit_predict(X)
+    sil_by_k[kk] = float(silhouette_score(X, lab))
+best_k = int(max(sil_by_k, key=sil_by_k.get))
+
+rng = np.random.default_rng(42); Bboot = 200
+orig = km.labels_
+stab_sum = np.zeros(K); ari_list = []
+
+
+def jacc(a, b):
+    u = len(a | b)
+    return len(a & b) / u if u else 0.0
+
+
+orig_sets = [set(np.where(orig == c)[0]) for c in range(K)]
+for b in range(Bboot):
+    idx = rng.integers(0, len(df), len(df))
+    kmb = KMeans(n_clusters=K, random_state=b, n_init=5).fit(X[idx])
+    lab_b = kmb.predict(X)                       # bootstrap model's labels for ALL original points
+    ari_list.append(adjusted_rand_score(orig, lab_b))
+    boot_sets = [set(np.where(lab_b == j)[0]) for j in range(K)]
+    for c in range(K):
+        stab_sum[c] += max(jacc(orig_sets[c], bs) for bs in boot_sets)
+stability = (stab_sum / Bboot)                   # per-cluster mean max-Jaccard
+mean_ari = float(np.mean(ari_list))
+sil_K = sil_by_k[K]
+
 res = {"k": K, "n": int(len(df)), "features": FEATS,
+       "validity": {"silhouette_k": {str(kk): round(v, 3) for kk, v in sil_by_k.items()},
+                    "best_k": best_k, "silhouette_at_K": round(sil_K, 3),
+                    "mean_ari_bootstrap": round(mean_ari, 3), "n_boot": Bboot},
        "clusters": {}}
 for c in range(K):
     sub = df[df["cluster"] == c]
@@ -90,6 +124,7 @@ for c in range(K):
     res["clusters"][names[c]] = {
         "size": int(len(sub)),
         "examples": exemplars,
+        "stability": round(float(stability[c]), 3),   # mean max-Jaccard over bootstraps
         "profile": {f: round(float(cent.loc[c, f]), 2) for f in FEATS},
     }
 with open(os.path.join(DATA, "results_arch.json"), "w", encoding="utf-8") as f:
@@ -139,7 +174,32 @@ ax.set_xlabel("選手数"); ax.set_title("③ アーキタイプ別の人数（�
 ax.invert_yaxis()
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig3_sizes.png"), dpi=150, bbox_inches="tight"); plt.close()
 
+# ---- fig4 (NEW): cluster validity — silhouette vs k + per-cluster bootstrap stability ----
+fig, axes = plt.subplots(1, 2, figsize=(11, 4.7))
+ks = sorted(sil_by_k); sv = [sil_by_k[k] for k in ks]
+axes[0].plot(ks, sv, color="#1f3b57", lw=2, marker="o", ms=5)
+axes[0].scatter([K], [sil_by_k[K]], s=140, color="#e07a3f", zorder=5, label=f"採用 K={K}")
+axes[0].scatter([best_k], [sil_by_k[best_k]], s=90, facecolors="none", edgecolors="#2a9d8f", lw=2, label=f"最良 K={best_k}")
+axes[0].set_xlabel("クラスタ数 k"); axes[0].set_ylabel("シルエット係数（高いほど分離良好）")
+axes[0].set_title("クラスタ数の妥当性（シルエット）", fontsize=11)
+axes[0].legend(fontsize=9); axes[0].grid(True, alpha=0.25)
+order = np.argsort(stability)
+labs = [names[c] for c in order]; vals = [stability[c] for c in order]
+cols = ["#2a9d8f" if v >= 0.6 else ("#e0a63f" if v >= 0.5 else "#c0453b") for v in vals]
+axes[1].barh(range(K), vals, color=cols)
+for i, v in enumerate(vals):
+    axes[1].text(v + 0.01, i, f"{v:.2f}", va="center", fontsize=9)
+axes[1].axvline(0.6, color="#333", lw=1, ls="--")
+axes[1].set_yticks(range(K)); axes[1].set_yticklabels(labs, fontsize=8.3)
+axes[1].set_xlim(0, 1); axes[1].set_xlabel("ブートストラップ安定性（平均max-Jaccard, ≥0.6=安定）")
+axes[1].set_title("各アーキタイプの頑健性", fontsize=11)
+fig.suptitle(f"④ クラスタリングの妥当性：K={K} は妥当か、各アーキタイプは頑健か"
+             f"（全体ARI={mean_ari:.2f}, シルエット={sil_K:.2f}）", fontsize=12, y=1.03)
+plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig4_validity.png"), dpi=150, bbox_inches="tight"); plt.close()
+
 print("\narchetype names:", names)
 for c in range(K):
-    print(f"  {names[c]}: {res['clusters'][names[c]]['examples'][:4]}")
-print("Charts + results_arch.json written.")
+    print(f"  {names[c]}: stab={stability[c]:.2f} {res['clusters'][names[c]]['examples'][:3]}")
+print(f"silhouette by k: {({k: round(v,3) for k,v in sil_by_k.items()})}")
+print(f"best k={best_k} | silhouette@K={sil_K:.3f} | mean bootstrap ARI={mean_ari:.3f}")
+print("Charts (incl fig4) + results_arch.json written.")

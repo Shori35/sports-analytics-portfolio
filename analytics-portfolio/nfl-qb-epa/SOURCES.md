@@ -26,6 +26,13 @@
 - Regresyon: `EPA ~ CPOE` (scipy.stats.linregress). R² = isabetin değeri açıklama gücü;
   rezidü = QB'nin isabetinin ötesindeki stil katkısı (derin pas/YAC/mobilite/sack-kaçınma).
 
+## 🆕 v2: Belirsizlik & Güvenilirlik
+- **Bootstrap %95 CI (EPA/DB):** her QB'nin oyunları (play-level) 4,000 kez yeniden örneklenip
+  ortalama EPA dağılımı → %2.5–97.5 CI. Sıralama aralıkları geniş ve örtüşüyor.
+- **Split-half güvenilirlik:** her QB'nin oyunları çift/tek indeksle ikiye bölünür, iki yarının
+  ortalamaları QB'ler arası korele edilir; **Spearman-Brown** ile tam-uzunluk güvenilirliğine düzeltilir.
+  Sonuç: başarı oranı 0.77 > EPA/DB 0.52 > CPOE 0.31. Yani CPOE tek sezonda beklenenden gürültülü.
+
 ## Önemli Sınır: nedensellik değil
 EPA ve CPOE, hücum hattı, alıcılar, rakip savunma ve şemanın etkisini içerir; **saf bireysel
 QB yeteneği değildir**. Tek sezonluk, betimleyici analiz. CPOE isabeti model-temelli tahmindir.

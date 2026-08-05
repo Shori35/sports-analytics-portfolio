@@ -5,6 +5,7 @@
   "calibration_k": 1.97,
   "n_on_target": 412,
   "total_goals": 98,
+  "n_sig": 1,
   "leaders": [
     {
       "short": "Mamardashvili",
@@ -14,7 +15,9 @@
       "exp_goals": 10.54,
       "goals": 8,
       "prevented": 2.54,
-      "save_pct": 77.78
+      "save_pct": 77.78,
+      "p_val": 0.45,
+      "sig": false
     },
     {
       "short": "Maignan",
@@ -24,7 +27,9 @@
       "exp_goals": 4.19,
       "goals": 2,
       "prevented": 2.19,
-      "save_pct": 88.24
+      "save_pct": 88.24,
+      "p_val": 0.25,
+      "sig": false
     },
     {
       "short": "Oblak",
@@ -34,7 +39,9 @@
       "exp_goals": 3.91,
       "goals": 2,
       "prevented": 1.91,
-      "save_pct": 87.5
+      "save_pct": 87.5,
+      "p_val": 0.32,
+      "sig": false
     },
     {
       "short": "Casteels",
@@ -44,7 +51,9 @@
       "exp_goals": 2.36,
       "goals": 1,
       "prevented": 1.36,
-      "save_pct": 93.33
+      "save_pct": 93.33,
+      "p_val": 0.52,
+      "sig": false
     },
     {
       "short": "U. Simón",
@@ -54,7 +63,9 @@
       "exp_goals": 4.02,
       "goals": 3,
       "prevented": 1.02,
-      "save_pct": 81.25
+      "save_pct": 81.25,
+      "p_val": 0.99,
+      "sig": false
     },
     {
       "short": "Dúbravka",
@@ -64,7 +75,9 @@
       "exp_goals": 4.93,
       "goals": 4,
       "prevented": 0.93,
-      "save_pct": 75.0
+      "save_pct": 75.0,
+      "p_val": 0.84,
+      "sig": false
     },
     {
       "short": "Trubin",
@@ -74,7 +87,9 @@
       "exp_goals": 1.71,
       "goals": 1,
       "prevented": 0.71,
-      "save_pct": 88.89
+      "save_pct": 88.89,
+      "p_val": 0.92,
+      "sig": false
     },
     {
       "short": "Staněk",
@@ -84,7 +99,9 @@
       "exp_goals": 3.61,
       "goals": 3,
       "prevented": 0.61,
-      "save_pct": 76.92
+      "save_pct": 76.92,
+      "p_val": 1.0,
+      "sig": false
     }
   ],
   "worst": [
@@ -96,7 +113,9 @@
       "exp_goals": 2.71,
       "goals": 4,
       "prevented": -1.29,
-      "save_pct": 75.0
+      "save_pct": 75.0,
+      "p_val": 0.55,
+      "sig": false
     },
     {
       "short": "Niţă",
@@ -106,7 +125,9 @@
       "exp_goals": 4.57,
       "goals": 6,
       "prevented": -1.43,
-      "save_pct": 71.43
+      "save_pct": 71.43,
+      "p_val": 0.56,
+      "sig": false
     },
     {
       "short": "Livaković",
@@ -116,7 +137,9 @@
       "exp_goals": 4.55,
       "goals": 6,
       "prevented": -1.45,
-      "save_pct": 60.0
+      "save_pct": 60.0,
+      "p_val": 0.5,
+      "sig": false
     },
     {
       "short": "Szczęsny",
@@ -126,7 +149,9 @@
       "exp_goals": 1.43,
       "goals": 4,
       "prevented": -2.57,
-      "save_pct": 66.67
+      "save_pct": 66.67,
+      "p_val": 0.08,
+      "sig": true
     },
     {
       "short": "Gunn",
@@ -136,7 +161,9 @@
       "exp_goals": 3.3,
       "goals": 6,
       "prevented": -2.7,
-      "save_pct": 68.42
+      "save_pct": 68.42,
+      "p_val": 0.15,
+      "sig": false
     }
   ]
 }

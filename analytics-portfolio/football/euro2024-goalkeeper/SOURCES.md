@@ -20,6 +20,15 @@
   kaleciye** göre değerlenir (sıfır-toplamlı, adil sıralama).
 - **Save%:** `1 − gol / isabetli_şut`. **Zorluk:** isabetli şut başına ortalama pre-shot xG.
 
+## 🆕 v2: Monte Carlo Anlamlılık
+- **Soru:** kalecinin önlenen golü şansı aşıyor mu (az şut yiyorlar)?
+- **Yöntem (finishing analiziyle simetrik, savunma tarafı):** her kalecinin karşılaştığı isabetli
+  şutlar, kalibre olasılık `p_i = clip(xg_i·k, 0, 1)` ile **bağımsız Bernoulli** denemesi olarak
+  20,000 kez simüle edilir → yenen gol dağılımı → önlenen gol dağılımı. Gözlenenin dağılımdaki
+  konumundan **çift-taraflı p**, ve **%90 şans bandı** (5.–95. persentil).
+- **Sonuç:** 24 kaleciden yalnız 1'i (Szczęsny, büyük düşük-performans) şansı aşıyor; en iyi
+  GSAA'lar (Mamardashvili +2.5 vb.) şans bandının içinde → sıralama yön gösterir, kanıt değil.
+
 ## Önemli Sınırlar
 - Bu bir **PSxG−gol vekilidir**, gerçek shot-stopping metriği değil: şutun yerleşimini/gücünü
   (PSxG'nin yakaladığı) modellemez, sadece pre-shot zorluğu + kalibrasyon kullanır.

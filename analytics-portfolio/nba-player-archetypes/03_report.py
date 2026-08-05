@@ -94,6 +94,12 @@ def build(res, sans, serif):
     P(Paragraph(
         "● <b>3&Dシューター / セカンダリー・ハンドラー / 守備型ガード（ボールホーク）/ "
         "万能フォワード</b>が残りを構成。役割の棲み分けが明確に現れる。", BULLET))
+    _v = res.get("validity")
+    if _v:
+        P(Paragraph(
+            f"● <b>【妥当性を検証】</b>K={res['k']} はシルエット最良(K={_v['best_k']})より細かいが、"
+            f"<b>6アーキタイプすべてがブートストラップで頑健</b>（安定性 Jaccard ≥0.60、"
+            f"ビッグ0.84・スター0.81が最も明確）。全体ARI={_v['mean_ari_bootstrap']}＝分類は再現的。", BULLET))
     P(Spacer(1, 5))
     P(Paragraph("表1：アーキタイプと代表選手", H2))
     P(arch_table())
@@ -120,8 +126,25 @@ def build(res, sans, serif):
     P(img(os.path.join(FIG, "fig3_sizes.png"), 160))
     P(Paragraph("図3：主力選手内での各アーキタイプの人数。", CAP))
 
+    # ---- validity section (v2) ----
+    if _v:
+        P(PageBreak())
+        P(Paragraph("4. クラスタリングの妥当性検証", H2))
+        P(img(os.path.join(FIG, "fig4_validity.png"), 176))
+        P(Paragraph("図4：左＝クラスタ数kごとのシルエット係数。右＝各アーキタイプのブートストラップ安定性"
+                    "（平均max-Jaccard、≥0.60=安定）。", CAP))
+        P(Paragraph(
+            f"k-meansでは『何個に分けるか』が恣意的になりがちなので、二つの角度で検証した。"
+            f"<b>シルエット係数</b>は最良が K={_v['best_k']} で、採用した K={res['k']} はより細かい"
+            "（＝解釈しやすい粒度を優先した設計判断）。より重要なのは<b>安定性</b>で、"
+            f"選手を{_v['n_boot']}回リサンプルして再クラスタリングした結果、"
+            "<b>6アーキタイプすべてが Jaccard ≥0.60</b>（リムプロテクター0.84・スコアラー0.81が最頑健、"
+            "コンボ型のセカンダリー・ハンドラーが0.60で最も曖昧）。"
+            f"全体の一致度も ARI={_v['mean_ari_bootstrap']} と中程度に安定 ―― "
+            "<b>この分類は偶然の産物でなく再現的</b>である。", BODY))
+
     P(PageBreak())
-    P(Paragraph("4. 結論", H2))
+    P(Paragraph("5. 結論", H2))
     P(Paragraph(
         "● 実データから、ポジションに依らない<b>6つのプレースタイル・アーキタイプ</b>が"
         "自然に浮かび上がる。現代NBAの『ポジションレス』化を定量的に示す。", BULLET))
@@ -134,11 +157,12 @@ def build(res, sans, serif):
     P(Spacer(1, 4))
     P(Paragraph("限界とデータ出典", H2))
     P(Paragraph(
-        "● k=6は解釈性で選択（境界の選手は複数型にまたがる）。特徴量はレート系オフェンス"
-        "＋スティール/ブロックで、守備の詳細（トラッキング）は含まない。主力（GP≥40・15分以上）"
-        "限定、単一シーズン。PCAは9次元の2次元投影。<br/>"
-        "● データ：stats.nba.com（nba_api）。手法：StandardScaler + KMeans + PCA（scikit-learn）。"
-        "生成：01_fetch → 02_analyze → 03_report。", SMALL))
+        "● k=6は解釈性で選択（シルエット最良はk=3、境界の選手は複数型にまたがる）。妥当性は"
+        "シルエットとブートストラップ安定性（平均max-Jaccard, 200反復）＋全体ARIで検証済み。"
+        "特徴量はレート系オフェンス＋スティール/ブロックで、守備の詳細（トラッキング）は含まない。"
+        "主力（GP≥40・15分以上）限定、単一シーズン。PCAは9次元の2次元投影。<br/>"
+        "● データ：stats.nba.com（nba_api）。手法：StandardScaler + KMeans + PCA + シルエット/"
+        "ブートストラップ安定性（scikit-learn）。生成：01_fetch → 02_analyze → 03_report。", SMALL))
     doc.build(st); return out
 
 

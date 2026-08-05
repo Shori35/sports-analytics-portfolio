@@ -10,7 +10,7 @@ analysis_id,sport,analysis,technique,data_source,is_signature
 9,basketball,Lakers on/off,lineup efficiency splits,nba_api,0
 10,basketball,Lakers shot profile,zone offense/defense,nba_api,0
 11,basketball,Alperen Sengun deep-dive,"percentiles+bootstrap CI, kNN comps, on/off",nba_api,0
-12,basketball,Player archetypes,k-means + PCA,nba_api/sklearn,0
+12,basketball,Player archetypes,k-means + PCA + silhouette/bootstrap-stability validity,nba_api/sklearn,0
 13,basketball,Shot selection & 3P,league shot mix trend,nba_api,0
 14,basketball,NBA vs EuroLeague,style comparison,nba_api/euroleague,0
 15,basketball,Kyoto Hannaryz (B.League),team efficiency,RealGM,0
@@ -24,10 +24,10 @@ analysis_id,sport,analysis,technique,data_source,is_signature
 23,football,Spain passing network,ball circulation,StatsBomb,0
 24,football,Baris Alper Yilmaz deep-dive,"career trajectory, assist net",FBref,0
 25,football,EURO2024 xT,expected threat (Markov) + validation + bootstrap CI,StatsBomb,0
-26,football,EURO2024 goalkeeper,goals prevented (GSAA proxy),StatsBomb,0
+26,football,EURO2024 goalkeeper,goals prevented (GSAA) + Monte Carlo significance,StatsBomb,0
 27,football,Osimhen impact [SIGNATURE],"minute-level rate, opponent-adj Poisson, FDR, placebo",FBref + Wikipedia,1
 28,football,Penalty placement,spatial + Wilson CI / logistic / chi-square significance,StatsBomb,0
-29,nfl,QB EPA/CPOE,value x accuracy,nflverse,0
+29,nfl,QB EPA/CPOE,value x accuracy + bootstrap CI + split-half reliability,nflverse,0
 30,nfl,4th-down decisions,expected points / decision analysis,nflverse,0
 31,baseball,Pitch-type prediction,Random Forest classification,Statcast,0
 32,baseball,Pythagorean wins,luck vs skill (run differential),MLB Stats API,0

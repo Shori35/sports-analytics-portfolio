@@ -6,6 +6,23 @@
   "mean_cpoe": 1.16,
   "corr_epa_cpoe": 0.68,
   "r2": 0.46,
+  "reliability": {
+    "EPA/db": {
+      "r_half": 0.35,
+      "reliability": 0.519,
+      "n": 33
+    },
+    "CPOE": {
+      "r_half": 0.183,
+      "reliability": 0.309,
+      "n": 30
+    },
+    "success": {
+      "r_half": 0.628,
+      "reliability": 0.771,
+      "n": 33
+    }
+  },
   "top": [
     {
       "name": "D.Maye",

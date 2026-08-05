@@ -60,11 +60,35 @@ g["diff_per_shot"] = g["xg_faced"] / g["faced"]   # avg difficulty faced (pre-sh
 g["short"] = g["keeper"].apply(short)
 q = g[g["faced"] >= MIN_FACED].sort_values("prevented", ascending=False).reset_index(drop=True)
 
+# ---- (v2) Monte Carlo: is each keeper's shot-stopping beyond CHANCE? ----
+# Each on-target shot is a Bernoulli with calibrated goal prob p_i = xg_i*K. Simulate goals conceded
+# and compare to actual -> p-value + 90% "luck band" on goals prevented. (Keepers face few shots.)
+rng = np.random.default_rng(42); S = 20000
+probs_by_k = {k: np.clip(sub["xg"].values * K, 0, 1) for k, sub in ot.groupby("keeper")}
+
+
+def gk_sig(keeper, obs_goals, exp_goals):
+    p_i = probs_by_k[keeper]
+    sim_goals = (rng.random((S, len(p_i))) < p_i).sum(axis=1)
+    sim_prev = exp_goals - sim_goals
+    obs_prev = exp_goals - obs_goals
+    p = min(1.0, 2.0 * min(float(np.mean(sim_prev >= obs_prev)), float(np.mean(sim_prev <= obs_prev))))
+    lo, hi = np.percentile(sim_prev, [5, 95])
+    return float(p), float(lo), float(hi)
+
+
+_sig = [gk_sig(k, gg, eg) for k, gg, eg in zip(q["keeper"], q["goals"], q["exp_goals"])]
+q["p_val"] = [round(s[0], 4) for s in _sig]
+q["band_lo"] = [round(s[1], 2) for s in _sig]
+q["band_hi"] = [round(s[2], 2) for s in _sig]
+q["sig"] = [bool(pr < lo or pr > hi) for pr, (_, lo, hi) in zip(q["prevented"], _sig)]
+
 res = {
     "tournament": "EURO 2024", "min_faced": MIN_FACED, "n_keepers": int(len(q)),
     "calibration_k": round(float(K), 2), "n_on_target": int(len(ot)), "total_goals": int(ot["goal"].sum()),
-    "leaders": q.head(8)[["short", "team", "faced", "xg_faced", "exp_goals", "goals", "prevented", "save_pct"]].round(2).to_dict("records"),
-    "worst": q.tail(5)[["short", "team", "faced", "xg_faced", "exp_goals", "goals", "prevented", "save_pct"]].round(2).to_dict("records"),
+    "n_sig": int(q["sig"].sum()),
+    "leaders": q.head(8)[["short", "team", "faced", "xg_faced", "exp_goals", "goals", "prevented", "save_pct", "p_val", "sig"]].round(2).to_dict("records"),
+    "worst": q.tail(5)[["short", "team", "faced", "xg_faced", "exp_goals", "goals", "prevented", "save_pct", "p_val", "sig"]].round(2).to_dict("records"),
 }
 with open(os.path.join(DATA, "results_gk.json"), "w", encoding="utf-8") as f:
     json.dump(res, f, ensure_ascii=False, indent=2, default=str)
@@ -118,7 +142,25 @@ ax.set_ylabel("セーブ率（%）")
 ax.set_title("③ 難易度 × セーブ率：楽な状況か、実力か\n右上＝難しい球を止めた（真の好守）／左上＝易しい球中心", fontsize=11.5)
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig3_difficulty_savepct.png"), dpi=150, bbox_inches="tight"); plt.close()
 
+# ---- fig4 (NEW): goals prevented vs 90% luck band — is shot-stopping beyond chance? ----
+qs = q.sort_values("prevented").reset_index(drop=True)
+fig, ax = plt.subplots(figsize=(9.6, 7.6))
+for i, r in qs.iterrows():
+    ax.plot([r["band_lo"], r["band_hi"]], [i, i], color=GREY, lw=6, alpha=0.35, solid_capstyle="round", zorder=1)
+    col = GREEN if r["prevented"] > 0 else RED
+    ax.plot(r["prevented"], i, "o", ms=9, color=col, alpha=1.0 if r["sig"] else 0.35,
+            markeredgecolor="white", zorder=3)
+ax.axvline(0, color="#333", lw=0.9)
+ax.set_yticks(range(len(qs)))
+ax.set_yticklabels([f"{s} ({t}){' ✓' if sg else ''}" for s, t, sg in zip(qs["short"], qs["team"], qs["sig"])], fontsize=8.4)
+ax.set_xlabel("防いだ失点 ／ 灰帯＝偶然で起こりうる範囲(90%)")
+ax.set_title(f"④ そのシュートストップは『偶然』を超えたか？（Monte Carlo, 各GKの被弾xGでシミュレーション）\n"
+             f"点が灰帯の外＝偶然では説明しにくい（✓＝有意）。有意は{res['n_sig']}/{len(qs)}名 ―― 少数shots では大半が偶然圏内", fontsize=11)
+ax.margins(x=0.14, y=0.02)
+plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig4_significance.png"), dpi=150, bbox_inches="tight"); plt.close()
+
 print(f"Keepers {len(q)} | on-target non-pen shots {int(ot['on_target'].sum())}")
-print("Best:", [f"{r['short']} {r['prevented']:+.1f}" for r in res["leaders"][:5]])
-print("Worst:", [f"{r['short']} {r['prevented']:+.1f}" for r in res["worst"][:3]])
-print("Charts + results_gk.json written.")
+print("Best:", [f"{r['short']} {r['prevented']:+.1f} p={r['p_val']}{'*' if r['sig'] else ''}" for r in res["leaders"][:5]])
+print("Worst:", [f"{r['short']} {r['prevented']:+.1f} p={r['p_val']}" for r in res["worst"][:3]])
+print(f"Significant keepers: {res['n_sig']}/{len(q)}")
+print("Charts (incl fig4) + results_gk.json written.")

@@ -67,11 +67,40 @@ def quad(r):
 q["quad"] = q.apply(quad, axis=1)
 QC = {"elite": GREEN, "beyond_acc": NAVY, "accurate_ltd": GOLD, "struggling": RED}
 
+# ---- (v2) BOOTSTRAP CI on EPA/db per QB (rankings are uncertain over a few hundred plays) ----
+rng = np.random.default_rng(42); Bn = 4000
+by_pid = {pid: grp for pid, grp in d.groupby("passer_player_id")}
+epa_ci = {}
+for pid in q["passer_player_id"]:
+    arr = by_pid[pid]["epa"].values; n = len(arr)
+    bs = np.array([arr[rng.integers(0, n, n)].mean() for _ in range(Bn)])
+    epa_ci[pid] = (float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5)))
+q["epa_lo"] = q["passer_player_id"].map(lambda p: epa_ci[p][0])
+q["epa_hi"] = q["passer_player_id"].map(lambda p: epa_ci[p][1])
+
+# ---- (v2) SPLIT-HALF reliability: which signal repeats within a season (skill vs noise)? ----
+def split_half(metric):
+    h1, h2 = [], []
+    for pid, grp in d.groupby("passer_player_id"):
+        if len(grp) < MIN_DB:
+            continue
+        v = grp[metric].dropna().values
+        if len(v) < MIN_DB:
+            continue
+        h1.append(v[0::2].mean()); h2.append(v[1::2].mean())
+    r = float(np.corrcoef(h1, h2)[0, 1])
+    sb = 2 * r / (1 + r)                      # Spearman-Brown full-length correction
+    return {"r_half": round(r, 3), "reliability": round(sb, 3), "n": len(h1)}
+
+
+reliab = {m: split_half(col) for m, col in [("EPA/db", "epa"), ("CPOE", "cpoe"), ("success", "success")]}
+
 res = {
     "season": 2025, "min_db": MIN_DB, "n_qual": int(len(q)),
     "mean_epa": round(mean_epa, 3), "mean_cpoe": round(mean_cpoe, 2),
     "corr_epa_cpoe": round(float(np.corrcoef(q["cpoe"], q["epa"])[0, 1]), 2),
     "r2": round(lr.rvalue ** 2, 2),
+    "reliability": reliab,
     "top": q.head(10)[["name", "posteam", "db", "epa", "cpoe", "success", "td", "intc"]].round(3).to_dict("records"),
     "bottom": q.tail(6)[["name", "posteam", "db", "epa", "cpoe", "success", "td", "intc"]].round(3).to_dict("records"),
     "beyond_acc": q[q["quad"] == "beyond_acc"].sort_values("resid", ascending=False)[["name", "posteam", "epa", "cpoe", "resid"]].round(3).to_dict("records"),
@@ -108,18 +137,22 @@ ax.set_title(f"① QB 価値マップ：EPA/ドロップバック × CPOE（NFL 
              "破線＝リーグ平均。右上ほど『正確かつ効率的』", fontsize=12)
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig1_quadrant.png"), dpi=150, bbox_inches="tight"); plt.close()
 
-# ---- fig2: EPA/dropback ranking (top 15) ----
+# ---- fig2: EPA/dropback ranking (top 15) with bootstrap 95% CI ----
 top = q.head(15).iloc[::-1]
-fig, ax = plt.subplots(figsize=(9.4, 6.4))
+xerr = np.vstack([(top["epa"] - top["epa_lo"]).clip(lower=0).values,
+                  (top["epa_hi"] - top["epa"]).clip(lower=0).values])
+fig, ax = plt.subplots(figsize=(9.6, 6.4))
 cols = [QC[qd] for qd in top["quad"]]
-ax.barh(range(len(top)), top["epa"], color=cols)
-for i, (e, n) in enumerate(zip(top["epa"], top["name"])):
-    ax.text(e + 0.004, i, f"{e:.3f}", va="center", fontsize=8.5)
+ax.barh(range(len(top)), top["epa"], color=cols, xerr=xerr, capsize=2.5,
+        error_kw=dict(ecolor="#555", lw=1.0))
+for i, e in enumerate(top["epa"]):
+    ax.text(top["epa_hi"].iloc[i] + 0.006, i, f"{e:.3f}", va="center", fontsize=8.2)
 ax.axvline(mean_epa, color=GREY, lw=1, ls="--")
 ax.text(mean_epa, len(top) - 0.4, f" リーグ平均 {mean_epa:.3f}", fontsize=8, color="#555")
 ax.set_yticks(range(len(top))); ax.set_yticklabels([f"{label(n)} ({t})" for n, t in zip(top["name"], top["posteam"])], fontsize=9)
-ax.set_xlabel("EPA／ドロップバック")
-ax.set_title("② 効率ランキング上位15（EPA/ドロップバック）", fontsize=12)
+ax.set_xlabel("EPA／ドロップバック（ひげ＝プレー再標本ブートストラップ95%CI）")
+ax.set_title("② 効率ランキング上位15 ＋ 95%信頼区間\n"
+             "区間が広く重なる ―― 1シーズンのEPA順位は誤差が大きく、細かい順位差は過信禁物", fontsize=11.5)
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig2_epa_rank.png"), dpi=150, bbox_inches="tight"); plt.close()
 
 # ---- fig3: EPA ~ CPOE regression + residual highlight ----
@@ -141,7 +174,26 @@ ax.set_title(f"③ 正確性は価値をどれだけ説明するか（相関 r={
              "緑＝正確性以上に稼ぐQB（深投/スキーム/YAC/機動力）、赤＝正確性ほど価値が出ないQB", fontsize=11.5)
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig3_regression.png"), dpi=150, bbox_inches="tight"); plt.close()
 
+# ---- fig4 (NEW): split-half reliability — which QB signal is repeatable within a season? ----
+order = sorted(["EPA/db", "CPOE", "success"], key=lambda m: -reliab[m]["reliability"])
+labs_jp = {"CPOE": "CPOE（正確性）", "EPA/db": "EPA/ドロップバック（価値）", "success": "成功率"}
+vals = [reliab[m]["reliability"] for m in order]
+colsr = [GREEN if v >= 0.7 else (GOLD if v >= 0.5 else RED) for v in vals]
+fig, ax = plt.subplots(figsize=(8.8, 4.7))
+ax.bar(range(len(order)), vals, color=colsr, width=0.6)
+for i, m in enumerate(order):
+    ax.text(i, vals[i] + 0.02, f"{vals[i]:.2f}\n(半分相関 {reliab[m]['r_half']:.2f})", ha="center", fontsize=9)
+ax.axhline(0.7, color="#333", lw=1, ls="--")
+ax.set_xticks(range(len(order))); ax.set_xticklabels([labs_jp[m] for m in order], fontsize=10)
+ax.set_ylabel("スプリットハーフ信頼性（Spearman-Brown補正）"); ax.set_ylim(0, 1)
+ax.set_title(f"④ どの指標が『実力』として再現的か（{reliab['EPA/db']['n']}名, 偶数/奇数プレー分割）\n"
+             f"成功率が最も安定（{reliab['success']['reliability']:.2f}）。意外にも CPOE は"
+             f"1シーズンでは不安定（{reliab['CPOE']['reliability']:.2f}）＝ランキングの誤差が大きい", fontsize=11)
+for sp in ("top", "right"):
+    ax.spines[sp].set_visible(False)
+plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig4_reliability.png"), dpi=150, bbox_inches="tight"); plt.close()
+
 print(f"Qualifiers: {len(q)} | mean EPA/db {mean_epa:.3f} | mean CPOE {mean_cpoe:.2f} | r(EPA,CPOE)={res['corr_epa_cpoe']} R2={res['r2']}")
 print("Top5:", [f"{label(r['name'])} {r['epa']:.3f}/{r['cpoe']:.1f}" for r in res["top"][:5]])
-print("Beyond-accuracy:", [f"{label(r['name'])} {r['resid']:+.2f}" for r in res["beyond_acc"][:4]])
-print("Charts + results_nfl.json written.")
+print("SPLIT-HALF reliability:", {m: reliab[m] for m in order})
+print("Charts (incl fig4) + results_nfl.json written.")
