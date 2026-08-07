@@ -1,0 +1,33 @@
+# Sports Analytics Portfolio — tested dependency versions (Python 3.12)
+# Install:  python -m venv .venv && .venv\Scripts\pip install -r requirements.txt
+
+# --- Core data / stats / visualization ---
+pandas==3.0.5
+numpy==2.5.1
+scipy==1.18.0
+scikit-learn==1.9.0
+statsmodels==0.14.6
+matplotlib==3.11.1
+reportlab==5.0.0           # Japanese PDF reports
+
+# --- Sports data sources ---
+pybaseball==2.2.7          # MLB Statcast / Baseball Savant
+nba_api==1.11.4            # stats.nba.com
+statsbombpy==1.22.0        # StatsBomb open event data (football)
+euroleague_api==0.1.1      # EuroLeague official API
+nfl_data_py==0.3.3         # nflverse play-by-play
+soccerdata==1.9.1          # FBref (World Cup 2026)
+appdirs==1.4.4             # (nfl_data_py dependency)
+
+# --- Utilities ---
+requests==2.34.2           # npb.jp, MLB Stats API, Baseball Savant CSVs
+networkx==3.6.1            # passing / assist networks
+pymupdf==1.28.0            # PDF preview rendering
+
+# --- Engineering layer: SQL (PostgreSQL) ---
+SQLAlchemy==2.0.51
+psycopg2-binary==2.9.12
+
+# --- Engineering layer: Tableau extract ---
+tableauhyperapi==0.0.25080
+pantab==5.3.0

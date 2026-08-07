@@ -1,0 +1,23 @@
+# Claude Code local config (not part of the portfolio)
+.claude/
+
+# Python virtual environment (machine-specific, large — never commit)
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Library caches
+.pybaseball_cache/
+downloaded_files/
+
+# Secrets — DB credentials & any env files (NEVER commit)
+**/.env
+sql/.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
