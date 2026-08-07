@@ -17,7 +17,7 @@ analysis_id,sport,analysis,technique,data_source,is_signature
 16,basketball,Clutch reputation vs reality,clutch volume x efficiency,nba_api,0
 17,basketball,Aging curves,delta method + cluster-bootstrap peak-age CI,nba_api,0
 18,football,WC2022 xG finishing,"G-xG skill vs luck, Monte Carlo significance",StatsBomb,0
-19,football,WC2026 chance creation,creation x finishing,FBref,0
+19,football,WC2026 chance creation,creation x finishing + bootstrap CI on rank corr,FBref,0
 20,football,EURO2024 goals,goal structure,StatsBomb,0
 21,football,Galatasaray 2025-26,SL vs UCL (bootstrap CI + permutation) + Osimhen on/off,FBref,0
 22,football,EURO2024 chance creation xA,expected assists,StatsBomb,0
@@ -36,8 +36,8 @@ analysis_id,sport,analysis,technique,data_source,is_signature
 35,basketball,Shot-clock usage index,shot-clock split index (team+star),nba_api,0
 36,basketball,Lineup optimization,5-man net rating + usage,nba_api,0
 37,basketball,Win probability model,logistic in-game WP,nba_api,0
-38,basketball,EuroLeague efficiency,"Four Factors, off/def rating",EuroLeague API,0
-39,baseball,Elo power ratings,Elo rating + prediction validation,MLB Stats API,0
+38,basketball,EuroLeague efficiency,"Four Factors, off/def rating + standardized regression",EuroLeague API,0
+39,baseball,Elo power ratings,Elo + calibration + Brier skill score + bootstrap CI,MLB Stats API,0
 40,baseball,Pitch-clock effect,2023 rule natural experiment,MLB Stats API,0
 41,baseball,Playoff Monte Carlo,postseason simulation from Elo,MLB Stats API,0
 42,baseball,True-talent (empirical Bayes),Beta-binomial shrinkage,MLB Stats API,0

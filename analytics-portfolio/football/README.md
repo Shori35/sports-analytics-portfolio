@@ -52,15 +52,14 @@ Her ikisi de tamamen tekrar üretilebilir pipeline + otomatik **6 sayfalık Japo
 
 - **Turnuva geneli:** 104 maç, 295 gol (2.84/maç). 2578 şut, 886 isabetli (%34),
   ortalama isabetli-şut dönüşümü **%31.5**.
-- **Başarı neyle ilişkili? (çekirdek):** Turnuva ilerlemesiyle korelasyon —
-  **çansa yaratma ρ = 0.57** (p<0.001) vs **bitiricilik ρ = 0.32** (p=0.03).
-  → **Çansa yaratmak (süreç), bitiricilikten (varyans) daha güçlü belirleyici.**
+- **Başarı neyle ilişkili? (çekirdek) — 🆕 bootstrap CI ile:** ilerlemeyle Spearman ρ:
+  **çansa yaratma ρ=0.57 [0.34, 0.74]** ve **bitiricilik ρ=0.32 [0.06, 0.55]** — **ikisi de** anlamlı
+  (CI'lar 0'ı dışlıyor). Yaratma katsayısı daha büyük **ama fark (+0.24) anlamlı değil** (p=0.095,
+  48 takım ayırmaya yetmiyor) → "yaratma > bitiricilik" bir **eğilim**, kesin değil (dürüst nüans).
 - **Şampiyon paradoksu:** İspanya en çok isabetli şutu (54) attı ama dönüşümü ortalama-altı
-  (%22, 収支 **−5.0** = en düşük "bitirici") — yani **hacimle/süreçle kazandı**, klinik
-  bitiricilikle değil. Bu, tezi görsel olarak kanıtlıyor.
-- **En iyi bitirici:** Japonya (%62 dönüşüm, +3.9) 🇯🇵. **Gol kralı:** Mbappé (9), Messi (8).
-- **2022 ile örtüşme:** İki turnuvada da bitiricilik varyans-baskın; **"yaratmak" > "bitirmek"**
-  daha kalıcı çıkıyor.
+  (%22, 収支 **−5.0**) — **hacimle/süreçle kazandı**, klinik bitiricilikle değil.
+- **En iyi bitirici:** Japonya (%62 dönüşüm) 🇯🇵. **Gol kralı:** Mbappé (9), Messi (8).
+- **2022 ile örtüşme:** iki turnuvada da bitiricilik varyans-baskın; "yaratmak" eğilimsel olarak öne çıkıyor.
 
 ⚠️ *2026 xG'siz olduğundan bu bir **yaklaşımdır** (dönüşüm oranı, şut kalitesini/xG'yi göz
 ardı eder). xG yayınlanınca 2022 ile birebir aynı analize güncellenmeli.*

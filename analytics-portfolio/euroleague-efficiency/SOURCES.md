@@ -17,6 +17,15 @@
 - **Four Factors (advanced):** eFG%, turnoversRatio (TOV%), OREB%, freeThrowsRate (FT%).
 - Türk takımı bayrağı: takım adında "Fenerbah" veya "Efes" geçenler.
 
+## 🆕 v2: Four Factors Regresyonu (hangi faktör kazandırıyor?)
+- **Model:** `ORtg ~ eFG + TOV + OREB + FTr`, tüm değişkenler z-skorla standartlaştırılmış → katsayılar
+  **standardize β** (doğrudan göreli önem). `statsmodels.api.OLS`.
+- **Neden ORtg (Net değil):** bu veride yalnız takımın **hücum** Four Factors'ı var; dolayısıyla
+  hedef hücum verimi (ORtg). Savunma versiyonu (rakibin faktörleri) API'de ayrı gelmiyor.
+- **Sonuç:** R²=0.94; β(eFG)=+0.75 (p<0.001), β(TOV)=−0.44 (p<0.001), β(OREB)=+0.16 (p=0.055),
+  β(FTr)=+0.14 (p=0.099). Sıralama Dean Oliver'ın 40/25/20/15 ağırlıklarıyla uyumlu.
+- n=18 az → 95% CI geniş, alt 2 faktör sınırda anlamlı. Net↔win% r=0.93 (yapı geçerliliği).
+
 ## Önemli Sınırlar
 - Possession **tahmindir**; savunma verimi için rakip possession'ı kendi possession'ına eşit
   varsaydık (sezon boyunca makul yaklaşım, ama tam değil).

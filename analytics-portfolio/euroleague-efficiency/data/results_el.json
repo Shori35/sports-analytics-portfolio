@@ -77,5 +77,55 @@
       "OREB%": 34.2,
       "FT率": 27.6
     }
+  },
+  "regression": {
+    "target": "ORtg",
+    "n": 18,
+    "r2": 0.938,
+    "r2_adj": 0.919,
+    "coefs": {
+      "eFG": {
+        "beta": 0.746,
+        "ci": [
+          0.591,
+          0.901
+        ],
+        "p": 0.0,
+        "sig": true,
+        "canonical_pct": 40
+      },
+      "TOV": {
+        "beta": -0.439,
+        "ci": [
+          -0.596,
+          -0.283
+        ],
+        "p": 0.0,
+        "sig": true,
+        "canonical_pct": 25
+      },
+      "OREB": {
+        "beta": 0.161,
+        "ci": [
+          -0.004,
+          0.326
+        ],
+        "p": 0.0548,
+        "sig": false,
+        "canonical_pct": 20
+      },
+      "FTr": {
+        "beta": 0.137,
+        "ci": [
+          -0.03,
+          0.303
+        ],
+        "p": 0.0994,
+        "sig": false,
+        "canonical_pct": 15
+      }
+    },
+    "r_net_win": 0.929,
+    "r_ortg_win": 0.82
   }
 }

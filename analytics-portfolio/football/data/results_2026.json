@@ -15,13 +15,24 @@
   "success_corr": {
     "chance_creation_SoTpg": {
       "r": 0.568,
-      "p": 0.0
+      "p": 0.0,
+      "ci": [
+        0.34,
+        0.739
+      ]
     },
     "finishing_conv": {
       "r": 0.323,
-      "p": 0.025
+      "p": 0.025,
+      "ci": [
+        0.062,
+        0.551
+      ]
     },
-    "n_teams": 48
+    "diff_create_minus_finish": 0.245,
+    "p_create_gt_finish": 0.0954,
+    "n_teams": 48,
+    "n_boot": 5000
   },
   "team_over": [
     {

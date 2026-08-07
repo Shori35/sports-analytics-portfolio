@@ -19,7 +19,9 @@ Bu modül iki turnuvayı kapsar: **2022 (xG'li, StatsBomb)** ve **2026 (xG'siz, 
     turnuva için 2026-07 itibarıyla yayınlanmamış). Bu yüzden 2022 ile aynı xG analizi
     yapılamadı; xG yerine **isabetli şut dönüşümü (G/SoT)** kullanıldı.
   - Erişim notu: `soccerdata` FBref'i Selenium/Chrome ile kazır — yavaş ve bazen kararsız
-    (sekme çökmesi). Veri bir kez çekilip `data/wc2026_*.csv`'ye kaydedildi; analiz o
+    (sekme çökmesi). 🆕 v2: ilerleme↔(çansa yaratma / bitiricilik) Spearman ρ'larına **takım
+    bootstrap %95 CI** (5,000 tekrar) ve **"yaratma > bitiricilik" farkı** için tek-taraflı p eklendi
+    (sonuç: ikisi de anlamlı; fark p=0.095, anlamlı değil). Veri bir kez çekilip `data/wc2026_*.csv`'ye kaydedildi; analiz o
     CSV'lerden çalışır → **tekrar üretilebilir**. FBref `Sh`/`SoT` penaltıyı içermez;
     `Gls` içerir → npG = Gls − PK.
 

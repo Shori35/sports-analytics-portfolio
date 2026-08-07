@@ -80,9 +80,13 @@ def build(res, sans, serif):
         f"● <b>妥当性チェック：</b>最終Eloと実際の勝率の相関は <b>r={res['corr_elo_winpct']}</b>。"
         "Eloが地力をよく捉えていることを裏づける。", BULLET))
     P(Paragraph(
-        f"● <b>予測はホーム有利を上回る：</b>Elo予想の的中率 {res['elo_acc']*100:.1f}% ＞ "
-        f"ホーム有利ベースライン {res['home_acc']*100:.1f}%（Brier {res['brier']:.3f}）。"
-        "野球は1試合の分散が大きく、的中率の上限は低い ―― その中でEloは着実な優位を持つ。", BULLET))
+        f"● <b>予測はよく較正されているが、ベースライン超えは僅か：</b>Elo的中率 {res['elo_acc']*100:.1f}% "
+        f"[{res['elo_acc_ci'][0]*100:.1f}, {res['elo_acc_ci'][1]*100:.1f}] はホーム有利 {res['home_acc']*100:.1f}% を "
+        f"{res['edge']*100:+.1f}pt 上回るが、この差は<b>統計的に有意でない</b>（p={res['edge_p']:.2f}）。"
+        f"Brier Skill Score {res['bss']:+.3f} も僅少 ―― 野球の1試合予測は本質的に難しい（正直な限界）。", BULLET))
+    P(Paragraph(
+        f"● <b>確率較正は良好：</b>予測ホーム勝率を十分位に分けると実際の勝率とほぼ対角線に乗る"
+        f"（Brier {res['brier']:.3f} < ベースライン {res['brier_base']:.3f}）＝確率としては信頼できる。", BULLET))
     P(Paragraph(
         "● <b>推移が物語を語る：</b>レーティングの折れ線は、各球団の浮沈（好調期・失速・"
         "終盤の追い上げ）を1本の線で可視化する。", BULLET))
@@ -98,17 +102,27 @@ def build(res, sans, serif):
     P(Paragraph("図2：シーズン終了時のElo（1500=平均, 括弧内=勝敗）。", CAP))
 
     P(PageBreak())
-    P(Paragraph("3. 予測精度の検証", H2))
+    P(Paragraph("3. 予測精度の検証（ブートストラップCI付き）", H2))
     P(img(os.path.join(FIG, "fig3_accuracy.png"), 140))
-    P(Paragraph("図3：事前Elo予想の的中率。コイン投げ・ホーム有利ベースラインと比較。", CAP))
+    P(Paragraph("図3：事前Elo予想の的中率＋95%CI。コイン投げ・ホーム有利ベースラインと比較。", CAP))
     P(Paragraph(
-        "モデルは『作って終わり』ではなく、予測力で評価すべきだ。Eloは各試合の勝者を"
-        "事前に当てる精度でホーム有利ベースラインを上回った。野球は本質的に予測が難しい"
-        "（強豪でも4割は負ける）ため、絶対的中率は高くないが、体系的な優位は明確である。", BODY))
-    P(Paragraph("4. 最終Elo vs 実際の勝率", H2))
+        "モデルは『作って終わり』ではなく予測力で評価すべきだ。ただし正直に言えば、Eloのホーム"
+        f"有利ベースラインに対する上乗せは <b>{res['edge']*100:+.1f}pt（p={res['edge_p']:.2f}）で有意水準に届かない</b>。"
+        "野球は1試合の分散が極端に大きく（強豪でも4割負ける）、どんなモデルでも的中率の天井は低い。"
+        "『体系的な優位はごく僅か』と示すことこそ、誠実な予測評価である。", BODY))
+    P(Paragraph("4. 較正（キャリブレーション）と適正スコア", H2))
+    P(img(os.path.join(FIG, "fig5_calibration.png"), 128))
+    P(Paragraph("図5：予測ホーム勝率（十分位）vs 実際のホーム勝率。対角線に乗るほど確率が正確。", CAP))
+    P(Paragraph(
+        "的中率（0/1）だけでなく<b>確率としての正確さ</b>も評価した。予測勝率をビンに分けると"
+        "実際の勝率とほぼ対角線に乗り、モデルは<b>よく較正されている</b>。Brier="
+        f"{res['brier']:.3f}（ベースライン {res['brier_base']:.3f}, Brier Skill Score {res['bss']:+.3f}）、"
+        f"対数損失 {res['logloss']:.3f}（ベースライン {res['logloss_base']:.3f}）。"
+        "＝確率の質は僅かに勝るが、単一試合の識別力は限られる、という二面を同時に示す。", BODY))
+    P(Paragraph("5. 最終Elo vs 実際の勝率", H2))
     P(img(os.path.join(FIG, "fig4_elo_vs_wins.png"), 145))
     P(Paragraph("図4：最終Eloと実際の勝率の関係（相関の高さ＝構築の妥当性）。", CAP))
-    P(Paragraph("5. 結論と用途", H2))
+    P(Paragraph("6. 結論と用途", H2))
     P(Paragraph(
         "● <b>単一指標で地力を要約：</b>Eloは相手の強さ・ホーム・得点差を織り込んだ、"
         "順位表より情報量の多い『パワーランキング』を提供する。", BULLET))
@@ -120,7 +134,9 @@ def build(res, sans, serif):
     P(Paragraph(
         f"● Eloのハイパラ（K={res['k']:.0f}, ホーム補正{res['hfa']:.0f}, 得点差乗数）は簡易設定で、"
         "最適化していない（先発投手・故障・移動などは未考慮）。1500開始のため序盤は不安定。"
-        "野球の1試合予測は上限が低い点に留意。単季。<br/>"
+        "野球の1試合予測は上限が低い点に留意（本分析でも有意なベースライン超えは示せず）。単季。<br/>"
+        "● 評価：予測は事前（online/prequential）。的中率CIと『ベースライン超え』はゲーム再標本"
+        "ブートストラップ（10,000反復）。確率評価は Brier / Brier Skill Score / 対数損失 / 十分位較正。<br/>"
         "● データ：MLB Stats API（statsapi.mlb.com/schedule, gameType=R, 2025）。"
         "生成：01_fetch → 02_analyze → 03_report。", SMALL))
     doc.build(st); return out

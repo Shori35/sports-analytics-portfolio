@@ -5,9 +5,11 @@ Combine standings (points for/against, wins), box stats (possession estimate) an
 Factors to compute offensive/defensive/net rating per 100 possessions, rank teams, and compare
 Fenerbahce Beko & Anadolu Efes to the league. Outputs fig/*.png + data/results_el.json.
 """
-import os, json
+import os, json, warnings
+warnings.filterwarnings("ignore")
 import numpy as np
 import pandas as pd
+import statsmodels.api as sm
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -53,12 +55,37 @@ FF = ["effectiveFieldGoalPercentage", "turnoversRatio", "offensiveReboundsPercen
 FF_JP = {"effectiveFieldGoalPercentage": "eFG%", "turnoversRatio": "TOV率",
          "offensiveReboundsPercentage": "OREB%", "freeThrowsRate": "FT率"}
 
+# ---- (v2) which Four Factor drives offense? standardized multiple regression: ORtg ~ 4 factors ----
+FFmap = {"effectiveFieldGoalPercentage": "eFG", "turnoversRatio": "TOV",
+         "offensiveReboundsPercentage": "OREB", "freeThrowsRate": "FTr"}
+reg = d[["ORtg", "Net", "win_pct"] + list(FFmap)].dropna().copy()
+Z = reg.copy()
+for c in ["ORtg"] + list(FFmap):
+    sd = reg[c].std(ddof=0)
+    Z[c] = (reg[c] - reg[c].mean()) / (sd if sd else 1)
+Z = Z.rename(columns=FFmap)
+Xr = sm.add_constant(Z[list(FFmap.values())]); yr = Z["ORtg"]
+ols = sm.OLS(yr, Xr).fit()
+FF_LABEL = {"eFG": "eFG%（シュート効率）", "TOV": "TOV率（喪失）", "OREB": "OREB%（攻めリバ）", "FTr": "FT率（ファウル獲得）"}
+CANON = {"eFG": 40, "TOV": 25, "OREB": 20, "FTr": 15}     # Dean Oliver's canonical weights (%)
+reg_coefs = {}
+for c in FFmap.values():
+    reg_coefs[c] = {"beta": round(float(ols.params[c]), 3),
+                    "ci": [round(float(ols.conf_int().loc[c, 0]), 3), round(float(ols.conf_int().loc[c, 1]), 3)],
+                    "p": round(float(ols.pvalues[c]), 4), "sig": bool(ols.pvalues[c] < 0.05),
+                    "canonical_pct": CANON[c]}
+r_net_win = float(np.corrcoef(reg["Net"], reg["win_pct"])[0, 1])
+r_ortg_win = float(np.corrcoef(reg["ORtg"], reg["win_pct"])[0, 1])
+
 res = {
     "season": "2024-25", "n_teams": int(len(d)), "lg_ORtg": round(lgO, 1), "lg_DRtg": round(lgD, 1),
     "top_net": d.head(5)[["name", "ORtg", "DRtg", "Net", "gamesWon"]].round(1).to_dict("records"),
     "turkish": tr[["name", "position", "ORtg", "DRtg", "Net", "win_pct"]].round(2).to_dict("records"),
     "four_factors_lg": {FF_JP[f]: round(float(d[f].mean()), 2) for f in FF},
     "four_factors_tr": {r["name"]: {FF_JP[f]: round(float(r[f]), 2) for f in FF} for _, r in tr.iterrows()},
+    "regression": {"target": "ORtg", "n": int(len(reg)), "r2": round(float(ols.rsquared), 3),
+                   "r2_adj": round(float(ols.rsquared_adj), 3), "coefs": reg_coefs,
+                   "r_net_win": round(r_net_win, 3), "r_ortg_win": round(r_ortg_win, 3)},
 }
 with open(os.path.join(DATA, "results_el.json"), "w", encoding="utf-8") as f:
     json.dump(res, f, ensure_ascii=False, indent=2, default=str)
@@ -117,7 +144,30 @@ ax.set_title("③ フォーファクターズ：トルコ勢 vs リーグ平均\
              "eFG%・OREB%・FT率は高いほど良い、TOV率は低いほど良い", fontsize=11.5)
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig3_four_factors.png"), dpi=150, bbox_inches="tight"); plt.close()
 
+# ---- fig4 (NEW): Four-Factor standardized regression coefficients (which factor drives ORtg?) ----
+order = sorted(FFmap.values(), key=lambda c: -abs(reg_coefs[c]["beta"]))
+betas = [reg_coefs[c]["beta"] for c in order]
+lo = [reg_coefs[c]["beta"] - reg_coefs[c]["ci"][0] for c in order]
+hi = [reg_coefs[c]["ci"][1] - reg_coefs[c]["beta"] for c in order]
+colsb = [GREEN if reg_coefs[c]["sig"] else GREY for c in order]
+fig, ax = plt.subplots(figsize=(9.4, 5.2))
+ax.barh(range(len(order)), betas, xerr=[lo, hi], color=colsb, capsize=4, error_kw=dict(ecolor="#333", lw=1.1))
+for i, c in enumerate(order):
+    rc = reg_coefs[c]
+    ax.text(rc["beta"] + (0.03 if rc["beta"] >= 0 else -0.03), i,
+            f"β={rc['beta']:+.2f} (p={rc['p']:.3f}{'*' if rc['sig'] else ''}) · 定説{rc['canonical_pct']}%",
+            va="center", ha="left" if rc["beta"] >= 0 else "right", fontsize=8.2)
+ax.axvline(0, color="#333", lw=0.9)
+ax.set_yticks(range(len(order))); ax.set_yticklabels([FF_LABEL[c] for c in order], fontsize=9.5)
+ax.set_xlabel("標準化回帰係数（ORtg への寄与, |大きい|＝より重要）")
+mx = max(abs(min(betas)) + max(lo), abs(max(betas)) + max(hi))
+ax.set_xlim(-mx * 1.5, mx * 1.5)
+ax.set_title(f"④ どのファクターが攻撃を決めるか：標準化回帰（ORtg ~ 4ファクター, n={res['regression']['n']}）\n"
+             f"R²={res['regression']['r2']:.2f}。eFG% が最も重要 ―― Dean Oliver の定説(40/25/20/15)と整合", fontsize=11)
+plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig4_four_factor_regression.png"), dpi=150, bbox_inches="tight"); plt.close()
+
 print(f"teams {len(d)} | lg ORtg {lgO:.1f} DRtg {lgD:.1f}")
 print("Top net:", [(r["name"], r["Net"]) for r in res["top_net"][:3]])
-print("Turkish:", [(r["name"], int(r["position"]), round(r["Net"], 1)) for r in res["turkish"]])
-print("Charts + results_el.json written.")
+print(f"Regression ORtg~4FF: R2={res['regression']['r2']} | betas:", {c: reg_coefs[c]["beta"] for c in order})
+print(f"  significance:", {c: reg_coefs[c]["p"] for c in order}, "| r(Net,win%)=", res["regression"]["r_net_win"])
+print("Charts (incl fig4) + results_el.json written.")

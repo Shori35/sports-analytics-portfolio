@@ -85,6 +85,14 @@ def build(res, sans, serif):
     P(Paragraph(
         "● <b>強さの源泉：</b>フォーファクターズで見ると、トルコ勢はシュート効率(eFG%)で優位を作る一方、"
         "ターンオーバー管理やリバウンドに改善余地がある（チームで傾向が異なる）。", BULLET))
+    rg = res.get("regression")
+    if rg:
+        b = rg["coefs"]
+        P(Paragraph(
+            f"● <b>【回帰で検証】どのファクターが攻撃を決めるか？</b> 4ファクターは攻撃効率(ORtg)の"
+            f"<b>{rg['r2']*100:.0f}%</b>を説明。標準化係数は eFG% (β={b['eFG']['beta']:+.2f}) ≫ "
+            f"TOV率 ({b['TOV']['beta']:+.2f}) > OREB% ({b['OREB']['beta']:+.2f}) ≈ FT率 ({b['FTr']['beta']:+.2f})。"
+            "Dean Oliver の定説 (40/25/20/15) の順序をデータが裏づけた。", BULLET))
     P(Spacer(1, 6))
     P(Paragraph("1. 攻守効率マップ", H2))
     P(img(os.path.join(FIG, "fig1_efficiency_map.png"), 172))
@@ -104,7 +112,24 @@ def build(res, sans, serif):
         "バスケの勝敗を説明する『4要素』で見ると、両チームの強み/弱みが具体化する。"
         "シュート効率で稼ぐのか、リバウンドやターンオーバーで差をつけるのか ―― "
         "改善すべきレバーが明確になる（強化・スカウティングの指針）。", BODY))
-    P(Paragraph("4. 結論", H2))
+
+    rg = res.get("regression")
+    if rg:
+        b = rg["coefs"]
+        P(Paragraph("4. どのファクターが『攻撃』を決めるか（標準化回帰）", H2))
+        P(img(os.path.join(FIG, "fig4_four_factor_regression.png"), 168))
+        P(Paragraph("図4：ORtg を4ファクターで回帰した標準化係数（|大きい|＝重要）。緑＝有意(p<0.05)、灰＝非有意。", CAP))
+        P(Paragraph(
+            f"『4要素』は本当に効くのか、どれが一番効くのかを回帰で確かめた。4ファクターだけで攻撃効率"
+            f"(ORtg)の分散の<b>{rg['r2']*100:.0f}%</b>（R²={rg['r2']}）を説明する。標準化係数の大きさは "
+            f"<b>eFG%（{b['eFG']['beta']:+.2f}, p&lt;0.001）が突出</b>、次いで TOV率（{b['TOV']['beta']:+.2f}, p&lt;0.001）、"
+            f"OREB%（{b['OREB']['beta']:+.2f}, p={b['OREB']['p']:.2f}）と FT率（{b['FTr']['beta']:+.2f}, p={b['FTr']['p']:.2f}）は小さめ。"
+            "この順序は Dean Oliver の古典的な重み付け（eFG 40%・TOV 25%・OREB 20%・FT 15%）と一致し、"
+            "『まずシュートを決める、次にボールを失わない』という定石をデータが再現した。"
+            f"（n={rg['n']}チームと少数のため下位2因子は有意水準ぎりぎり。）"
+            f"補足：Net レーティングは実際の勝率と r={rg['r_net_win']} で強く相関＝構築の妥当性。", BODY))
+
+    P(Paragraph("5. 結論", H2))
     P(Paragraph(
         "● <b>効率で見る実力：</b>順位表だけでなく効率で見ると、エフェスの地力は順位以上。"
         "『実力はあるが取りこぼした』典型で、来季の反発が期待できる。", BULLET))
@@ -118,6 +143,8 @@ def build(res, sans, serif):
     P(Paragraph(
         "● ポゼッションは推定（Dean Oliver式）。ディフェンス効率は相手ポゼッション≈自ポゼッションと近似。"
         "レギュラーシーズンのみ（プレーオフ除く）。単季。効率は文脈（対戦・日程）を完全には統制しない。<br/>"
+        "● 回帰：ORtg ~ 標準化4ファクターの OLS（statsmodels）。攻撃側4ファクターのみ（守備版は本データに無し）。"
+        "n=18チームと少数のため係数の不確実性は大きい（95%CI併記）。<br/>"
         "● データ：EuroLeague公式API（euroleague_api: team_stats traditional/advanced, standings）。"
         "生成：01_fetch → 02_analyze → 03_report。", SMALL))
     doc.build(st); return out
