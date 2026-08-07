@@ -72,8 +72,13 @@ def build(res, sans, serif):
         "ロジスティック回帰でWPを推定。別の試合群で予測精度を検証した。", BODY))
     P(Paragraph("主な発見：", BODY))
     P(Paragraph(
-        f"● <b>高い予測精度：</b>検証セットで AUC <b>{res['auc']}</b>、Brier {res['brier']}、"
-        f"的中率 {res['accuracy']*100:.0f}%。局面から勝敗をよく判別できる。", BULLET))
+        f"● <b>よく較正され、識別力も高い：</b>検証セット（別試合）で AUC <b>{res['auc']}</b> "
+        f"[{res['auc_ci'][0]}, {res['auc_ci'][1]}]、Brier {res['brier']} [{res['brier_ci'][0]}, {res['brier_ci'][1]}]、"
+        f"<b>Brier Skill Score {res['bss']:+.2f}</b>（base-rate比の改善）。確率として信頼できる。", BULLET))
+    P(Paragraph(
+        f"● <b>ただし『勝者当て』では単純規則も強い：</b>0/1の的中率はモデル {res['accuracy']*100:.0f}% と "
+        f"『現リードが勝つ』ヒューリスティック {res['acc_leader']*100:.0f}% が拮抗。"
+        "WPモデルの価値は勝者を当てることでなく、<b>各瞬間の較正された確率</b>（レバレッジ・逆転度の定量化）にある。", BULLET))
     P(Paragraph(
         "● <b>『同じ点差でも時間で価値が激変』：</b>残り36分の5点差はわずかな優位だが、"
         "残り1分の5点差はほぼ勝ち。WPカーブの傾きが終盤ほど急になる。", BULLET))
@@ -90,19 +95,27 @@ def build(res, sans, serif):
     P(Paragraph(
         "同じ『5点リード』でも、残り時間で勝率は大きく変わる。この非線形性こそWPモデルの核心で、"
         "『いつのリードか』を正しく価値づける。実況の『まだ分からない/ほぼ決まり』を数値化できる。", BODY))
-    P(Paragraph("2. 較正（モデル検証）", H2))
-    P(img(os.path.join(FIG, "fig2_calibration.png"), 130))
-    P(Paragraph("図2：予測勝率 vs 実際の勝率（検証セット）。対角線に近いほど『予測が当たっている』。", CAP))
+    P(Paragraph("2. 較正とベースライン比較（モデル検証）", H2))
+    P(img(os.path.join(FIG, "fig2_calibration.png"), 128))
+    P(Paragraph(f"図2：予測勝率 vs 実際の勝率（検証セット）。対角線に近いほど較正が良い。"
+                f"Brier {res['brier']} [{res['brier_ci'][0]}, {res['brier_ci'][1]}]、AUC {res['auc']} [{res['auc_ci'][0]}, {res['auc_ci'][1]}]（マッチ・ブートストラップ）。", CAP))
+    P(img(os.path.join(FIG, "fig4_baselines.png"), 138))
+    P(Paragraph("図3：勝敗の的中率をベースラインと比較（多数派 / 現リードが勝つ / WPモデル）。", CAP))
+    P(Paragraph(
+        f"モデルは<b>よく較正</b>され（点が対角線上）、Brier Skill Score {res['bss']:+.2f} と base-rate を明確に上回る。"
+        f"一方 0/1 の的中率では『現リードが勝つ』という素朴規則（{res['acc_leader']*100:.0f}%）も強く、モデル"
+        f"（{res['accuracy']*100:.0f}%）と拮抗する ―― <b>WPモデルの真価は勝者当てでなく、確率の正確さ</b>"
+        "（レバレッジ計測・逆転度・実況表示）にある、という誠実な整理。", BODY))
 
     P(PageBreak())
-    P(Paragraph("3. 大逆転ゲームの勝率推移", H2))
+    P(Paragraph("4. 大逆転ゲームの勝率推移", H2))
     P(img(os.path.join(FIG, "fig3_comebacks.png"), 170))
-    P(Paragraph("図3：勝者視点の勝率推移。試合中に大きく落ち込んでから生還した試合。", CAP))
+    P(Paragraph("図4：勝者視点の勝率推移。試合中に大きく落ち込んでから生還した試合。", CAP))
     P(Paragraph(
         "WPの時系列は試合の『物語』を描く。勝者が一時 数%まで落ちてから逆転した試合は、"
         "曲線が谷から山へ駆け上がる。こうした可視化は放送・ファン体験・"
         "監督の意思決定（どの局面で主力を戻すか）に活用される。", BODY))
-    P(Paragraph("4. 結論と用途", H2))
+    P(Paragraph("5. 結論と用途", H2))
     P(Paragraph(
         "● <b>局面価値の定量化：</b>点差と時間から勝率を出すことで、"
         "試合の緊張度・重要局面（レバレッジ）を客観的に測れる。", BULLET))
@@ -115,6 +128,8 @@ def build(res, sans, serif):
         f"● 特徴量は点差と残り時間のみ（ボール保持・ファウル数・両チームの地力・OTは簡略）。"
         f"{res['n_games']}試合の標本で学習（全試合ではない）。延長は最終ピリオド扱いに簡略化。"
         "予測は確率であり、逆転は起こり得る（低確率＝不可能ではない）。<br/>"
+        "● 検証：25%の試合をホールドアウト。AUC/Brierの95%CIは試合単位クラスター・ブートストラップ"
+        "（2,000反復）、Brier Skill Score は base-rate 基準。<br/>"
         "● データ：stats.nba.com（nba_api: leaguegamelog, playbyplayv3）。"
         "手法：scikit-learn ロジスティック回帰（時間レバレッジ特徴量）、試合単位 train/test。"
         "生成：01_fetch → 02_analyze → 03_report。", SMALL))

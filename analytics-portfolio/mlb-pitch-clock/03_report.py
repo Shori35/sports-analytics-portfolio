@@ -98,9 +98,14 @@ def build(res, sans, serif):
         f"● <b>打撃は微変化：</b>得点/試合 {S['得点/試合']['pct']:+.0f}%・打率 {S['打率']['abs']:+.3f}・"
         f"三振率 {S['三振率']['pct']:+.0f}%。<b>『速くなったが貧打にはならなかった』</b> ―― "
         "テンポ改善が競技の質を損なっていない。", BULLET))
-    P(Paragraph(
-        "● <b>示唆：</b>ルール改正の効果は『狙った指標（時間・盗塁）に集中し、副作用（打撃）は小さい』。"
-        "介入の設計として成功例と言える。", BULLET))
+    sg = res.get("significance", {})
+    if sg:
+        gt = sg["game_time_min"]; sb = sg["steals_per_team_game"]; rn = sg["runs_per_team_game"]
+        P(Paragraph(
+            f"● <b>【有意性で裏づけ】</b>細かい単位で検定すると（試合={gt['n_before']}+{gt['n_after']}ゲーム、"
+            f"盗塁=チーム単位）、試合時間 <b>{gt['diff']:+.0f}分</b> [{gt['ci'][0]:.0f}, {gt['ci'][1]:.0f}] と"
+            f"盗塁 <b>{sb['diff']:+.2f}/チーム</b> [{sb['ci'][0]:.2f}, {sb['ci'][1]:.2f}] はいずれも <b>p&lt;0.001</b>（有意）。"
+            f"一方 得点は {rn['diff']:+.2f} で有意でない（p={rn['p']:.2f}）＝<b>速くなったが得点は不変</b>を統計的に確認。", BULLET))
     P(Spacer(1, 5))
     P(Paragraph("表：ルール前後の比較サマリー", H2))
     P(summ_table())
@@ -128,7 +133,24 @@ def build(res, sans, serif):
     P(Paragraph("4. 変化まとめ", H2))
     P(img(os.path.join(FIG, "fig4_summary.png"), 165))
     P(Paragraph("図4：各指標の前後変化率（%）。青=時間、赤=盗塁、灰=打撃。", CAP))
-    P(Paragraph("5. 結論", H2))
+
+    if sg:
+        P(PageBreak())
+        P(Paragraph("5. 自然実験の有意性検定（前後比較）", H2))
+        P(img(os.path.join(FIG, "fig5_significance.png"), 172))
+        P(Paragraph("図5：ルール前(2021-22) vs 後(2023-25) の分布。左=試合時間（ゲーム単位）、右=盗塁（チーム単位）。"
+                    "◇=平均、箱=四分位。", CAP))
+        P(Paragraph(
+            "リーグ年次集計は5点しかなく検定に不向きなので、<b>より細かい単位</b>で前後を比較した ―― "
+            f"試合時間は<b>試合ごと</b>（{gt['n_before']}+{gt['n_after']}ゲーム）、盗塁は<b>チーム・シーズンごと</b>。"
+            f"Welch t検定＋ブートストラップ95%CIで、試合時間 <b>{gt['diff']:+.0f}分</b> "
+            f"[{gt['ci'][0]:.0f}, {gt['ci'][1]:.0f}]（p&lt;0.001）と盗塁 <b>{sb['diff']:+.2f}/チーム</b> "
+            f"[{sb['ci'][0]:.2f}, {sb['ci'][1]:.2f}]（p&lt;0.001）はともに<b>統計的に有意</b>。"
+            f"得点は {rn['diff']:+.2f}/チーム（p={rn['p']:.2f}）で<b>有意でない</b>。"
+            "つまり『狙った2指標は確かに動き、副作用（得点）は起きていない』ことが検定でも確認できる。"
+            "（自然実験ゆえ他要因は完全には排除できないが、効果量の大きさと2023の時点一致は強い証拠。）", BODY))
+
+    P(Paragraph("6. 結論", H2))
     P(Paragraph(
         "● <b>意図した効果が実現：</b>試合は短く、盗塁は復活。狙った2指標で大きな変化。", BULLET))
     P(Paragraph(
@@ -140,7 +162,9 @@ def build(res, sans, serif):
     P(Paragraph("限界とデータ出典", H2))
     P(Paragraph(
         "● 前後比較は対照群を持たない（純粋な因果ではない）。他の同時変化（守備シフト制限=2023同時導入、"
-        "球や気候の年変動）も混じり得る。試合時間は各年~50試合の標本平均（誤差あり）。<br/>"
+        "球や気候の年変動）も混じり得る ―― 有意性は『変化が偶然でない』ことを示すが因果の証明ではない。<br/>"
+        "● 有意性：試合時間は各年~75試合をサンプルしたゲーム単位、盗塁/得点はチーム・シーズン単位で、"
+        "Welch t検定＋ブートストラップ95%CI（10,000反復）。<br/>"
         "● データ：MLB Stats API（teams/stats hitting・schedule・boxscore 'T'）。"
         "生成：01_fetch → 02_analyze → 03_report。", SMALL))
     doc.build(st); return out

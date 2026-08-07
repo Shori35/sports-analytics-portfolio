@@ -5,6 +5,18 @@
   "brier": 0.163,
   "auc": 0.857,
   "accuracy": 0.737,
+  "auc_ci": [
+    0.776,
+    0.921
+  ],
+  "brier_ci": [
+    0.126,
+    0.203
+  ],
+  "brier_base": 0.25,
+  "bss": 0.349,
+  "acc_leader": 0.753,
+  "acc_base": 0.501,
   "coef": {
     "margin": 0.0338,
     "leverage": 3.4978

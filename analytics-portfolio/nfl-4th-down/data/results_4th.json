@@ -42,16 +42,35 @@
   "epa_zone": {
     "go": {
       "mean_epa": 0.42,
-      "n": 543
+      "n": 543,
+      "ci": [
+        0.182,
+        0.65
+      ]
     },
     "punt": {
       "mean_epa": -0.362,
-      "n": 553
+      "n": 553,
+      "ci": [
+        -0.43,
+        -0.293
+      ]
     },
     "fg": {
       "mean_epa": -0.71,
-      "n": 1
+      "n": 1,
+      "ci": null
     }
+  },
+  "go_vs_punt": {
+    "diff": 0.782,
+    "ci": [
+      0.531,
+      1.032
+    ],
+    "p_boot": 0.0,
+    "p_welch": 0.0,
+    "sig": true
   },
   "league_go_rate": 0.563,
   "most_aggressive": [

@@ -8,6 +8,7 @@ Outputs fig/*.png + data/results_clock.json.
 import os, json
 import numpy as np
 import pandas as pd
+from scipy import stats
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -43,10 +44,39 @@ metrics = {"game_time_min": "試合時間(分)", "sb_pg": "盗塁/試合", "sb_s
            "runs_pg": "得点/試合", "avg": "打率", "k_rate": "三振率"}
 summary = {m: chg(m) for m in metrics}
 
+# ---- (v2) natural-experiment SIGNIFICANCE: before(2021-22) vs after(2023-25) ----
+# League-season aggregates give only 5 points; test at finer grain instead:
+#   game time  -> game-level sample (~380 games)   |   steals -> per-team-season (150 obs)
+rng = np.random.default_rng(42); B = 10000
+
+
+def welch_boot(after, before):
+    after = np.asarray(after, float); before = np.asarray(before, float)
+    diff = float(after.mean() - before.mean())
+    t, p = stats.ttest_ind(after, before, equal_var=False)
+    bd = np.array([after[rng.integers(0, len(after), len(after))].mean()
+                   - before[rng.integers(0, len(before), len(before))].mean() for _ in range(B)])
+    return {"diff": round(diff, 2), "ci": [round(float(np.percentile(bd, 2.5)), 2), round(float(np.percentile(bd, 97.5)), 2)],
+            "p": round(float(p), 6), "n_after": int(len(after)), "n_before": int(len(before)),
+            "before_mean": round(float(before.mean()), 2), "after_mean": round(float(after.mean()), 2)}
+
+
+gt = pd.read_csv(os.path.join(DATA, "game_times.csv"))
+gt_sig = welch_boot(gt[gt["season"] >= 2023]["game_time_min"].values,
+                    gt[gt["season"] <= 2022]["game_time_min"].values)
+tb = pd.read_csv(os.path.join(DATA, "team_by_season.csv"))
+tb["sb_pg"] = tb["stolenBases"] / tb["gamesPlayed"]          # per team per game
+sb_sig = welch_boot(tb[tb["season"] >= 2023]["sb_pg"].values,
+                    tb[tb["season"] <= 2022]["sb_pg"].values)
+tb["runs_pg"] = tb["runs"] / tb["gamesPlayed"]
+runs_sig = welch_boot(tb[tb["season"] >= 2023]["runs_pg"].values,
+                      tb[tb["season"] <= 2022]["runs_pg"].values)
+
 res = {
     "seasons": "2021-2025", "rule_year": 2023,
     "by_season": d[["season", "game_time_min", "sb_pg", "sb_att_pg", "sb_success", "runs_pg", "avg", "k_rate"]].round(3).to_dict("records"),
     "summary": {metrics[m]: summary[m] for m in metrics},
+    "significance": {"game_time_min": gt_sig, "steals_per_team_game": sb_sig, "runs_per_team_game": runs_sig},
 }
 with open(os.path.join(DATA, "results_clock.json"), "w", encoding="utf-8") as f:
     json.dump(res, f, ensure_ascii=False, indent=2, default=str)
@@ -123,7 +153,34 @@ ax.set_ylabel("変化率（2021-22 → 2023-25, %）")
 ax.set_title("④ ルール前後の変化まとめ ―― 試合短縮＆盗塁激増、打撃は微変化", fontsize=12)
 plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig4_summary.png"), dpi=150, bbox_inches="tight"); plt.close()
 
+# ---- fig5 (NEW): before vs after distributions with significance (game time & steals) ----
+fig, axes = plt.subplots(1, 2, figsize=(11, 4.8))
+panels = [
+    (axes[0], gt[gt["season"] <= 2022]["game_time_min"].values, gt[gt["season"] >= 2023]["game_time_min"].values,
+     gt_sig, "試合時間（分／試合）", "分"),
+    (axes[1], tb[tb["season"] <= 2022]["sb_pg"].values, tb[tb["season"] >= 2023]["sb_pg"].values,
+     sb_sig, "盗塁（1チーム1試合あたり）", ""),
+]
+for ax, bef, aft, sig, title, unit in panels:
+    bp = ax.boxplot([bef, aft], tick_labels=["前\n(2021-22)", "後\n(2023-25)"], widths=0.55,
+                    patch_artist=True, showmeans=True, meanprops=dict(marker="D", markerfacecolor="white", markeredgecolor="#333"))
+    for patch, c in zip(bp["boxes"], [GREY, BLUE]):
+        patch.set_facecolor(c); patch.set_alpha(0.65)
+    ax.set_ylabel(title, fontsize=10)
+    sg = "有意" if sig["p"] < 0.05 else "有意でない"
+    ptxt = "p<0.001" if sig["p"] < 0.001 else f"p={sig['p']:.3f}"
+    ax.set_title(f"{sig['before_mean']}{unit} → {sig['after_mean']}{unit}（差 {sig['diff']:+.2f} "
+                 f"[{sig['ci'][0]:+.2f}, {sig['ci'][1]:+.2f}], {ptxt}, {sg}）", fontsize=9.8)
+    for sp in ("top", "right"):
+        ax.spines[sp].set_visible(False)
+fig.suptitle("⑤ 自然実験の有意性：2023ルール前後（試合＝ゲーム単位, 盗塁＝チーム単位）\n"
+             "試合時間は有意に短縮、盗塁は有意に増加 ―― 見かけの変化は統計的に本物", fontsize=12, y=1.04)
+plt.tight_layout(); plt.savefig(os.path.join(FIG, "fig5_significance.png"), dpi=150, bbox_inches="tight"); plt.close()
+
 print("Before vs After:")
 for m in order:
     print(f"  {metrics[m]:10s} {summary[m]['before']} -> {summary[m]['after']} ({summary[m]['pct']:+.0f}%)")
-print("Charts + results_clock.json written.")
+print(f"SIGNIFICANCE game_time: {gt_sig['diff']:+.1f}min [{gt_sig['ci']}], p={gt_sig['p']:.2e} (n {gt_sig['n_before']}/{gt_sig['n_after']})")
+print(f"SIGNIFICANCE steals/team: {sb_sig['diff']:+.2f} [{sb_sig['ci']}], p={sb_sig['p']:.2e}")
+print(f"SIGNIFICANCE runs/team: {runs_sig['diff']:+.2f} [{runs_sig['ci']}], p={runs_sig['p']:.3f}")
+print("Charts (incl fig5) + results_clock.json written.")

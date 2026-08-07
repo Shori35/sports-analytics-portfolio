@@ -14,19 +14,30 @@ SEASONS = [2021, 2022, 2023, 2024, 2025]
 random.seed(42)
 
 
+TEAM_KEYS = ["stolenBases", "caughtStealing", "runs", "atBats", "hits", "strikeOuts",
+             "plateAppearances", "gamesPlayed", "homeRuns"]
+
+
 def league_hitting(season):
+    """Return (league totals dict, per-team rows list). Per-team rows enable a before/after
+    significance test with 30 observations per season (not just 1 league aggregate)."""
     r = requests.get("https://statsapi.mlb.com/api/v1/teams/stats",
                      params={"season": str(season), "group": "hitting", "stats": "season", "sportId": "1"}, timeout=30)
-    tot = {k: 0 for k in ["stolenBases", "caughtStealing", "runs", "atBats", "hits", "baseOnBalls",
-                          "hitByPitch", "sacFlies", "strikeOuts", "plateAppearances", "gamesPlayed", "homeRuns"]}
+    tot = {k: 0 for k in TEAM_KEYS + ["baseOnBalls", "hitByPitch", "sacFlies"]}
+    teamrows = []
     for s in r.json()["stats"][0]["splits"]:
         for k in tot:
             tot[k] += int(s["stat"].get(k, 0) or 0)
+        tr = {"season": season, "team": s.get("team", {}).get("name", "?")}
+        for k in TEAM_KEYS:
+            tr[k] = int(s["stat"].get(k, 0) or 0)
+        teamrows.append(tr)
     tot["season"] = season
-    return tot
+    return tot, teamrows
 
 
-def sample_game_times(season, n=55):
+def sample_game_times(season, n=80):
+    """Return (list of per-game minutes, ...) — game-level so we can test the time change properly."""
     sc = requests.get("https://statsapi.mlb.com/api/v1/schedule",
                       params={"sportId": "1", "gameType": "R", "startDate": f"{season}-04-15",
                               "endDate": f"{season}-09-15"}, timeout=45).json()
@@ -43,19 +54,21 @@ def sample_game_times(season, n=55):
                     mins.append(int(hm[0]) * 60 + int(hm[1][:2]))
         except Exception:
             continue
-    return sum(mins) / len(mins) if mins else None, len(mins)
+    return mins
 
 
-rows = []
+rows = []; team_rows = []; time_rows = []
 for yr in SEASONS:
-    h = league_hitting(yr)
-    gt, ngt = sample_game_times(yr)
-    h["game_time_min"] = round(gt, 1) if gt else None; h["n_time_sample"] = ngt
-    rows.append(h)
-    print(f"  {yr}: SB={h['stolenBases']} CS={h['caughtStealing']} R={h['runs']} "
-          f"gameTime~{h['game_time_min']}min (n={ngt})")
+    h, teams = league_hitting(yr)
+    mins = sample_game_times(yr)
+    h["game_time_min"] = round(sum(mins) / len(mins), 1) if mins else None
+    h["n_time_sample"] = len(mins)
+    rows.append(h); team_rows.extend(teams)
+    time_rows.extend({"season": yr, "game_time_min": m} for m in mins)
+    print(f"  {yr}: SB={h['stolenBases']} R={h['runs']} teams={len(teams)} "
+          f"gameTime~{h['game_time_min']}min (n={len(mins)})")
 
-df = pd.DataFrame(rows)
-out = os.path.join(DATA, "league_by_season.csv")
-df.to_csv(out, index=False, encoding="utf-8")
-print(f"Saved {len(df)} seasons -> {out}")
+pd.DataFrame(rows).to_csv(os.path.join(DATA, "league_by_season.csv"), index=False, encoding="utf-8")
+pd.DataFrame(team_rows).to_csv(os.path.join(DATA, "team_by_season.csv"), index=False, encoding="utf-8")
+pd.DataFrame(time_rows).to_csv(os.path.join(DATA, "game_times.csv"), index=False, encoding="utf-8")
+print(f"Saved league_by_season ({len(rows)}), team_by_season ({len(team_rows)}), game_times ({len(time_rows)}).")

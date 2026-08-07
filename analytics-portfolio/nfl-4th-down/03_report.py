@@ -74,10 +74,13 @@ def build(res, sans, serif):
     P(Paragraph(
         "● <b>短ヤードは高確率：</b>4th & 1 の転換成功率は約68%、4th & 2 で約58%。"
         "『あと1-2ヤード』なら、行けば半分以上決まる。", BULLET))
+    gv = res["go_vs_punt"]
     P(Paragraph(
-        f"● <b>『行く』は期待得点で勝る：</b>4th & 短（FG圏外の45-68yd地点）では、"
-        f"go の平均EPA <b>{ez['go']['mean_epa']:+.2f}</b> がパント <b>{ez['punt']['mean_epa']:+.2f}</b> を大きく上回る"
-        f"（差 約{ez['go']['mean_epa']-ez['punt']['mean_epa']:.2f}点/プレー）。FGの選択バイアスを除いた公平な比較。", BULLET))
+        f"● <b>『行く』は期待得点で有意に勝る：</b>4th & 短（FG圏外の45-68yd地点）で、go の平均EPA "
+        f"<b>{ez['go']['mean_epa']:+.2f}</b> [{ez['go']['ci'][0]:+.2f}, {ez['go']['ci'][1]:+.2f}] が"
+        f"パント <b>{ez['punt']['mean_epa']:+.2f}</b> [{ez['punt']['ci'][0]:+.2f}, {ez['punt']['ci'][1]:+.2f}] を上回る。"
+        f"差 <b>{gv['diff']:+.2f}点/プレー</b> [{gv['ci'][0]:+.2f}, {gv['ci'][1]:+.2f}]、"
+        f"<b>統計的に有意</b>（p&lt;0.001）＝FG選択バイアスを除いた公平な比較。", BULLET))
     P(Paragraph(
         f"● <b>チームで積極性に差：</b>最も積極的なのは {ag[0]['posteam']}（{ag[0]['go_rate']*100:.0f}%）・"
         f"{ag[1]['posteam']}・{ag[2]['posteam']}。保守的なのは {cons[0]['posteam']}（{cons[0]['go_rate']*100:.0f}%）ら。"
@@ -92,9 +95,13 @@ def build(res, sans, serif):
     P(Paragraph(
         "成功率は距離とともに滑らかに低下する。4th & 1-2 では過半数が成功し、"
         "『行く』ことの期待値を押し上げる。7ヤード以上になると成功率は3割を切り、パントが妥当になる。", BODY))
-    P(Paragraph("2. 意思決定別の期待得点（EPA）", H2))
+    P(Paragraph("2. 意思決定別の期待得点（EPA）＋信頼区間", H2))
     P(img(os.path.join(FIG, "fig2_epa_decision.png"), 150))
-    P(Paragraph("図2：4th & 短（≤2yd, FG圏外45-68yd）での意思決定別 平均EPA。", CAP))
+    P(Paragraph("図2：4th & 短（≤2yd, FG圏外45-68yd）での go vs パント 平均EPA＋ブートストラップ95%CI。", CAP))
+    P(Paragraph(
+        f"go とパントの信頼区間は<b>重ならず</b>、差 {gv['diff']:+.2f} 点/プレーは"
+        f"ブートストラップ95%CI [{gv['ci'][0]:+.2f}, {gv['ci'][1]:+.2f}]・Welch検定 p&lt;0.001 で"
+        "<b>統計的に有意</b>。『短ヤードは行くべき』は数字の綾ではなく頑健な結論である。", BODY))
 
     P(PageBreak())
     P(Paragraph("3. チーム別 積極性（2025）", H2))
@@ -123,6 +130,8 @@ def build(res, sans, serif):
         "● EPA比較は観測データに基づき、意思決定の<b>選択バイアス</b>を完全には除去しない"
         "（各チームは状況を見て決めている）。本分析はFG圏外に限定してgo対パントを公平化したが、"
         "相手守備の質・天候・選手層は統制していない。勝率(WP)ベースの最適化（終盤の文脈依存）は簡略化。<br/>"
+        "● 有意性：go vs パントの差はプレー再標本ブートストラップ(10,000)95%CI＋Welch t検定、"
+        "距離別転換率はWilson95%CI。<br/>"
         "● データ：nflverse / nfl_data_py（import_pbp_data, 2022-2025, ep/epa/wp/wpa）。"
         "生成：01_fetch → 02_analyze → 03_report。", SMALL))
     doc.build(st); return out

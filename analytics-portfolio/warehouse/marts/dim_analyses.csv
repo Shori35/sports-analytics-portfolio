@@ -28,17 +28,17 @@ analysis_id,sport,analysis,technique,data_source,is_signature
 27,football,Osimhen impact [SIGNATURE],"minute-level rate, opponent-adj Poisson, FDR, placebo",FBref + Wikipedia,1
 28,football,Penalty placement,spatial + Wilson CI / logistic / chi-square significance,StatsBomb,0
 29,nfl,QB EPA/CPOE,value x accuracy + bootstrap CI + split-half reliability,nflverse,0
-30,nfl,4th-down decisions,expected points / decision analysis,nflverse,0
+30,nfl,4th-down decisions,EPA decision analysis + bootstrap CI / Welch + Wilson,nflverse,0
 31,baseball,Pitch-type prediction,Random Forest classification,Statcast,0
 32,baseball,Pythagorean wins,luck vs skill (run differential),MLB Stats API,0
 33,basketball,Hot hand test,permutation hypothesis test,nba_api,0
 34,basketball,Player similarity engine,kNN + PCA comps,nba_api,0
 35,basketball,Shot-clock usage index,shot-clock split index (team+star),nba_api,0
 36,basketball,Lineup optimization,5-man net rating + usage,nba_api,0
-37,basketball,Win probability model,logistic in-game WP,nba_api,0
+37,basketball,Win probability model,logistic WP + calibration + Brier skill + bootstrap CI,nba_api,0
 38,basketball,EuroLeague efficiency,"Four Factors, off/def rating + standardized regression",EuroLeague API,0
 39,baseball,Elo power ratings,Elo + calibration + Brier skill score + bootstrap CI,MLB Stats API,0
-40,baseball,Pitch-clock effect,2023 rule natural experiment,MLB Stats API,0
+40,baseball,Pitch-clock effect,2023 natural experiment + Welch t / bootstrap CI,MLB Stats API,0
 41,baseball,Playoff Monte Carlo,postseason simulation from Elo,MLB Stats API,0
 42,baseball,True-talent (empirical Bayes),Beta-binomial shrinkage,MLB Stats API,0
 43,baseball,League trends forecast,ARIMA time-series forecast,MLB Stats API,0
