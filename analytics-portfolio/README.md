@@ -136,7 +136,7 @@ Her modülün kendi `README.md`, `requirements.txt` ve `SOURCES.md` dosyası var
 4. **İş odaklı çıkarım** — her analiz "ne yapmalı?" sorusuna somut yanıt verir.
 
 ---
-*20 analiz tamamlandı — **beyzbol (5):** xwOBA vurucu, bat tracking, atıcı ERA/xERA,
+*50 analiz tamamlandı — **beyzbol (5):** xwOBA vurucu, bat tracking, atıcı ERA/xERA,
 atış cephanesi, plate discipline; **basketbol (8):** eFG, Lakers on/off, Lakers şut profili,
 Şengün, oyuncu arketipleri, şut seçimi/3P devrimi, NBA vs EuroLeague, 京都ハンナリーズ B.League;
 **futbol (7):** WC2022 xG, WC2026, EURO2024 gol, Galatasaray (sezon+Osimhen+assist),
